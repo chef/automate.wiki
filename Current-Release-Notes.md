@@ -31,7 +31,7 @@ All customers will have a period of time where Compliance APIs and UIs (Complian
 
 ## Improvements
 - Client run exports now include an IP address column 
-- Compliance suggestions now respect filters. In practical terms, this means that after selecting, for example, and environment filter, when selecting a node name to filter on, you will only be presented with results that already match the selected environment filter.
+- Compliance suggestions now respect filters. In practical terms, this means that after selecting, for example, an environment filter, when selecting a node name to filter on, you will only be presented with results that already match the selected environment filter.
 
 ## Bug Fixes
 -

@@ -27,11 +27,11 @@ All customers will have a period of time where Compliance APIs and UIs (Complian
  
 
 ## New Features
-- Added node manager detailed view to show statuses of node managers 
+- Added node manager detail view. Clicking into a node manager's detail view will display the status of the node manager as well as a list of the nodes that belong to that manager.
 
 ## Improvements
 - Client run exports now include an IP address column 
-- Improved filtered suggestions
+- Compliance suggestions now respect filters. In practical terms, this means that after selecting, for example, and environment filter, when selecting a node name to filter on, you will only be presented with results that already match the selected environment filter.
 
 ## Bug Fixes
 -

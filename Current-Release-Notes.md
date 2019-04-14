@@ -27,7 +27,7 @@ All customers will have a period of time where Compliance APIs and UIs (Complian
  
 
 ## New Features
-- Added node manager detail view. Clicking into a node manager's detail view will display the status of the node manager as well as a list of the nodes that belong to that manager.
+- Added node manager detail view. Navigating to a node manager's detail view will display the status of the node manager as well as a list of the nodes that belong to that manager.
 
 ## Improvements
 - Client run exports now include an IP address column 

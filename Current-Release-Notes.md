@@ -39,6 +39,7 @@ All customers will have a period of time where Compliance APIs and UIs (Complian
   - Controls that check home directories now correctly exclude system accounts.
   - Fixed a bug in controls 6.2.10 and 6.2.13 where these controls were marked skipped when they should be marked as passed.
   - Fixed a bug in 6.2.10 where the control did not account for symlinks and directories starting with a . character.
+- Fixed a bug in the compliance profiles for CIS Windows (2012, 2012R2 and 2016) where the profile expected a value of 900 for user lockout duration, when this value is represented in minutes and 15 is the correct value.
 
 ## Backward Incompatibilities
 - 

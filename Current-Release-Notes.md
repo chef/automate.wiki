@@ -32,9 +32,13 @@ All customers will have a period of time where Compliance APIs and UIs (Complian
 ## Improvements
 - Client run exports now include an IP address column 
 - Compliance suggestions now respect filters. In practical terms, this means that after selecting, for example, an environment filter, when selecting a node name to filter on, you will only be presented with results that already match the selected environment filter.
+- Rewrote controls in the CIS Windows Server 2012R2 V2.2.1 compliance profiles, so they execute faster and with less load on the target system. Domain Controller instances with large numbers of users and groups in particular will benefit from these changes.
 
 ## Bug Fixes
--
+- Fixed a number of controls in the CIS CentOS 7 v2.2.0 compliance profile:
+  - Controls that check home directories now correctly exclude system accounts.
+  - Fixed a bug in controls 6.2.10 and 6.2.13 where these controls were marked skipped when they should be marked as passed.
+  - Fixed a bug in 6.2.10 where the control did not account for symlinks and directories starting with a . character.
 
 ## Backward Incompatibilities
--
+- 

@@ -1,13 +1,38 @@
-Upgrading to this version will require migration of the compliance results data to a new format. This migration will support the new features of deep filtering for Compliance and of IAM v2 Beta in Automate.
+We’re preparing the way for a great new feature in Chef Automate—deep filtering in Compliance profiles and IAM v2 Beta. We’re making changes to the format for compliance results, which means that we’re migrating your compliance results to the new format.
+For most users, this migration will happen quickly and in the background. However, if your system has tens of gigabytes of compliance results for the current day, the migration may take hours.
 
-First, the current day's data will be migrated. In order to protect the data integrity in the system while the current day's results are migrated, the system will be unresponsive in the following ways:
+### Migration Process
 
-- Compliance APIs and UI will not be responsive. e.g., Compliance page, Scan Jobs, or Asset Store
-- Scan jobs and incoming scan reports from audit cookbook or inspec exec will not be processed
+We’ll migrate your current day’s compliance data first, and then migrate your earlier compliance data.
 
-The length of this period is solely determined by the amount of data in the current date and the resources allocated to your environment. Once the current day's data is migrated, the system will be responsive again. Then, the historical data will be migrated in the background. We recommend that users manually upgrading do so at 00:01 UTC or shortly after to minimize downtime. Additionally, some performance impact could continue to occur as older data is migrated to the new format, based on your hardware profile and the resources assigned to the various Automate services.
+We’re making some systems unresponsive during the current day data migration, in order to protect your data’s integrity. Once the migration for the current day’s data finishes, these systems will operate normally. You’ll  be able to use all of Chef Automate while we migrate your earlier compliance data.
 
-Chef-client runs will not be affected during this migration, and Event Feed, Client Runs, and Settings UI will not be affected.
+During the current day’s data migration: 
+* Compliance APIs and UI (Compliance page, Scan Jobs, Asset Store) will not be responsive
+* Scan jobs and incoming scan reports (from audit cookbook or inspec exec) will not be processed
+
+We’re promoting this release to Automate’s “current” channel—which means this upgrade goes live—at 00:01am UTC (5:01 PM PDT).
+For customers who have automatic upgrades enabled, this should reduce the amount of time needed for the data migration, because you should have very little data in the current day’s results.
+We recommend that customers without auto-upgrades configured run their manual upgrades upgrade at 00:01 UTC, or shortly thereafter, in order to minimize their downtime.
+
+### Upgrading manually
+If your Chef Automate installation isn’t configured for auto-upgrades, you will need to upgrade manually. 
+We recommend that you run your manual upgrade at 00:01 UTC or shortly after to minimize downtime. 
+
+During the current day’s data migration: 
+* Compliance APIs and UI (Compliance page, Scan Jobs, Asset Store) will not be responsive
+* Scan jobs and incoming scan reports (from audit cookbook or inspec exec) will not be processed
+
+Your chef-client runs will be unaffected by the data migration and you will have access to the Event Feed, Client Runs and Settings UI . 
+
+The length of time that your system is impacted by the data migration is determined solely by the amount of data in the current date and the throughput allocated (CPU, IO, etc.) to your environment. Additionally, you may see a performance impact while older data is migrated to the new format, depending on your hardware profile and the resources assigned to the various Automate services. 
+
+We recommend taking the following steps to ensure a painless experience:
+1. Ensure that your system has an appropriate amount of heap memory assigned to Elasticsearch: https://automate.chef.io/docs/configuration/#setting-elasticsearch-heap 
+2. Schedule the upgrade as close to 00:01 UTC as possible to reduce the amount of data in the current day.
+3. Test the upgrade in a non-production environment prior to upgrading if you have more than a few GBs of data. Monitor your resource consumption to ensure you have enough throughput and, if necessary, allocate more resources to minimize the impact to your system. 
+4. Disable other resource intensive processes (such as backups, reindexing, etc.) during the upgrade, or schedule them run at different time before or after the upgrade 
+5. If you have problems with this upgrade, contact support for help: https://www.chef.io/support/get-started/
 
 ## New Features
 

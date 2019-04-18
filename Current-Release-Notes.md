@@ -1,6 +1,6 @@
 ## New Features
 - Deep filtering is now available under the Compliance page. Users can now view insights from the perspective of a particular profile and upto one of its associated controls. When performing deep filtering, the statuses of the nodes returned will reflect that of the particular profile instead of all the profiles and controls being scanned. This feature is enabled when users filter by a single profile, or a single profile with upto one of its associated control.  
-- Compliance profiles for CIS Windows Server 2016 v1.1.0, L1 & L2 for Domain Controller and Member Server are now available in the Asset Store. In addition to the standard Level 1 and Level 2 profiles, we also include CIS's newly defined Next Generation Windows Security profiles. CIS intend this to be an optional compliance standard to be used in addition to Level 1 or Level 2.
+- Compliance profiles for CIS Windows Server 2016 v1.1.0 (Domain Controller and Member Server) are now available in the Asset Store. In addition to the standard Level 1 and Level 2 profiles, we also include CIS's newly defined Next Generation Windows Security profiles. CIS intend this to be an optional compliance standard to be used in addition to Level 1 or Level 2.
 
 ## Improvements
 - Skipped profiles under compliance reporting node details got a refresh! You will now see the name of the profile first, bolded, followed by the skip message from InSpec if one exists.

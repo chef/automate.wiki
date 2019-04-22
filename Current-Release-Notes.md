@@ -4,7 +4,7 @@ If you are upgrading from a version prior to 20190410001346, please read our [im
 
 ## New Features
 
-- Deep Filtering: View insights under the _Compliance_ page while filtering by a particular profile and up to one of its associated controls. When performing deep filtering, the statuses of the nodes returned will reflect that of the particular profile instead of all the profiles and controls being scanned.
+- Deep Filtering: View the state of your infrastructure via the Compliance tab from the perspective of a single profile, or a single profile and one of its child controls.
 - Compliance Improvements: Compliance profiles for CIS Windows Server 2016 v1.1.0 (Domain Controller and Member Server) are now available in the Asset Store. In addition to the standard Level 1 and Level 2 profiles, we also include CIS's newly defined Next Generation Windows Security profiles, an optional compliance standard to be used in addition to Level 1 or Level 2.
 
 ## Improvements

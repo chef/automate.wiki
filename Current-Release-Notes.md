@@ -1,3 +1,7 @@
+## Upgrade Impact
+
+If you are upgrading from a version prior to 20190410001346, please read our [important announcement](https://discourse.chef.io/t/important-compliance-outage-information-on-automate-2-april-15th-upgrade/14909).
+
 ## New Features
 -
 

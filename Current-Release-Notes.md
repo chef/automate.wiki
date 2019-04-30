@@ -9,6 +9,7 @@ If you are upgrading from a version prior to 20190410001346, please read our [Im
 - Scan results nodes list (viewable from the compliance reporting profiles list) is now in end_time descending order and includes when it was scanned in the scan results view.
 - Introduced case-insensitive searching when using the Asset Store search functionality.
 - Names are now one of the available tags for filtering Azure-VM nodes when creating a scan job.
+- You can now override any default config value for the Microsoft AD integration instead of being forced to switch over to the generic LDAP adapter if you need to override an MSAD default.
 
 ## Bug Fixes
 - Resolved 400 issue when sorting by control failures in the compliance reporting nodes list view.

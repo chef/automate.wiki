@@ -15,6 +15,7 @@ If you are upgrading from a version prior to 20190410001346, please read our [Im
 ## Bug Fixes
 - Resolved 400 issue when sorting by control failures in the compliance reporting nodes list view.
 - Resolved a status inconsistency observed on the overview page for skipped nodes.
+- Resolved an issue where the applications-service would fail to start when a feature flag was not enabled on the upstream events-service.
 
 ## Backward Incompatibilities
 -

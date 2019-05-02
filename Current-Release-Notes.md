@@ -1,21 +1,17 @@
 ## Upgrade Impact
 
-If you are upgrading from a version prior to 20190410001346, please read our [Important Compliance Outage Announcement](https://discourse.chef.io/t/important-compliance-outage-information-on-automate-2-april-15th-upgrade/14909).
-
-## New Features
--
+If you are upgrading from a version prior to 20190410001346, please read our [important announcement](https://discourse.chef.io/t/important-compliance-outage-information-on-automate-2-april-15th-upgrade/14909).
 
 ## Improvements
-- Scan results nodes list (viewable from the compliance reporting profiles list) is now in end_time descending order and includes when it was scanned in the scan results view.
-- Introduced case-insensitive searching when using the Asset Store search functionality.
-- Names are now one of the available tags for filtering Azure-VM nodes when creating a scan job.
-- You can now override any default config value for the Microsoft AD integration instead of being forced to switch over to the generic LDAP adapter if you need to override an MSAD default.
-- The compliance profiles for STIG RHEL 7 V2R1 have two additional controls (SV-86587r4 and SV-95719r1) implemented. These controls previously resulted in a "skipped" result.
+
+- More Time(stamps): Scan Results Nodes list, viewable from the Compliance Reporting Profiles, now displays in end_time descending order and shows when it was scanned in the Scan Results view.
+- CAPS LOCK ON: Case-insensitive search is available when using the Asset Store search functionality.
+- Hello, My Name Is: Names are now one of the available tags for filtering Azure-VM nodes when creating a scan job.
+- Customization: Any default config value for the Microsoft Active Directory (MSAD) integration now can be overridden, rather than using the generic LDAP adapter as a workaround.
+- Improved Control and Handling: The compliance profiles for STIG RHEL 7 V2R1 have two additional controls (SV-86587r4 and SV-95719r1) implemented. These controls previously resulted in a "skipped" result.
 
 ## Bug Fixes
-- Resolved 400 issue when sorting by control failures in the compliance reporting nodes list view.
-- Resolved a status inconsistency observed on the overview page for skipped nodes.
-- Resolved an issue where the applications-service would fail to start when a feature flag was not enabled on the upstream events-service.
 
-## Backward Incompatibilities
--
+- Cleared Up: Sorting by control failures in the Compliance Reporting Nodes list view previously would cause a 400 issue.
+- Set Right: The overview page for skipped nodes has more consistent statuses.
+- No Red Flags: The applications-service will now start when a feature flag is not enabled on the upstream events-service.

@@ -13,5 +13,5 @@ If you are upgrading from a version prior to 20190410001346, please read our [im
 ## Bug Fixes
 
 - Cleared Up: Sorting by control failures in the Compliance Reporting Nodes list view previously would cause a 400 issue.
-- Set Right: The overview page for skipped nodes has more consistent statuses.
+- Set Right: The overview page for skipped nodes in Compliance Reporting has more consistent statuses.
 - No Red Flags: The applications-service will now start when a feature flag is not enabled on the upstream events-service.

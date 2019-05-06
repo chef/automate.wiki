@@ -4,10 +4,10 @@ If you are upgrading from a version prior to 20190410001346, please read our [im
 
 ## Improvements
 
-- More Time(stamps): Scan Results Nodes list, viewable from the Compliance Reporting Profiles, now displays in end_time descending order and shows when it was scanned in the Scan Results view.
+- More Time(stamps): Scan Results Nodes list, viewable from the Compliance Reporting Profiles, now displays in descending order of `end_time` and shows when it was scanned in the Scan Results view.
 - CAPS LOCK ON: Case-insensitive search is available when using the Asset Store search functionality.
 - Hello, My Name Is: Names are now one of the available tags for filtering Azure-VM nodes when creating a scan job.
-- Customization: Any default config value for the Microsoft Active Directory (MSAD) integration now can be overridden, rather than using the generic LDAP adapter as a workaround.
+- Customize This!: Any default configuration value for the Microsoft Active Directory (MSAD) integration now can be overridden, rather than using the generic LDAP adapter as a workaround.
 - Improved Control and Handling: The compliance profiles for STIG RHEL 7 V2R1 have two additional controls (SV-86587r4 and SV-95719r1) implemented. These controls previously resulted in a "skipped" result.
 
 ## Bug Fixes

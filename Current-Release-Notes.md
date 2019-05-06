@@ -9,7 +9,7 @@ If you are upgrading from a version prior to 20190410001346, please read our [Im
 -
 
 ## Bug Fixes
--
+- Resolved the bug where running the CIS AWS profile as a scan job in Automate with only an AWS access key id and secret (no session token) resulted in an error of `The security token included in the request is invalid`
 
 ## Backward Incompatibilities
 -

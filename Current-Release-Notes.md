@@ -4,5 +4,5 @@ ICYMI: If you are upgrading from a version prior to 20190410001346, please read 
 
 ## Bug Fixes
 
-- Token of our Appreciation: We resolved an error involving running the CIS AWS profile as a scan job in Automate. If ran with no session token, and using only an AWS access key id and secret, an error would result with the message: `The security token included in the request is invalid`.
+- Token of our Appreciation: You will not see the error message, `The security token included in the request is invalid`, when running the CIS AWS profile as a scan job in Automate with no session token and using only an AWS access key id and secret.
 - Won't Leave You Hanging: Quickly running sequential backups no longer results in the backup process freezing.

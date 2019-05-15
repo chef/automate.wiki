@@ -6,7 +6,7 @@ ICYMI: If you are upgrading from a version prior to 20190410001346, please read 
 -
 
 ## Improvements
--
+- Design consistency and accessibility improvements to the user menu in the top navigation.
 
 ## Bug Fixes
 -

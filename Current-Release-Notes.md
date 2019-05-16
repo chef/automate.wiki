@@ -10,7 +10,8 @@ ICYMI: If you are upgrading from a version prior to 20190410001346, please read 
 - Design consistency and accessibility improvements to the user menu in the top navigation.
 
 ## Bug Fixes
--
+- Resolved issue on node rerun that led to the No ssm plugin found for train error
+- Better error handling for remote (ssm) scan jobs
 
 ## Backward Incompatibilities
 -

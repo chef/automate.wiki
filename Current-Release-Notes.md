@@ -6,7 +6,7 @@ ICYMI: If you are upgrading from a version prior to 20190410001346, please read 
 -
 
 ## Improvements
-- Same event feed, now with larger text sizes for better readability
+- Same _Event Feed_, now with larger text sizes for better readability
 - Same Compliance pages, now all under _Compliance_ in the top nav.
     - Compliance reports: compliance/reports
     - Compliance scan jobs: compliance/scan-jobs

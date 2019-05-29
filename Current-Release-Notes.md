@@ -19,7 +19,7 @@ ICYMI: If you are upgrading from a version prior to 20190410001346, please read 
 - Client runs now has filtered suggestions. This means if you enter one filter in the client runs ui, the next filters available to you will only be filters that are applicable given the first one.
 
 ## Bug Fixes
-- Resolved issue in client runs searchbar where wildcard filters were not being treated as 'OR' filters
+- Resolved issue in client runs searchbar where wildcard filters of the same type were not being treated as 'OR' filters
 
 ## Backward Incompatibilities
 -

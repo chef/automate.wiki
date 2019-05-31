@@ -4,7 +4,6 @@ ICYMI: If you are upgrading from a version prior to 20190410001346, please read 
 
 ## New Features
 - New API support: upon ingestion of a report from Chef Infra or Chef InSpec, we are now sending metadata information about the node and status of the report to the `nodes` API. This means you can now make API calls to the `api/v0/nodes/search` endpoint to find out which of your nodes passed their penultimate scan and failed the most recent one. The same can be done for the ccr status, and filters can be combined. See the docs under "Nodes" for more information and examples.
-- New search support: You can now search and filter your client runs nodes by common error message! What a great way to help you understand which nodes are failing in the same way!
 
 ## Improvements
 - Same _Event Feed_, now with larger text sizes for better readability

@@ -10,7 +10,7 @@ ICYMI: If you are upgrading from a version prior to 20190410001346, please read 
 - Same Compliance pages, now all under _Compliance_ in the top nav.
     - Compliance reports: compliance/reports
     - Compliance scan jobs: compliance/scan-jobs
-    - Compliance profiles: compliance/profiles
+    - Compliance profiles: compliance/compliance-profiles
 - New nodes can now be added directly from the _Automate_ Node Integration
 - You can now specify to only send ServiceNow InSpec scan failure notifications for critical control failures
 - You can now filter nodes for a scan job using multiple tag key/value selections (the tag filters are ORd together)

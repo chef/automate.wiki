@@ -9,7 +9,7 @@ ICYMI: If you are upgrading from a version prior to 20190410001346, please read 
 -
 
 ## Bug Fixes
--
+- We've fixed a bug where Chef Automate chronically logged out when multiple tabs were open.
 
 ## Backward Incompatibilities
 -

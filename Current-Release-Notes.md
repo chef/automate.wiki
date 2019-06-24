@@ -9,9 +9,11 @@ ICYMI: If you are upgrading from a version prior to 20190410001346, please read 
 - Client runs CSV export now includes the error message for failed runs.
 - Compliance wildcard search is now case-insensitive
 - JSON export for compliance is now properly formatted JSON
+- Compliance export endpoint now respects start time
+- New endpoint: /compliance/reporting/report-ids that returns a list of report ids given a set of filters, and is NOT limited by the 10k ES pagination issue 
 
 ## Bug Fixes
--
+- Resolved issue where notifications for client run failures incorrectly identified failing cookbook when using 'ignore_failure' property (https://github.com/chef/automate/issues/529)
 
 ## Backward Incompatibilities
 -

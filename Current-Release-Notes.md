@@ -6,7 +6,8 @@ ICYMI: If you are upgrading from a version prior to 20190410001346, please read 
 -
 
 ## Improvements
--
+- Client runs CSV export now includes the error message for failed runs.
+- Compliance wildcard search is now case-insensitive
 
 ## Bug Fixes
 -

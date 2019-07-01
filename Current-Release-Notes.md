@@ -11,7 +11,6 @@ ICYMI: If you are upgrading from a version prior to 20190410001346, please read 
 - Beautify: Appending `?pretty` to most API endpoints now returns a pretty-printed JSON response.
 - From the Top: The Compliance export endpoint now respects start time.
 - New Endpoint: `/compliance/reporting/report-ids` returns a list of report IDs, and is not limited by the Elasticsearch 10,000 pagination issue.
-- Make It So: Set a root certificate for S3-compatible APIs with your backups.
 
 ## Bug Fixes
 

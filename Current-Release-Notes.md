@@ -17,7 +17,7 @@ ICYMI: If you are upgrading from a version prior to 20190410001346, please read 
 ## Bug Fixes
 - Resolved issue where notifications for client run failures incorrectly identified failing cookbook when using 'ignore_failure' property (https://github.com/chef/automate/issues/529)
 - Resolved issue where users logging in using SAML had been kicked out after 1 minute.
-- Resolved issue where editing tags on one node added via bulk add resulted in other nodes' tags being modified
+- Resolved issue where editing tags on one node added via bulk add resulted in other nodes' tags being modified (https://github.com/chef/automate/issues/600)
 
 ## Backward Incompatibilities
 -

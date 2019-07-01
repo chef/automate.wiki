@@ -14,6 +14,6 @@ ICYMI: If you are upgrading from a version prior to 20190410001346, please read 
 
 ## Bug Fixes
 
-- Which One?: Notifications for client run failures no longer [incorrectly identifies the failing cookbook when using 'ignore_failure' property] (https://github.com/chef/automate/issues/529). 
+- Which One?: Notifications for client run failures no longer [incorrectly identifies the failing cookbook when using the `ignore_failure` property](https://github.com/chef/automate/issues/529). 
 - Stay Awhile: Users logging in via SAML will not be kicked out after 1 minute.
 - No Mass Effect: Editing tags on one node added via bulk add resulted in [other nodes' tags being modified](https://github.com/chef/automate/issues/600), but we worked it out.

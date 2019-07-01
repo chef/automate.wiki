@@ -11,16 +11,7 @@ ICYMI: If you are upgrading from a version prior to 20190410001346, please read 
 - Beautify: Appending `?pretty` to most API endpoints now returns a pretty-printed JSON response.
 - From the Top: The Compliance export endpoint now respects start time.
 - New Endpoint: `/compliance/reporting/report-ids` returns a list of report IDs, and is not limited by the Elasticsearch 10,000 pagination issue.
-- Allow setting a root certificate for S3 backups
-You can now use the following config to set the root certificate for talking to S3 compatible APIs:
-```
-[global.v1.backups.s3.ssl]
-root_cert = """
------BEGIN CERTIFICATE-----
-...
------END CERTIFICATE-----
-"""
-```
+- Easier Backups: Set a root certificate for S3-compatible APIs with your backups.
 
 ## Bug Fixes
 

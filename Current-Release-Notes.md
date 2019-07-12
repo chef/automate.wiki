@@ -11,6 +11,7 @@ ICYMI: If you are upgrading from a version prior to 20190410001346, please read 
 
 ## Improvements
 - Filled in the profiles information on the api response for compliance/reporting/nodes/search, so that an array of each profile's basic metadata (name, version, sha, status) will now be included as part of each node entry.
+- Allow the maximum number of bundled CCR and Chef server action messages during ingestion to be adjusted with the Automate config
 
 ## Bug Fixes
 - Resolved issue where duplicate node names with uppercase characters caused the export client runs functionality to go into an infinite loop.

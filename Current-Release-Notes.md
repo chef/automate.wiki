@@ -18,4 +18,4 @@ ICYMI: If you are upgrading from a version prior to 20190410001346, please read 
 
 ## Bug Fixes
 
-- Character Trouble: Duplicate node names with uppercase characters no longer causes the Client Runs export functionality to go into an infinite loop.
+- Character Trouble: Duplicate node names with uppercase characters no longer cause the Client Runs export functionality to go into an infinite loop.

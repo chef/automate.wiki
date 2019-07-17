@@ -6,7 +6,7 @@ ICYMI: If you are upgrading from a version prior to 20190410001346, please read 
 -
 
 ## Improvements
--
+- You can now configure the number of run msgs transformers used during ingestion of Chef Infra messages. 
 
 ## Bug Fixes
 -

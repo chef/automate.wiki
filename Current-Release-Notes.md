@@ -11,6 +11,7 @@ ICYMI: If you are upgrading from a version prior to 20190410001346, please read 
 - A number of fixes and improvements have been made to the CIS Ubuntu 16.04 v1.0.0 compliance profile.
 - `chef-automate airgap bundle create` now retries failed downloads of Habitat artifacts.
 - CBC-mode ciphers have been removed from our default cipher suite configuration.
+- `chef-automate backup restore` will attempt to restore the latest backup if no backup ID is given.
 
 ## Bug Fixes
 - Fixed an incorrect variable name in control SV-86877r3 of the STIG RHEL7 v002.003 compliance profile.

@@ -4,7 +4,6 @@ ICYMI: If you are upgrading from a version prior to 20190410001346, please read 
 
 ## Improvements
 
-- Customize This: You can now configure the number of run messages transformers used during ingestion of Chef Infra messages. 
 - Easily Read: We have improved the readability of the CIS RHEL and Ubuntu compliance profiles.
 - Check It Out: CIS Ubuntu 16.04 v1.0.0 compliance profile features a number of fixes and improvements.
 - Keeps Going: `chef-automate airgap bundle create` now retries failed downloads of Habitat artifacts.

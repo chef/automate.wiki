@@ -14,5 +14,5 @@ ICYMI: If you are upgrading from a version prior to 20190410001346, please read 
 ## Bug Fixes
 
 - That's Not My Name: Fixed an incorrect variable name in control SV-86877r3 of the STIG RHEL7 v002.003 compliance profile.
-- No More Mr. Mice Guy: `chef-automate stop` used to hang due to a bug, but no longer.
-- Hugs not Bugs: a bug related to HTTP_PROXY support in data-feed-service that would prevent Automate from starting in some configurations.
+- No More Mr. Mice Guy: `chef-automate stop` no longer hangs due to a bug.
+- Hugs not Bugs: A bug, related to HTTP_PROXY support in data-feed-service, previously prevented Automate from starting in some configurations, but we fixed that.

@@ -6,7 +6,7 @@ ICYMI: If you are upgrading from a version prior to 20190410001346, please read 
 -
 
 ## Improvements
-- Compliance search bar has been updated to look more like the client runs search bar.
+- Compliance search bar has been updated to have the same look as client runs search bar.
 - Performance improvements for multi-es node setups ingesting high load of Chef Infra reports (parallelization of bulk publisher for high loads: https://github.com/chef/automate/pull/927)
 
 ## Bug Fixes

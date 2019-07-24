@@ -6,10 +6,10 @@ ICYMI: If you are upgrading from a version prior to 20190410001346, please read 
 -
 
 ## Improvements
--
+- Performance improvements for multi-es node setups (parallelization of bulk publisher for high loads)
 
 ## Bug Fixes
--
+- Resolved issue where items further down in the alphabet did not show up as suggested values when suggested values exceeded 100 items (https://github.com/chef/automate/issues/690)
 
 ## Backward Incompatibilities
 -

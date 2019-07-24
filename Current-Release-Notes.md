@@ -6,7 +6,7 @@ ICYMI: If you are upgrading from a version prior to 20190410001346, please read 
 -
 
 ## Improvements
-- Performance improvements for multi-es node setups ingesting high load of Chef Infra reports (parallelization of bulk publisher for high loads)
+- Performance improvements for multi-es node setups ingesting high load of Chef Infra reports (parallelization of bulk publisher for high loads: https://github.com/chef/automate/pull/927)
 
 ## Bug Fixes
 - Resolved issue where items further down in the alphabet did not show up as suggested values when suggested values exceeded 100 items (https://github.com/chef/automate/issues/690)

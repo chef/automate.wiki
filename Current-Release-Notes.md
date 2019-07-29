@@ -6,7 +6,7 @@ ICYMI: If you are upgrading from a version prior to 20190410001346, please read 
 -
 
 ## Improvements
--
+- We've removed the shadows from the top-navigation and the left-navigation to make using Automate a little bit easier on your eyes.
 
 ## Bug Fixes
 -

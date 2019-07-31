@@ -7,9 +7,13 @@ ICYMI: If you are upgrading from a version prior to 20190410001346, please read 
 
 ## Improvements
 - We've removed the shadows from the top-navigation and the left-navigation to make using Automate a little bit easier on your eyes.
+- Updated the Automate version of InSpec to 4.7.18.
+- Increased the maximum number of suggestions on the Compliance page’s search bar to 100.
 
 ## Bug Fixes
--
+- Fixed the problem where the Compliance page’s search bar was missing some suggested values.
+- Fixed a bug where notifications were not being sent for some custom InSpec profiles.
+- Turned off browser form autocompletion for both the Client Runs and Compliance pages’ search bars. 
 
 ## Backward Incompatibilities
 -

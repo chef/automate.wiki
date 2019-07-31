@@ -13,7 +13,7 @@ ICYMI: If you are upgrading from a version prior to 20190410001346, please read 
 ## Bug Fixes
 - Fixed the problem where the Compliance page’s search bar was missing some suggested values.
 - Fixed a bug where notifications were not being sent for some custom InSpec profiles.
-- Turned off browser form autocompletion for both the Client Runs and Compliance pages’ search bars. 
+- Turned off browser form autocompletion for both the Client Runs and Compliance pages’ search bars—preventing that annoying box from showing up while entering a filter.
 
 ## Backward Incompatibilities
 -

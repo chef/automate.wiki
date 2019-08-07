@@ -5,8 +5,7 @@
 - Improved experience of managing local teams and their users.
 
 ## Bug Fixes
-- Input validation for IAM v2 policies now forbids policies without statements (which are invalid).
-- Periodic "Apply Rules" backend calls now only happen when using IAM v2.1 (beta) *and* having the permissions required. Gone is the constant stream of 403 responses for all users.
+- Periodic "Apply Rules" backend calls (returning 403 for most users) no longer happen on IAM v1.
 
 ## Backward Incompatibilities
 -

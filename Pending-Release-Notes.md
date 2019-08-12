@@ -1,8 +1,11 @@
 ## New Features
--
+- Both _SAML_ and _LDAP_ can now be configured at the same time, instead of having to choose only one.
 
 ## Improvements
--
+- Chef Organization and Chef Server filters have been moved from the left-navigation to the on-page filter box for both the Event Feed and Client Runs pages. This also improves the filtering experience by allowing you to filter by multiple Organizations and Servers and share and bookmark links that keep the filters applied.
+- We have added a filter box to the _Event Feed_ page which allows for filtering by Chef Organization, Chef Server, and Event Type.
+- Top Navigation Changes: _Event Feed_ can now be found under _Dashboards_, and _Client Runs_ can now be found under _Infrastructure_.
+- Compliance > Reports > Nodes now has filters for _Failed_, _Passed_, and _Skipped_ states
 
 ## Bug Fixes
 -

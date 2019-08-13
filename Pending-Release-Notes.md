@@ -6,6 +6,7 @@
 - We have added a filter box to the _Event Feed_ page which allows for filtering by Chef Organization, Chef Server, and Event Type.
 - Top Navigation Changes: _Event Feed_ can now be found under _Dashboards_, and _Client Runs_ can now be found under _Infrastructure_.
 - Compliance > Reports > Nodes now has filters for _Failed_, _Passed_, and _Skipped_ states
+- We improved keyboard accessibility on the Automate Sign in page
 
 ## Bug Fixes
 -

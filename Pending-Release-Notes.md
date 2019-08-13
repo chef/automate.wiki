@@ -9,7 +9,7 @@
 - We improved keyboard accessibility on the Automate Sign in page
 
 ## Bug Fixes
-- Resolved an issue that broke the UI for older browsers
+- Resolved UI failure in older browsers without native `customElements` support
 
 ## Backward Incompatibilities
 -

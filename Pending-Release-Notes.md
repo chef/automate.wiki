@@ -10,6 +10,7 @@
 
 ## Bug Fixes
 - Resolved UI failure in older browsers without native `customElements` support.
+- Fix bug where the "Mark Nodes Missing" data lifecycle job would be run with the wrong threshold.
 
 ## Backward Incompatibilities
 -

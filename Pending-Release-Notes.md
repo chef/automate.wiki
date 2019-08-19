@@ -1,6 +1,6 @@
 ## New Features
 
-- Why Not Both?: You can now configure Automate to use both LDAP and SAML, rather than choosing only one. However, you can configure only one use of a LDAP or SAML service.
+- Why Not Both?: You can now configure Automate to use both LDAP and SAML, rather than choosing between the two. You're now able to choose up to one provider each for both LDAP and SAML.
 
 ## Improvements
 

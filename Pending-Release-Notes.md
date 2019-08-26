@@ -1,12 +1,8 @@
-## New Features
--
-
 ## Improvements
-- InSpec bumped to version 4.12.0
+
+- Bumped: We updated the InSpec version included with Automate to version 4.12.0.
 
 ## Bug Fixes
-- Prevent empty string suggestions being returned for the 'Error Message' filter type on Client Runs (https://github.com/chef/automate/pull/1235)
-- Resolved bug where clicking on a past Chef Infra run from the run history sidebar incorrectly navigated the user back to the nodes list (https://github.com/chef/automate/pull/1298)
 
-## Backward Incompatibilities
--
+- Searching for Something: We now prevent empty string suggestions from being returned for the 'Error Message' filter type in the Client Runs search.
+- No Detours: Clicking on a past Chef Infra run from Run History would incorrectly navigate the user back to the Client Runs nodes list rather than the Node Details page, but no longer!

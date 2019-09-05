@@ -1,5 +1,6 @@
 ## New Features
-- The Asset Store now includes a compliance profile for CIS MacOS 10.13 v1.0.0
+- The Asset Store now includes compliance profiles for CIS MacOS 10.13 v1.0.0
+- The Asset Store now includes compliance profiles for CIS AWS v1.0.0 - this provides both a Level 1 and Level 2 profile and supersedes the previously released "Foundations" profile, which is no longer available in the Asset Store.
 
 ## Improvements
 -

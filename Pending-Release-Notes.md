@@ -11,6 +11,7 @@
 - Compliance profile for CIS Windows 2016 v1.1.0 - fixed a bug where controls for security policy depended on a specific ordering of results, when the ordering is not significant.
 - Compliance profile for CIS RHEL 7 v2.2.0 - fixed the expected result of control 4.1.12 to not expect the option `-S all`, in line with CIS's recommendation.
 - Compliance profile for CIS Ubuntu 18.04 - fixed the logic in control 4.1.7 to match CIS's recommendation. 
+- Corrected the metadata for compliance profiles for STIGs so that they use valid semver version strings.
 
 ## Backward Incompatibilities
 -

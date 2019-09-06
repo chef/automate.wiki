@@ -14,4 +14,14 @@
 - Corrected the metadata for compliance profiles for STIGs so that they use valid semver version strings.
 
 ## Backward Incompatibilities
--
+- The `data-lifecycle-service` has been removed and data retention is now configured on a per-service and per-policy basis though remote procedure calls to individual services. During the upgrade, any configured service retention settings will be migrated. After the upgrade has completed, configuration of data retention with `chef-automate config` is no longer supported. See the [data retention documentation for more information](https://automate.chef.io/docs/configuration/#data-retention) on configuring retention policies. After upgrade, the following configuration keys will not be accepted:
+```toml
+[compliance.v1.sys.retention]
+  compliance_report_days = 1
+[event_feed_service.v1.sys.service]
+  purge_event_feed_after_days = 1
+[ingest.v1.sys.service]
+  purge_converge_history_after_days = 1
+  purge_actions_after_days = 1
+[data_lifecycle]
+```

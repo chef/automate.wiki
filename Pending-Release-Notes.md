@@ -18,7 +18,8 @@
 
 ## Backward Incompatibilities
 
-- The `data-lifecycle-service` component has been removed. Data retention is now configured on a per-service and per-policy basis though remote procedure calls to individual services. During the upgrade to this version, any configured service retention settings will be migrated as is. After the upgrade has completed, configuration of data retention with `chef-automate config` will no longer supported. See the [data retention documentation for more information](https://automate.chef.io/docs/configuration/#data-retention) on configuring retention policies. - After the upgrade to this version, the following configuration keys will not be accepted:
+- The `data-lifecycle-service` component has been removed. Data retention is now configured on a per-service and per-policy basis though remote procedure calls to individual services. During the upgrade to this version, any configured service retention settings will be migrated as is. After the upgrade has completed, configuration of data retention with `chef-automate config` will no longer supported. See the [data retention documentation for more information](https://automate.chef.io/docs/configuration/#data-retention) on configuring retention policies. 
+- After the upgrade to this version, the following configuration keys will not be accepted:
     - compliance.v1.sys.retention.compliance_report_days
     - event_feed_service.v1.sys.service.purge_event_feed_after_days
     - ingest.v1.sys.service.purge_converge_history_after_days

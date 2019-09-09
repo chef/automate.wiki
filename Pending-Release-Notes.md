@@ -1,7 +1,7 @@
 ## New Features
 
 - New!: Check out the now available compliance profiles for CIS MacOS 10.13 v1.0.0.
-- Level Up: Compliance profiles for CIS AWS v1.0.0 now provide both a Level 1 and Level 2 profile, and supersedes the previously released "Foundations" profile, which is no longer available in the Asset Store.
+- Level Up: Compliance profiles for CIS AWS v1.0.0 now provide both a Level 1 and Level 2 profile, and supersedes the previously released "Foundations" profile, which is no longer available in the _Profiles_ page.
 
 ## Improvements
 

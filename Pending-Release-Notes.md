@@ -1,9 +1,12 @@
 ## New Features
 - Compliance reporting now saves the selected filters in the url - meaning you can now share a copied url from compliance reporting and ALL THE FILTERS WILL BE APPLIED! (https://github.com/chef/automate/pull/1268)
+- You can now use the trend graph in compliance reporting to select a date for the calendar filter. Simply find the date you're interested in on the trend graph, click, and watch the page update with the new date filter!
+- Compliance reporting bubble graphs are now "clickable"! Click on one of the bubbles to apply the desired filter.
 
 ## Improvements
 - Entering an invalid url will now redirect users to the event feed page, bringing consistency to our landing page.
 - API support for filtering by controls tags as well as getting suggestions on control tags.
+- Compliance reporting search bar has been updated to use "Chef Organization" and "Chef Tag" where it was previously "Organization" and "Chef Tags", done for consistency with client runs search bar.
 
 ## Bug Fixes
 - Chef tags are now exported in the client runs json export! (https://github.com/chef/automate/pull/1578)

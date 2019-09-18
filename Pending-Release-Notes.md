@@ -10,6 +10,7 @@
 
 ## Bug Fixes
 - Chef tags are now exported in the client runs json export! (https://github.com/chef/automate/pull/1578)
+- Fixed a bug that caused the Client Runs Run History panel to close when filtering by date.
 
 ## Backward Incompatibilities
 -

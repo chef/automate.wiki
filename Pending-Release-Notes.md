@@ -2,6 +2,9 @@
 - Compliance reporting now saves the selected filters in the url - meaning you can now share a copied url from compliance reporting and ALL THE FILTERS WILL BE APPLIED! (https://github.com/chef/automate/pull/1268)
 - You can now use the trend graph in compliance reporting to select a date for the calendar filter. Simply find the date you're interested in on the trend graph, click, and watch the page update with the new date filter!
 - Compliance reporting bubble graphs are now interactive! Click on one of the bubbles to apply the desired filter.
+- Compliance includes new profiles:
+  - CIS Apple MacOS 10.13 v1.0.0
+  - STIG Windows Server 2019 V1R1
 
 ## Improvements
 - Entering an invalid url will now redirect users to the event feed page, bringing consistency to our landing page.

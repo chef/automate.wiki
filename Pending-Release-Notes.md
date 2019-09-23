@@ -15,6 +15,7 @@
 - Chef tags are now exported in the client runs json export! (https://github.com/chef/automate/pull/1578)
 - Fixed a bug that caused the Client Runs Run History panel to close when filtering by date.
 - Fixed several controls in the CIS Windows Server 2016 v1.1.0 compliance profile where REG_MULTI_SZ registry keys were not being correctly tested.
+- Fixed a bug where stale user membership data was loaded briefly on the team details page
 
 ## Backward Incompatibilities
 -

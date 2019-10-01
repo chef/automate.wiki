@@ -2,6 +2,8 @@
 - Compliance reporting now saves the selected filters in the url - meaning you can now share a copied url from compliance reporting and ALL THE FILTERS WILL BE APPLIED! (https://github.com/chef/automate/pull/1268)
 - You can now use the trend graph in compliance reporting to select a date for the calendar filter. Simply find the date you're interested in on the trend graph, click, and watch the page update with the new date filter!
 - Compliance reporting bubble graphs are now interactive! Click on one of the bubbles to apply the desired filter.
+- Filter by control tag in the compliance reporting ui. This is new functionality and we are still working out some small bugs, so please be patient! We're working on some improvements now.
+- New endpoint to list controls in compliance reporting: a2-url/compliance/reporting/controls
 - Compliance includes new profiles:
   - CIS Apple MacOS 10.13 v1.0.0
   - STIG Windows Server 2019 V1R1

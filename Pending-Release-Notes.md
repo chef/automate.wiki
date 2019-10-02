@@ -14,6 +14,7 @@
 - Consistency: Entering an invalid url will now redirect users to the _Event Feed_ page.
 - New, Yet the Same: The Compliance Reports search bar has been updated to use "Chef Organization" and "Chef Tag" instead of "Organization" and "Chef Tags," which is consistent with the _Client Runs_ search bar.
 - Are You Sure?: When deleting a node credential, a confirmation dialog box will now appear before executing the delete query.
+- Release manifests signatures are now verified during installation and upgrade.
 
 ## Bug Fixes
 
@@ -22,4 +23,6 @@
 - Improvement: Fixed several controls in the CIS Windows Server 2016 v1.1.0 compliance profile where REG_MULTI_SZ registry keys were not being correctly tested.
 - Squashed: Resolved a bug where stale user membership data would load briefly on the _Team Details_ page.
 - Uncovered: Long profile titles and descriptions are no longer partially covered by action buttons.
-- Time Travel: Fixed an issue in Compliance Reports where clicking on a day in the previous or next month on the calendar widget incorrectly selected that day in the currently selected month. 
+- Time Travel: Fixed an issue in Compliance Reports where clicking on a day in the previous or next month on the calendar widget incorrectly selected that day in the currently selected month.
+- Fixed a bug where restoring an Elasticsearch snapshot with many indices.
+- Fixed a bug where the data lifecycle scheduled jobs would execute.

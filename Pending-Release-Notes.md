@@ -20,6 +20,7 @@
 - Fixed several controls in the CIS Windows Server 2016 v1.1.0 compliance profile where REG_MULTI_SZ registry keys were not being correctly tested.
 - Fixed a bug where stale user membership data was loaded briefly on the team details page
 - Fixed an issue where long profile titles and descriptions would be partially covered by action buttons.
+- Fixed an issue where clicking on a date in the previous or next month on the calendar widget on compliance reporting incorrectly selected that date in the currently selected month. (
 
 ## Backward Incompatibilities
 -

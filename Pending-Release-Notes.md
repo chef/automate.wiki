@@ -5,7 +5,7 @@
 -
 
 ## Bug Fixes
-- 
+- Resolved a bug where viewing scan results from the profile details view did not correctly apply the control filter, distorting status results.
 
 ## Backward Incompatibilities
 -

@@ -1,5 +1,5 @@
 ## New Features
--
+- New API endpoint to download historical reports for a node: `curl --insecure -H "api-token: token-val" https://a2-url/api/v0/cfgmgmt/reports/export -d '{"output_type":"json","node_id":"68656f04-c3d6-4fd7-ab9d-cf46b55587ae"}'. Respects time filters.
 
 ## Improvements
 -

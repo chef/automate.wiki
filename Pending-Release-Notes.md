@@ -3,6 +3,7 @@
 
 ## Improvements
 - _Client Run_ filter suggestions now display names with accurate casing.
+- Controls tab in compliance reporting now has the total amount of controls in the tab header
 
 ## Bug Fixes
 - Fixed a bug that caused some displays of local time to be labeled as UTC, now those correctly display UTC time. 

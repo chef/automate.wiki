@@ -10,7 +10,7 @@
 ## Backward Incompatibilities
 -
 
-## Beta Features
+## Beta Updates
 ### IAM v2
 - 
 

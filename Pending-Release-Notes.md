@@ -15,4 +15,4 @@
 - 
 
 ### Applications
-- 
+- Resolved bug where disconnected services were not reconnecting despite sending a new health check message.

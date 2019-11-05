@@ -2,10 +2,10 @@
 -
 
 ## Improvements
--
+- The default worker count for scan job workers will now be calculated based on available CPU. The default will now be numCPUs + 2 (min: 2, max:10), where it was previously 10 unless user-configured.
 
 ## Bug Fixes
--
+- 
 
 ## Backward Incompatibilities
 -

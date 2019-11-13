@@ -2,10 +2,10 @@
 -
 
 ## Improvements
--
+- Improved the compliance date selector label, and the compliance scan job schedule date selector and adjusted them both to use UTC time
 
 ## Bug Fixes
--
+- Addressed a button wrapping issue on compliance pages
 
 ## Backward Incompatibilities
 -
@@ -15,4 +15,4 @@
 - 
 
 ### Identity and Access Management v2
-- 
+- When creating a project we now automatically create owner, editor, and viewer policies for that project

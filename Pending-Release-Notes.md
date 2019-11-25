@@ -13,6 +13,7 @@
 - Auth related pages in the UI will load much faster
 - Compliance related UI pages now use the 3-dot control menu to improve the experience on smaller screens
 - Event feed now displays all dates and times in UTC
+- Users now have the ability to sign out if their license has expired
 
 ## Bug Fixes
 

@@ -19,6 +19,7 @@
 - Fixed an issue with control 4.1.6 in the CIS Ubuntu 18.04 compliance profile
 - Fixed control 1.4.3 in the CIS CentOS 7 compliance profile so that it will match either  either `/usr/sbin/sulogin` or `/sbin/sulogin`
 - Fixed control 4.1.12 in the CIS CentOS 7 compliance profile so that it correctly tests auditd entries.
+- Fixed bug in the UI that caused menus in the top nav to display behind the loading overlay.
 
 ## Backward Incompatibilities
 

@@ -12,6 +12,7 @@
 - Provide an http `/status` endpoint (and documentation!) for monitoring a Chef Automate installation.
 - Auth related pages in the UI will load much faster
 - Compliance related UI pages now use the 3-dot control menu to improve the experience on smaller screens
+- Event feed now displays all dates and times in UTC
 
 ## Bug Fixes
 

@@ -35,4 +35,4 @@
 
 - When creating a project we now automatically create owner, editor, and viewer policies for that project
 - It is now possible to [configure the project limit](https://automate.chef.io/docs/iam-v2-guide/#configuring-project-limit)
-- Custom roles may not be deleted directly from the UI.
+- Custom roles may now be deleted directly from the UI.

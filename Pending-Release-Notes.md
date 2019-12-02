@@ -1,6 +1,6 @@
 ## New Features
 
-- API docs are live! Check it out [on the automate docs site](https://automate.chef.io/docs/api). This is a work in progress, expect to see more documentation being added over the next few months.
+- [API docs](https://automate.chef.io/docs/api) are live! This is a work in progress, expect to see more documentation being added over the next few months.
 - New endpoint: export historical reports for a node (`curl --silent --insecure -H "api-token: token" https://a2-url/api/v0/compliance/reporting/node/export -d '{"type":"json","filters":[{"type": "node_id", "values": ["7cd60e64-addf-3aa9-ae01-a1cbfe1cdda1"]}, {"type":"start_time","values":["2019-10-16T00:00:00Z"]},{"type":"end_time","values":["2019-11-27T23:59:59Z"]}]}'> out.txt`)
 - InSpec profiles for new STIGs are now available
   - RHEL 6 V1R25

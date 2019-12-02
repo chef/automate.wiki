@@ -36,3 +36,4 @@
 - When creating a project we now automatically create owner, editor, and viewer policies for that project
 - It is now possible to [configure the project limit](https://automate.chef.io/docs/iam-v2-guide/#configuring-project-limit)
 - Custom roles may now be deleted directly from the UI.
+- Fixed bug that prevented email addresses to be used when adding member expressions in the UI.

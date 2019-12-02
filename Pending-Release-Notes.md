@@ -1,5 +1,7 @@
 ## New Features
 
+- API docs are live! Check it out [on the automate docs site](https://automate.chef.io/docs/api). This is a work in progress, expect to see more documentation being added over the next few months.
+- New endpoint: export historical reports for a node (`curl --silent --insecure -H "api-token: token" https://a2-url/api/v0/compliance/reporting/node/export -d '{"type":"json","filters":[{"type": "node_id", "values": ["7cd60e64-addf-3aa9-ae01-a1cbfe1cdda1"]}, {"type":"start_time","values":["2019-10-16T00:00:00Z"]},{"type":"end_time","values":["2019-11-27T23:59:59Z"]}]}'> out.txt`)
 - InSpec profiles for new STIGs are now available
   - RHEL 6 V1R25
   - RHEL 7 V2R5
@@ -14,6 +16,8 @@
 - Compliance related UI pages now use the 3-dot control menu to improve the experience on smaller screens
 - Event feed now displays all dates and times in UTC
 - Users now have the ability to sign out if their license has expired
+- Added the ability to filter by a control tag that does not have values in compliance reporting UI
+- Allow users to specify a default region to use when accessing the AWS API with an AWS Node Integration
 
 ## Bug Fixes
 
@@ -21,6 +25,7 @@
 - Fixed control 1.4.3 in the CIS CentOS 7 compliance profile so that it will match either  either `/usr/sbin/sulogin` or `/sbin/sulogin`
 - Fixed control 4.1.12 in the CIS CentOS 7 compliance profile so that it correctly tests auditd entries.
 - Fixed bug in the UI that caused menus in the top nav to display behind the loading overlay.
+- Compliance export fields with more than 32k characters in a cell will be truncated to avoid excel reading errors
 
 ## Backward Incompatibilities
 
@@ -29,7 +34,10 @@
 ## Beta Features
 ### Applications
 
-- 
+- API refactor for consistency (https://github.com/chef/automate/pull/2071)
+- Deleted the disconnected service CLI command
+- Resolved timewizard filtering bug
+- Updated apps url paths from beta -> v0
 
 ### Identity and Access Management v2
 

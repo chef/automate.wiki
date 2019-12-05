@@ -30,6 +30,10 @@
 
 -
 
+## Known Issues
+
+- Formatting issues with the profile search input and node integration create/edit inputs. This will be resolved in the next release. (https://github.com/chef/automate/issues/2380)
+
 ## Beta Features
 ### Applications
 

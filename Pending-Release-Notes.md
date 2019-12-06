@@ -7,6 +7,7 @@
   - RHEL 7 V2R5
   - Windows 2012 and 2012 R2 (member server) V2R17
   - Windows Server 2016 V1R11
+- An InSpec profile for the CIS Debian Linux 9 v1.0.0 benchmark is now available.
 
 ## Improvements
 
@@ -24,6 +25,7 @@
 - Fixed an issue with control 4.1.6 in the CIS Ubuntu 18.04 compliance profile
 - Fixed control 1.4.3 in the CIS CentOS 7 compliance profile so that it will match either  either `/usr/sbin/sulogin` or `/sbin/sulogin`
 - Fixed control 4.1.12 in the CIS CentOS 7 compliance profile so that it correctly tests auditd entries.
+- The compliance profile for CIS OSX 10.13 v1.0.0 no longer attempts to pull InSpec resource code from GitHub.
 - Compliance export fields with more than 32k characters in a cell will be truncated to avoid excel reading errors
 
 ## Backward Incompatibilities

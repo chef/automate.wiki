@@ -13,7 +13,7 @@ Editor's Note: _"-ized"_ is used in this edition of release notes as a shorthand
 
 ## Bug Fixes
 - Sensibilized: Previously if you passed `/path/to/backupid/` to restore, it would interpret that..., well, let's just say in a way that didn't make sense, wanting to see only `/path/to/backupid`. Now, the system is tolerant of that final virgule.
-- Compensated: Users on SLES have seen Automate fail to start with the message "fork rejected by pids controller". This was due to SLES having a low `DefaultMaxTasks` by default. Setting it now to infinity in our configuration eliminates this source of error.
+- Compensated: Users on SLES have seen Automate fail to start with the message "fork rejected by pids controller". This was due to SLES having a low `DefaultMaxTasks` by default. Setting it to 8192 in our configuration eliminates this source of error.
 - Restored: during recent layout updates we apparently lost input styles on a random assortment of input fields. Those have now resumed their normal, happy, uniform styles.
 - Fixed: Menus in the top navigation were displaying behind the "working..." (Chef spinner) overlay.
 - Constantized: Names and tags on ingested nodes (nodes with no manager) were editable, but those should be invariant, collected at ingestion time from the chef-client and inspec reports. Other fields (credential id for the node or backend, port, host information, etc.) remain editable.

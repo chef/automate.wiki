@@ -1,5 +1,4 @@
 ## New Features
-- Exposed: The output of Habitat health checks is now exposed via the applications APIs.
 - Initialized: Working towards support of InSpec waivers.
 
 ## Improvements
@@ -20,7 +19,7 @@
 ## Beta Features
 
 ### Applications
--
+-  Exposed: The output of Habitat health checks is now exposed via the applications APIs.
 
 ### Identity and Access Management v2
 - Quickened: Loading of the projects list page has been substantially improved by removing a network call per project.

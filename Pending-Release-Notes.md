@@ -2,7 +2,6 @@ Editor's Note: _"-ized"_ is used in this edition of release notes as a shorthand
 
 ## New Features
 - Initialized: Working towards support of InSpec waivers.
-- Added: We added a new configuration lifecycle method (`ConfigureProducts`) where a service can do things with the products that are deployed.
 
 ## Improvements
 - Updated: Automate is now using Habitat 0.90.6, ElasticSearch 6.8.3, and OpenJDK 11.

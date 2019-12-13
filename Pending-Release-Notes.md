@@ -11,6 +11,7 @@
 - Sensibilized: Previously if you passed `/path/to/backupid/` to restore, it would interpret that..., well, let's just say in a way that didn't make sense, wanting to see only `/path/to/backupid`. Now, the system is tolerant of that final virgule.
 - Compensated: Users on SLES have seen Automate fail to start with the message "fork rejected by pids controller". This was due to SLES having a low `DefaultMaxTasks` by default. Setting it now to infinity in our configuration eliminates this source of error.
 - Restored: during recent layout updates we apparently lost input styles on a random assortment of input fields. Those have now resumed their normal, happy, uniform styles.
+- Fixed an issue that caused menus in the top navigation to display behind the loading overlay.
 
 ## Backward Incompatibilities
 -
@@ -22,6 +23,5 @@
 
 ### Identity and Access Management v2
 - Quickened: Loading of the projects list page has been substantially improved by removing a network call per project.
-- Rendered: The Project and Profile dropdowns were hidden behind the chef-loading-spinner; fixed!
 - Re-ordered: Upon selecting <kbd>Update Projects</kbd>, the percentage done would sometimes start at 100% then quickly reset due to a minor race condition, which has been fixed.
 - While the global project picker is open (as you are deciding which projects to tick off), your choices previously would have gotten lost due to the periodic auto-refresh of that contained project list. Now, the auto-refresh is disabled until you have finalized your choices and closed the project picker.

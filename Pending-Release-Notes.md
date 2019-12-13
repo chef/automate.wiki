@@ -6,7 +6,6 @@
 - Clarified: When an earlier bug (where purge workflows would be queued up, but would not run because nothing was listening for them) was fixed, people were confused by why Automate was deleting data on purging. More confusingly, the policy that would be used was the old one and not the current one as a workflow had been queued but not executed. We don't want these to run, so if each step of the purge does not happen within 10 minutes of when it was requested to happen, we now fail.
 - Bite-sized: Compliance profiles now have server-side filtering and pagination. To maintain backward compatibility, only requests with the `per_page` parameter set to a non-default value (i.e., other than zero) will be paginated.
 - Condensed: Client and compliance run detail views now have "info accordions".
-- Freshened: The license-about-to-expire banner has been moved from the top of the main pane to the top of the page, making for a cleaner display.
 
 ## Bug Fixes
 - Sensibilized: Previously if you passed `/path/to/backupid/` to restore, it would interpret that..., well, let's just say in a way that didn't make sense, wanting to see only `/path/to/backupid`. Now, the system is tolerant of that final virgule.

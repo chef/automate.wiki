@@ -17,6 +17,7 @@ Editor's Note: _"-ized"_ is used in this edition of release notes as a shorthand
 - Restored: during recent layout updates we apparently lost input styles on a random assortment of input fields. Those have now resumed their normal, happy, uniform styles.
 - Fixed: Menus in the top navigation were displaying behind the "working..." (Chef spinner) overlay.
 - Constantized: Names and tags on ingested nodes (nodes with no manager) were editable, but those should be invariant, collected at ingestion time from the chef-client and inspec reports. Other fields (credential id for the node or backend, port, host information, etc.) remain editable.
+- Cleaned up some of the scanning functionality to ensure errors (when they exist) are always reported.
 
 ## Backward Incompatibilities
 - _None_

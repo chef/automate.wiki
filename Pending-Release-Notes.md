@@ -1,37 +1,36 @@
-Editor's Note: _"-ized"_ is used in this edition of release notes as a shorthand for "made into _x_"--totally improper use of grammar... but fun. Example: "made into fruit" becomes "fruitized".
-
 ## New Features
-- Initialized: Working towards support of InSpec waivers.
+
+- Groundwork: We added some initial back-end and API support for Chef InSpec Waivers with more work to continue in the new year. 
 
 ## Improvements
-- Updated: Automate is now using Habitat 0.90.6, ElasticSearch 6.8.3, and OpenJDK 11.
-- Whacked-a-mole: Periodic `npm audit` popped up a few vulnerabilities that were resolved. (No actual moles were harmed while doing this.)
-- Clarified: When an earlier bug (where purge workflows would be queued up, but would not run because nothing was listening for them) was fixed, people were confused by why Automate was deleting data on purging. More confusingly, the policy that would be used was the old one and not the current one as a workflow had been queued but not executed. We don't want these to run, so if each step of the purge does not happen within 10 minutes of when it was requested to happen, we now fail.
-- Bite-sized: Compliance profiles now have server-side filtering and pagination. To maintain backward compatibility, only requests with the `per_page` parameter set to a non-default value (i.e., other than zero) will be paginated.
-- Client run and compliance node detail views now display more metadata.
-- Documented: Added a new section to the API docs on our authentication header format (per the OpenAPI specs for security definitions objects).
+
+- Level Up: Chef Automate now uses Habitat 0.90.6, ElasticSearch 6.8.3, and OpenJDK 11.
+- Whack-a-mole: We resolved a few vulnerabilities that popped up from our periodic `npm audit`. (No actual moles were harmed.)
+- No Dawdling: Purges will now fail if each step of the purge does not happen within 10 minutes of scheduled execution. 
+- Bite-sized: Compliance profiles now have server-side filtering and pagination! To maintain backward compatibility, only requests with the `per_page` parameter set to a non-default value, other than zero, will be paginated.
+- All the Metadata!: Client Run and Compliance Node detail views now display more metadata.
+- What's Up, Doc?: The API docs features a new section on our authentication header format, which follows the OpenAPI specifications for security definition objects.
 
 ## Bug Fixes
-- Sensibilized: Previously if you passed `/path/to/backupid/` to restore, it would interpret that..., well, let's just say in a way that didn't make sense, wanting to see only `/path/to/backupid`. Now, the system is tolerant of that final virgule.
-- Compensated: Users on SLES have seen Automate fail to start with the message "fork rejected by pids controller". This was due to SLES having a low `DefaultMaxTasks` by default. Setting it to 8192 in our configuration eliminates this source of error.
-- Restored: during recent layout updates we apparently lost input styles on a random assortment of input fields. Those have now resumed their normal, happy, uniform styles.
-- Fixed: Menus in the top navigation were displaying behind the "working..." (Chef spinner) overlay.
-- Constantized: Names and tags on ingested nodes (nodes with no manager) were editable, but those should be invariant, collected at ingestion time from the chef-client and inspec reports. Other fields (credential id for the node or backend, port, host information, etc.) remain editable.
-- Cleaned up some of the scanning functionality to ensure errors (when they exist) are always reported.
 
-## Backward Incompatibilities
-- _None_
+- Desensitized: The system now tolerates the final virgule in file paths, such as `/path/to/backupid/`. Previously, when passing a file path for backup purposes, only file paths with the last `/` removed would work, such as `/path/to/backupid`.
+- Rock On: We changed our configuration to avoid a low `DefaultMaxTasks` constraint for users on SUSE Linux Enterprise Server (SLES). Chef Automate failures with the error message "fork rejected by pids controller" should no longer appear.
+- Restored: Input styles on a random assortment of input fields resumed their normal, happy, and uniform styles after recent layout updates.
+- Working...: Menus in the top navigation no longer display behind the progress spinner overlay.
+- Permanent Marker: Users may no longer change the name of the name or tags on ingested nodes, or nodes with no manager, but other ingested nodes fields may be edited. 
+- Noted: Clean up of the scanning functionality ensures that errors, when they exist, are always reported.
 
 ## Beta Features
-
 ### Applications
-- Exposed: The output of Habitat health checks is now exposed via the applications APIs.
-- Suppressed: Selecting a service filter with zero services in the Applications tab was causing a new service group to be selected; that has been vanquished, quelled, and stamped out.
-- Corrected: When a status filter is selected on the Applications tab, the user's selection for current service group, status filter for services, and current page on the services list, were being reset. Now the service group selection gets reset only when the service group content loads but does not contain the selected service group.
-- Reversed: The Applications tab switched current and previous status when generating "timewizard" messages.
-- Offed-by-one: Small performance improvement by avoiding a double fetch of data.
+
+- API It Up: The output of Habitat health checks is now exposed via the Applications APIs.
+- Expected Behavior: Selecting a health status filter with zero services in the _Service Group_ Details sidebar no longer causes a new service group to be selected.
+- Steady: Selecting a new health status filter on the _Service Group_ table will only change the _Service Group_ Details sidebar if the new health status filter results do not include the currently selected Service Group.
+- Reversed: The _Service Groups_ display used to switch current and previous health statuses when generating messages about health status changes, but we fixed this.
+- Keep It Simple: Note a small performance improvement by avoiding a double fetch of data.
 
 ### Identity and Access Management v2
-- Quickened: Loading of the projects list page has been substantially improved by removing a network call per project.
-- Re-ordered: Upon selecting <kbd>Update Projects</kbd>, the percentage done would sometimes start at 100% then quickly reset due to a minor race condition, which has been fixed.
-- While the global project picker is open (as you are deciding which projects to tick off), your choices previously would have gotten lost due to the periodic auto-refresh of that contained project list. Now, the auto-refresh is disabled until you have finalized your choices and closed the project picker.
+
+- Speedy: Experience a substantially faster loading of the _Projects List_ page, since we removed a network call per project.
+- Re-ordered: The percentage done display now progresses correctly after selecting the _Update Projects_ button. Previously, the percentage done display would sometimes start at 100% and then quickly reset due to a minor race condition.
+- Stand Still: The _Global Project Filter_ no longer auto-refreshes its project list while you select your project(s). Previously, users lost their selection due to the periodic auto-refresh of the displayed project list.

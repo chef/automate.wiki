@@ -1,15 +1,15 @@
 ## New Features
 
-- Groundwork: We added some initial back-end and API support for Chef InSpec Waivers with more work to continue in the new year. 
+- Groundwork: We added some initial back-end and API support for Chef InSpec Waivers with more work to continue in the new year.
 
 ## Improvements
 
 - Level Up: Chef Automate now uses Habitat 0.90.6, ElasticSearch 6.8.3, and OpenJDK 11.
 - Whack-a-mole: We resolved a few vulnerabilities that popped up from our periodic `npm audit`. (No actual moles were harmed.)
-- No Dawdling: Purges will now fail if each step of the purge does not happen within 10 minutes of scheduled execution. 
+- No Dawdling: Purges will now fail if each step of the purge does not happen within 10 minutes of scheduled execution.
 - Bite-sized: Compliance profiles now have server-side filtering and pagination! To maintain backward compatibility, only requests with the `per_page` parameter set to a non-default value, other than zero, will be paginated.
 - All the Metadata!: Client Run and Compliance Node detail views now display more metadata.
-- What's Up, Doc?: The API docs features a new section on our authentication header format, which follows the OpenAPI specifications for security definition objects.
+- What's Up, Doc?: The [API docs](https://automate.chef.io/docs/api/) feature a new section on our authentication header format, which follows the OpenAPI specifications for security definition objects.
 
 ## Bug Fixes
 
@@ -17,7 +17,7 @@
 - Rock On: We changed our configuration to avoid a low `DefaultMaxTasks` constraint for users on SUSE Linux Enterprise Server (SLES). Chef Automate failures with the error message "fork rejected by pids controller" should no longer appear.
 - Restored: Input styles on a random assortment of input fields resumed their normal, happy, and uniform styles after recent layout updates.
 - Working...: Menus in the top navigation no longer display behind the progress spinner overlay.
-- Permanent Marker: Users may no longer change the name of the name or tags on ingested nodes, or nodes with no manager, but other ingested nodes fields may be edited. 
+- Permanent Marker: Users may no longer edit the name or tags on ingested nodes, or nodes with no manager, but other ingested nodes fields may be edited.
 - Noted: Clean up of the scanning functionality ensures that errors, when they exist, are always reported.
 
 ## Beta Features

@@ -5,7 +5,7 @@
 -
 
 ## Bug Fixes
--
+- Fixed a bug that caused selecting the last day of the year on the date filter on the compliance reports page to show all data for the entire year
 
 ## Backward Incompatibilities
 -

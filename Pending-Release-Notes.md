@@ -18,3 +18,4 @@
 - A project now needs to have zero ingest rules and be up-to-date in order to be deleted
 - Fixed a bug that caused errors to be displayed poorly when adding users to teams and when adding members to policies
 - Improvements to the accuracy of project update progress percentage
+- Underscores are no longer changed to hyphens when creating teams, tokens, and projects using the UI

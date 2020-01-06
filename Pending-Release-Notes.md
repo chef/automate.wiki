@@ -2,10 +2,11 @@
 -
 
 ## Improvements
--
+- Version Catch-ups: Third-party packages used in the UI have been brought up-to-date as much as possible (exceptions are noted in the component's readme. Also, the version of node.js itself has been updated to v12.
 
 ## Bug Fixes
 - Fixed a bug that caused selecting the last day of the year on the date filter on the compliance reports page to show all data for the entire year
+- Found and fixed a couple minor errors on the browser console (mostly harmless, at most having needed an extra browser refresh previously).
 
 ## Backward Incompatibilities
 -

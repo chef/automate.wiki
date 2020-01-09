@@ -7,6 +7,7 @@
 ## Bug Fixes
 - Fixed a bug that caused selecting the last day of the year on the date filter on the compliance reports page to show all data for the entire year
 - Found and fixed a couple minor errors on the browser console (mostly harmless, at most having needed an extra browser refresh previously).
+ - The compliance profiles for CIS Azure Foundations v1.1.0 have a performance fix to control 1.3 that limits the query of AD users to only Guest users.
 
 ## Backward Incompatibilities
 -

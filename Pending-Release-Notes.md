@@ -2,7 +2,7 @@
 -
 
 ## Improvements
-- Version Catch-ups: Third-party packages used in the UI have been brought up-to-date as much as possible (exceptions are noted in the component's readme. Also, the version of node.js itself has been updated to v12.
+- Version Catch-ups: Third-party packages used in the UI have been brought up-to-date as much as possible (exceptions are noted in the component's readme). Also, the version of node.js itself has been updated from v10 to v12.
 - Specifying multiple control filters on compliance reporting export returns only those controls.
 
 

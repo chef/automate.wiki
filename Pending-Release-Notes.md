@@ -29,4 +29,4 @@
 - Fixed a bug that caused errors to be displayed poorly when adding users to teams and when adding members to policies
 - Improvements to the accuracy of project update progress percentage
 - Underscores are no longer changed to hyphens when creating teams, tokens, and projects using the UI
-- IAM related error messages now use "members" instead of "subjects" to align with IAM v2
+- IAM related error messages now use "members" instead of "subjects" to align with [IAM v2](https://automate.chef.io/docs/iam-v2-overview/#members-and-policies)

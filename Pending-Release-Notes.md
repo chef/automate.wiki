@@ -20,7 +20,7 @@
 
 ## Beta Features
 ### Applications
-- We added applications related [API docs](https://automate.chef.io/docs/api/)
+- We added applications related [API docs](https://automate.chef.io/docs/api/) for [Service Groups and Services](https://automate.chef.io/docs/api/#tag/service_groups) and for [Service Management](https://automate.chef.io/docs/api/#tag/retention)
 - Filter service groups and services by disconnected status.
 - Removed backend feature flag.
 

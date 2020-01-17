@@ -1,5 +1,5 @@
 ## New Features
--
+- InSpec profiles for the CIS RHEL 8 v1.0.0 benchmark are now available.
 
 ## Improvements
 - Version Catch-ups: Third-party packages used in the UI have been brought up-to-date as much as possible (exceptions are noted in the component's readme). Also, the version of node.js itself has been updated from v10 to v12.

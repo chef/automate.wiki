@@ -27,5 +27,5 @@
 - Required Conditions: A project now needs to have zero ingest rules and be up-to-date in order to be deleted.
 - Better: Fixed a bug that caused errors to display poorly when adding users to teams or adding members to policies.
 - Accurate: Experience improved progress percentage calculation for project updates.
-- As Is: Underscores no longer change to hyphens when using the UI to create names for teams, tokens, and projects.
+- As Is: Underscores no longer change to hyphens when using the UI to create IDs for teams, tokens, and projects.
 - Correct Terminology: IAM-related error messages now use "members" instead of "subjects" to align with [IAM v2](https://automate.chef.io/docs/iam-v2-overview/#members-and-policies).

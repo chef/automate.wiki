@@ -2,7 +2,7 @@
 -
 
 ## Improvements
--
+- We improved the 3-dot menu at the end of table rows, so UI pages load much faster now.
 
 ## Bug Fixes
 -

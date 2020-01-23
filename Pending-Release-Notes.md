@@ -13,7 +13,8 @@
 
 ## Beta Features
 ### Identity and Access Management v2
+- We increased the project limit from 6 to 300
 - Fixed bug associated with using the back button after navigating to a user's page from a teams page
-- The project filter now has the ability to search for specific projects!
+- The project filter and project assignment dropdown now have the ability to search for specific projects!
 - It's now possible to clear all your project selections at once in the project filter.
 

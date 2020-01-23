@@ -1,5 +1,6 @@
 ## New Features
-- The Applications tab is now generally available. Docs are at https://github.com/chef/automate/blob/master/components/automate-chef-io/content/docs/applications.md and https://github.com/chef/automate/blob/master/components/automate-chef-io/content/docs/applications-setup.md There will be more information in a blog post about the habitat 1.5 release which is also going out on 27 January.
+- The Applications tab is now generally available. Docs are at https://github.com/chef/automate/blob/master/components/automate-chef-io/content/docs/on-prem-builder.md.https://github.com/chef/automate/blob/master/components/automate-chef-io/content/docs/applications.md and https://github.com/chef/automate/blob/master/components/automate-chef-io/content/docs/applications-setup.md There will be more information in a blog post about the habitat 1.5 release which is also going out on 27 January.
+- Automate-deployed on-prem Builder is available. Docs are at https://github.com/chef/automate/blob/master/components/automate-chef-io/content/docs/on-prem-builder.md
 
 ## Improvements
 - We improved the 3-dot menu at the end of table rows, so UI pages load much faster now.

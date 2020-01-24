@@ -5,6 +5,7 @@
 ## Improvements
 - We improved the 3-dot menu at the end of table rows, so UI pages load much faster now.
 - Consistency improvements to user management in the UI.
+- We've started adding more information to `chef-automate backup show <backup_id>` to support debugging.
 
 ## Bug Fixes
 - Fix broken `--patch-config` flag for backup restore. Under most cases, this flag was being ignored and would result in a restore having the exact configuration as the backup.

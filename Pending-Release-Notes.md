@@ -1,7 +1,7 @@
 ## New Features
 
-- Applications Dashboard is now generally available! Learn more in our [docs](https://automate.chef.io/docs/applications-setup/).
-- Check out our new [Chef Automate-deployed on-prem Builder](https://automate.chef.io/docs/on-prem-builder/), featuring both Chef Automate and Chef Habitat Builder on-prem together!
+- Look, Everyone: Applications Dashboard is now generally available! Learn more in our [docs](https://automate.chef.io/docs/applications-setup/).
+- Brand New: Check out our new [Chef Automate-deployed on-prem Builder](https://automate.chef.io/docs/on-prem-builder/), featuring both Chef Automate and Chef Habitat Builder on-prem together!
 
 ## Improvements
 

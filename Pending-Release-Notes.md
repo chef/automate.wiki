@@ -7,7 +7,7 @@
 - Consistency improvements to user management in the UI.
 
 ## Bug Fixes
--
+- Fix broken `--patch-config` flag for backup restore. Under most cases, this flag was being ignored and would result in a restore having the exact configuration as the backup.
 
 ## Backward Incompatibilities
 

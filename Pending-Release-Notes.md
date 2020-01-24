@@ -1,6 +1,6 @@
 ## New Features
 - The [Applications tab](https://automate.chef.io/docs/applications-setup/) is now generally available. There will be more information in a blog post about the habitat 1.5 release which is also going out on 27 January.
-- [Automate-deployed on-prem Builder](https://automate.chef.io/docs/on-prem-builder/) is available.
+- [Automate-deployed on-prem Builder](https://automate.chef.io/docs/on-prem-builder/) is available!!
 
 ## Improvements
 - We improved the 3-dot menu at the end of table rows, so UI pages load much faster now.

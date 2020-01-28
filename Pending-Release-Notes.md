@@ -2,7 +2,7 @@
 -
 
 ## Improvements
--
+- Users can now be created and added directly from a Team's detail page.
 
 ## Bug Fixes
 -

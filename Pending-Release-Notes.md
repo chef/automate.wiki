@@ -3,6 +3,7 @@
 
 ## Improvements
 - Users can now be created and added directly from a Team's detail page.
+- Applications page docs revised for the Habitat 1.5 release.
 
 ## Bug Fixes
 -

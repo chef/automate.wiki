@@ -5,4 +5,4 @@
 ## Improvements
 
 - One Less Step: Create and add users directly from a Team's detail page.
-- Up-To-Date: Check out our refreshed [Applications Dashboard documentation](https://automate.chef.io/docs/applications-setup/), which allows you to see your Chef Habitat infrastructure in Chef Automate.
+- Up-To-Date: Check out our refreshed [Applications Dashboard documentation](https://automate.chef.io/docs/applications-setup/) about how to see your Chef Habitat infrastructure in Chef Automate.

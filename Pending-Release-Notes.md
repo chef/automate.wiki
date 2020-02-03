@@ -5,4 +5,4 @@
 ## Improvements
 
 - One Less Step: Create and add users directly from a Team's detail page.
-- Up-To-Date: Check out our revised [Applications Dashboard documentation](https://automate.chef.io/docs/applications-setup/) with expanded TLS/SSL set-up instructions for the minimum required version of Chef Habitat 1.5.
+- Up-To-Date: Check out our refreshed [Applications Dashboard documentation](https://automate.chef.io/docs/applications-setup/), which reflects the feature flag removal for the Event Stream feature in Chef Habitat 1.5.

@@ -8,6 +8,7 @@
 
 ## Bug Fixes
 - When users change their display names it will not be correctly reflected in the user menu without requiring a sign out/sign in.
+- After deleting a project, it will be reflected right away in the project filter.
 
 ## Backward Incompatibilities
 -

@@ -19,4 +19,4 @@
 -
 
 ## Known Issues and Workarounds
-- Folks using Chrome 80.0.3987.87 and experience issues with modals should navigate to a different page in Automate and then return and the issues should resolve themselves, we will have this fixed in the next release of Automate.
+- Folks who are using Chrome 80.0.3987.87 and experience issues with modals should navigate to a different page in Automate and then return and the issues should resolve themselves, we will have this fixed in the next release of Automate.

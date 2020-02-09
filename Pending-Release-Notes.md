@@ -19,4 +19,4 @@
 -
 
 ## Known Issues and Workarounds
-- Folks who are using Chrome 80.0.3987.87 and experience issues with modals should navigate to a different page in Automate and then return and the issues should resolve themselves, we will have this fixed in the next release of Automate.
+- Folks who are using Chrome 80.0.3987.87 and experience issues with modals should navigate to a different page in Automate and then return and the issues should resolve themselves, we will have this fixed in the next release of Automate. This issue is also affecting our [API Documentation](https://automate.chef.io/docs/api) if you notice issues refreshing the page should resolve them.

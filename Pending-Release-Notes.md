@@ -19,4 +19,4 @@
 
 ## Known Issues and Workarounds
 
-- Alert!: If you use Chrome 80.0.3987.87, you may experience problems with modal windows. To resolve, navigate to a different page in Chef Automate, and then return the original page. This modal window issue also affects our [API Documentation](https://automate.chef.io/docs/api), which should resolve by refreshing the page. We will have this issue fixed in the next release of Chef Automate. 
+- Alert!: If you use Chrome 80.0.3987.87, you may experience problems with modal windows. To resolve, navigate to a different page in Chef Automate, and then return the original page. We will have this issue fixed in the next release of Chef Automate. This modal window issue also affects our [API Documentation](https://automate.chef.io/docs/api), which should resolve by refreshing the page.

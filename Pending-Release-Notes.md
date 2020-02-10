@@ -1,22 +1,22 @@
 ## New Features
-- Compliance profiles for STIG updates are now available
-  - RHEL 7 V2R6
-  - RHEL 6 V1R26
-  - Windows 2012 and 2012R2 Member Server V2R18
-  - Windows 2016 V1R12
+
+- Fresh: Use the now available compliance profiles for STIG updates:
+    - RHEL 7 V2R6
+    - RHEL 6 V1R26
+    - Windows 2012 and 2012R2 Member Server V2R18
+    - Windows 2016 V1R12
 
 ## Improvements
-- Go binaries rebuilt with go 1.13.7
-- External ElasticSearch clusters can now snapshot to S3
-- Chef Habitat Builder can now be deployed without the entire Chef Automate stack
-- The compliance profiles for CIS RHEL 8 received a number of improvements for logical correctness and readability.
+
+- Enhanced: The compliance profiles for CIS RHEL 8 include a number of improvements for logical correctness and readability.
+- Elective: Chef Habitat Builder may be deployed with only Chef Automate Authorization services rather all of Chef Automate.
 
 ## Bug Fixes
-- When users change their display names it will not be correctly reflected in the user menu without requiring a sign out/sign in.
-- After deleting a project, it will be reflected right away in the project filter.
 
-## Backward Incompatibilities
--
+- Better: Elasticsearch clusters managed externally to Chef Automate can now use Amazon S3 snapshots to successfully run back-ups.
+- Consistency: When users modify their display names, the display name updates in the User Menu.
+- Direct Effect: Deleting a project will be reflected immediately in the global project filter.
 
 ## Known Issues and Workarounds
-- Folks who are using Chrome 80.0.3987.87 and experience issues with modals should navigate to a different page in Automate and then return and the issues should resolve themselves, we will have this fixed in the next release of Automate. This issue is also affecting our [API Documentation](https://automate.chef.io/docs/api) if you notice issues refreshing the page should resolve them.
+
+- Alert!: If you use Chrome 80.0.3987.87 and experience problems with modal windows, navigate to a different page in Chef Automate, and then return the original page, which should resolve the issue. This modal window issue also affects our [API Documentation](https://automate.chef.io/docs/api), which should resolve by refreshing the page. We will have this issue fixed in the next release of Chef Automate. 

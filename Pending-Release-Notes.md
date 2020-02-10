@@ -9,7 +9,7 @@
 ## Improvements
 
 - Enhanced: The compliance profiles for CIS RHEL 8 include a number of improvements for logical correctness and readability.
-- Elective: Chef Habitat Builder may be deployed with only Chef Automate Authorization services rather all of Chef Automate.
+- Elective: Chef Habitat Builder may be deployed with only Chef Automate Authorization services rather than all of Chef Automate.
 
 ## Bug Fixes
 

@@ -10,7 +10,6 @@
 
 ## Bug Fixes
 - Chrome 80 related bugs in Automate and in the Automate API Documentation have been resolved.
-- Fixed an issue that resulted in incompatible profiles when migrating A1 to A2.
 - [2688][docs] Be more explicit about how Automate interacts with proxy environment variables during deployment.
 - Fix goroutine/memory leak 
 - CCRs with no `entity_uuid` field will now be rejected, as this prevents ingestion of the report (https://github.com/chef/automate/pull/2826)

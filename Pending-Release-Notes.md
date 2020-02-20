@@ -14,6 +14,7 @@
 - Fix goroutine/memory leak 
 - CCRs with no `entity_uuid` field will now be rejected, as this prevents ingestion of the report (https://github.com/chef/automate/pull/2826)
 - Profiles that no longer pass InSpec check will now be skipped in the migration from Automate 1->2, allowing the migration to complete instead of fail (https://github.com/chef/automate/pull/2827).
+- Applications nav link is now hidden based on authorization.
 
 ## Backward Incompatibilities
 -

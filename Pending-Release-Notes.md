@@ -1,21 +1,14 @@
-## New Features
--
-
 ## Improvements
-- Access Management projects can now be updated from any page, and a progress banner is also shown on every page whenever an update is in progress.
-- Backups for Builder Habitat hartifacts are now incremental. Only hartifacts that do not exist in the backup repository will be copied over.
-- Applications data will now be backed up like the rest of the data in Automate. 
-- Compliance reporting control list items that have been waived now have waiver data included at the API level.
 
+- Update your projects in Access Management by selecting the `Update Projects` button that appears at the bottom of the page. A progress banner displays whenever an update is in progress.
+- Backups for Chef Habitat artifacts are now incremental. Only Chef Habitat artifacts that do not exist previously in the backup repository will be copied in full.
+- Chef Automate data backup includes Applications data.
+- Chef Automate Compliance reporting fully supports Chef InSpec waivers.
 
 ## Bug Fixes
-- Chrome 80 related bugs in Automate and in the Automate API Documentation have been resolved.
-- [2688][docs] Be more explicit about how Automate interacts with proxy environment variables during deployment.
-- Fix goroutine/memory leak 
-- CCRs with no `entity_uuid` field will now be rejected, as this prevents ingestion of the report (https://github.com/chef/automate/pull/2826)
-- Profiles that no longer pass InSpec check will now be skipped in the migration from Automate 1->2, allowing the migration to complete instead of fail (https://github.com/chef/automate/pull/2827).
-- Applications nav link is now hidden based on authorization.
 
-## Backward Incompatibilities
--
-
+- We resolved bugs related to Chrome 80.0.3987.87 and modal windows in Chef Automate and in the Chef Automate API documentation.
+- We fixed a goroutine memory leak, which affected all services using the `cereal-service` library.
+- Chef Client Run reports with no `entity_uuid` field will now be rejected, which prevents bad report ingestion.
+- Failing profiles will be skipped and logged in an error message when migrating from Chef Automate 1 to Chef Automate 2, which allows the migration to complete instead of fail.
+- The Applications dashboard is now hidden if a user lacks the authorization for viewing.

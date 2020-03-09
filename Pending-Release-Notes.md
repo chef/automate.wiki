@@ -1,14 +1,13 @@
-## New Features
--
-
 ## Improvements
-- Lots of new [API Docs](https://automate.chef.io/docs/api/), including: API Tokens, IAM Policies, Scan Jobs, and Node Managers (i.e., Node Integrations)
-- Nodes marked as missing in Client Runs will now update their state to "missing" with the Node Manager, meaning that the nodes found at the `api/v0/nodes` endpoint will now reflect the "missing" state.
+
+- Reference Section: Explore lots of new [API Docs](https://automate.chef.io/docs/api/), which include API Tokens, IAM Policies, Scan Jobs, and Node Managers.
+- Ripple Effect: Mark nodes as _Missing_ on the _Chef Client Runs_ page, and their state will update to _Missing_ with the Node Manager and for nodes found at the `api/v0/nodes` endpoint.
 
 ## Bug Fixes
-- IAM v2 users can now add a new data collector token by patching their existing config.
-- Resolved issue where export of large amount of client runs would result in invalid JSON.
+
+- New Fix: IAM v2 users can now add a new data collector token when patching their existing configuration. 
+- Clear: We resolved an issue where a large Chef Client Runs export would result in invalid JSON.
 
 ## Backward Incompatibilities
-- We have removed all instances of paths using `/iam/v2beta/`. We are now exclusively using `/iam/v2/` 
 
+- Permanent Change: We removed all instances of `/iam/v2beta/` in paths. We now exclusively use `/iam/v2/`.

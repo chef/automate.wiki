@@ -10,7 +10,8 @@
 
 ## Bug Fixes
 - Fixed a bug that caused Editors and Viewers to not be able to see Scan Jobs
-
+- Fixed a bug where backup deletes would fail because Elasticsearch only allows one to be deleted at a time
+- Reduced resources used for a project update by Elasticsearch
 ## Backward Incompatibilities
 -
 

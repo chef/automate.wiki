@@ -1,17 +1,12 @@
-## New Features
--
-
 ## Improvements
-- Nodes that are deleted from the Chef Client Runs page (via UI or job scheduler) will update will be deleted from the Node Manager.
-- When fetching a single compliance node report, we will now observe the end time sent in with the request, speeding up these API calls. The Compliance Report IDs endpoint has also been modified to return a end date along with the IDs of the reports.
-- Downloaded InSpec reports that had waivers applied to the InSpec execution will now display that waiver data on the downloaded report.
-- Project updates will report the time to completion sooner 
 
+- In Sync: Delete nodes on the _Client Runs_ page and those nodes will update as deleted in the Node Manager.
+- Time: Experience improved speed when fetching a single node Compliance report in the browser or the API.
+- You Got It: Downloaded Compliance reports now display Chef InSpec waiver information if applicable.
+- Little Things: The estimated completion time appears earlier when running a project update. 
 
 ## Bug Fixes
-- Fixed a bug that caused Editors and Viewers to not be able to see Scan Jobs
-- Fixed a bug where backup deletes would fail because Elasticsearch only allows one to be deleted at a time
-- Reduced resources used for a project update by Elasticsearch
-## Backward Incompatibilities
--
 
+- Never Gone: Users with Editors and Viewers roles now can view _Scan Jobs_ page and create a new scan job.
+- Roll With It: Fixed a bug where Elasticsearch backup deletions would fail because Elasticsearch only allows one backup deleted at a time.
+- Step by Step: Experience increased resource efficiency when Elasticsearch performs a project update.

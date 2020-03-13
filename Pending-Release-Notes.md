@@ -7,6 +7,6 @@
 
 ## Bug Fixes
 
-- Never Gone: Users with Editors and Viewers roles can view _Scan Jobs_ page and create a new scan job.
+- Never Gone: Users with Editors and Viewers roles can view the _Scan Jobs_ page and create a new scan job.
 - Roll With It: Fixed a bug where Elasticsearch backup deletions would fail because Elasticsearch only allows one backup deleted at a time.
 - Step by Step: Experience increased resource efficiency when Elasticsearch performs a project update.

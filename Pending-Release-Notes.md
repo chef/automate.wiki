@@ -1,7 +1,7 @@
 ## Improvements
 
 - In Sync: Delete nodes on the _Client Runs_ page and those nodes will update as deleted in the Node Manager.
-- Time: Experience improved speed when fetching a single node Compliance report in the browser or the API.
+- Time: Fetch a Compliance report faster in the browser or the API.
 - You Got It: Downloaded Compliance reports now display Chef InSpec waiver information if applicable.
 - Little Things: The estimated completion time appears earlier when running a project update. 
 

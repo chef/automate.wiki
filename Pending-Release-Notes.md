@@ -7,7 +7,7 @@
 - API docs for (most of) the profiles endpoints
 
 ## Bug Fixes
--
+- Resolved issue where users were unable to delete thousands of Applications services at once via CLI.
 
 ## Backward Incompatibilities
 -

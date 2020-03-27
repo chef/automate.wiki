@@ -1,23 +1,15 @@
-## New Features
--
-
 ## Improvements
-- 3193: To support installations with a lot of backups in S3, bump the elasticsearch gateway timeout from 5 minutes to 10 minutes; also, make the timeout user-configurable. The new config parameters are `proxy_read_timeout` and `proxy_send_timeout`, and they are under the `esgateway.v1.sys.ngx.http` config stanza.
-- The project update banner now has more appreciation for a multi-user environment. Notifications of pending edits for projects and for project updates in progress are pushed to all users' browsers. 
-- Chef Automate has gone all Angular 9, with all the benefits that entails both for development (it helps us deliver cleaner code) and for production (it delivers smaller bundles, making your browser just a bit more peppy).
-- The final section of IAM API documentation--covering project rules--is now published on our documentation site.
-- Added API documentation for the secrets-service.
-- More compliance reporting pages now reflect the waived status of controls where applicable. This work is still in progress.
-- When fleet status is waived, show the "Compliant" banner.
-- Failed compliance scan jobs will now return a more verbose error message.
+
+- Good Times: The Elasticsearch gateway timeout default value increases from 5 minutes to 10 minutes to support installations with frequent backups in Amazon S3. Users also can configure the Elasticsearch gateway timeout value. The new configuration parameters are `proxy_read_timeout` and `proxy_send_timeout` under the `esgateway.v1.sys.ngx.http` configuration stanza.
+- That's the Way: The Project Update banner respects a multi-user environment. All users' browsers display pending edit notifications for projects and for project updates in progress.
+- Don't Stop 'Til You Get Enough: Check out our expanded [IAM API documentation](https://automate.chef.io/docs/api/#operation/UpdateSelfMixin50)!
+- Stayin' Alive: The "Your System is Compliant" banner appears when the scanned infrastructure's status is `waived` on the Compliance _Reports_ page.
+- Turn the Beat Around: Failed Compliance Scan Jobs return a more verbose error message.
 
 ## Bug Fixes
-- Fixed a bug that caused the project update banner to not be shown on some pages
-- Fixed a bug that was causing the project detail page to not be updating correctly
-- Fixed a bug where the Save button on a variety of IAM details' pages was not disabling in a consistent manner if you returned a value to its original state (so if you have not changed the value, the button was supposed to provide a visual cue to that effect).
-- Fixed bug where IP Address on a compliance report was being overwritten with an incorrect value.
-- Fixed a bug where the region for an AWS Account scan was not being set.
 
-## Backward Incompatibilities
--
-
+- Got to Be Real: The Project Update banner shows on all pages consistently.
+- Jump to It: The _Project Details_ page updates correctly.
+- Second Time Around: The *Save* button on the _IAM detail_ pages disables in a consistent manner when you return a value to its original state.
+- Stomp: IP addresses in a Compliance report no longer experience overwriting with incorrect values. 
+- Celebration: The region value for an AWS Account scan populates correctly.

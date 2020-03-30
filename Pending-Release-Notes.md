@@ -1,6 +1,6 @@
 ## Improvements
 
-- Good Times: The Elasticsearch gateway timeout default value increases from 5 minutes to 10 minutes to support installations with frequent backups in Amazon S3. Users also can configure the Elasticsearch gateway timeout value. The new configuration parameters are `proxy_read_timeout` and `proxy_send_timeout` under the `esgateway.v1.sys.ngx.http` configuration stanza.
+- Good Times: The Elasticsearch gateway timeout default value increases from 5 minutes to 10 minutes to support installations with backups in Amazon S3.
 - That's the Way: The Project Update banner respects a multi-user environment. All users' browsers display pending edit notifications for projects and for project updates in progress.
 - Don't Stop 'Til You Get Enough: Check out our expanded [IAM API documentation](https://automate.chef.io/docs/api/#operation/UpdateSelfMixin50)!
 - Stayin' Alive: The "Your System is Compliant" banner appears when the scanned infrastructure's status is `waived` on the Compliance _Reports_ page.

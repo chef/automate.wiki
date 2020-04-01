@@ -1,8 +1,9 @@
 ## New Features
 - In this release, anyone not already on [Identity and Access Management v2](https://automate.chef.io/docs/iam-v2-overview/) (IAM v2) will be automatically upgraded. All IAM v1 users, teams, tokens, and policies will be migrated to IAM v2.
-    - If you had created IAM v1 local team names that contained non-alphanumeric characters (besides hyphens and underscores) those local teams will need to be recreated to function correctly in IAM v2.
     - [API Tokens](https://automate.chef.io/docs/api-tokens/) created in the UI work a bit different in IAM v2. After [creating a token](https://a2-docs-acceptance.cd.chef.co/docs/api-tokens/#creating-api-tokens) it will have zero permissions, it will need to be added to a policy to be given permissions.
     - Creating admin API Tokens from the CLI in IAM v2 uses a new command: `chef-automate iam token create <your token name here> --admin`
+    - If you had created IAM v1 local team names that contained non-alphanumeric characters (besides hyphens and underscores) those local teams will need to be recreated to function correctly in IAM v2.
+    - All IAM v2 paths have been altered to remove the `beta` from `v2beta`
 
 ## Improvements
 -

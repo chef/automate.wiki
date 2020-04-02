@@ -4,6 +4,7 @@
     - Creating admin API Tokens from the CLI in IAM v2 uses a new command: `chef-automate iam token create <your token name here> --admin`. The old command will not work.
     - If you had created IAM v1 local team names that contained non-alphanumeric characters (besides hyphens and underscores) those local teams will need to be recreated/re-added to policies to function correctly in IAM v2.
     - All IAM v2 paths have been altered to remove the `beta` from `v2beta`
+- [Data Lifecycle settings](https://automate.chef.io/docs/data-lifecycle/) can now bet set directly in the UI!!!
 
 ## Improvements
 -

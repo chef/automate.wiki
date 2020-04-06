@@ -13,6 +13,7 @@
 - Fixed the report buttons on scan jobs to correctly filter the reports by job id
 - Fixed bug that caused refreshing a page to not filter projects correctly
 - Fixed bug that caused Builder backups to not work correctly
+- Fixed bug in display time of Scan Jobs
 
 ## Backward Incompatibilities
 -

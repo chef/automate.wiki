@@ -8,7 +8,7 @@
 - [Data Lifecycle settings](https://automate.chef.io/docs/data-lifecycle/) can now be set directly in the UI!!!
 
 ## Improvements
--
+- Builder should now be able to authenticate with HA Automate without needing sticky sessions
 
 ## Bug Fixes
 - Fixed the report buttons on scan jobs to correctly filter the reports by job id

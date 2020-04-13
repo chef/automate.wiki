@@ -8,10 +8,6 @@
 - Amazed: Set [Data Lifecycle settings](https://automate.chef.io/docs/data-lifecycle/) directly in the browser!
 - Every Morning: All appropriate views in Compliance Reports include Waiver information for nodes, profiles, and individual controls.
 
-## Improvements
-
-- Chef Habitat Builder should now be able to authenticate with HA Automate without needing sticky sessions.
-
 ## Bug Fixes
 
 - Believe: Compliance Reports appear and correctly filter by Job ID after you click on **Report** for a listed Scan Job on the _Scan Jobs_ page.

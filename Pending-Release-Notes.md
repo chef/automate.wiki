@@ -1,3 +1,6 @@
+## New Features
+-
+
 ## Improvements
 
 - Stand and Deliver: The *Clear Selection* button in the Project filter clears only the selections made instead of clearing and applying the lack of Project selection.
@@ -9,3 +12,6 @@
 - Moving Made Easy: Custom Identity and Access Management (IAM) v1 policies with a single-term resource, such as `cfgmgmt`, correctly migrate to IAM v2.
 - OK Backup: The Chef Automate-deployed Chef Infra Server's `/universe` and `/version` endpoints handle correctly.
 - Toggle on: The active/inactive status of a token can now be toggled successfully in the UI.  
+
+## Backward Incompatibilities
+-

@@ -11,7 +11,8 @@
 - As It Should: The loading screen disappears as expected if you navigate away from _Compliance Profiles_ before the page finishes loading.
 - Moving Made Easy: Custom Identity and Access Management (IAM) v1 policies with a single-term resource, such as `cfgmgmt`, correctly migrate to IAM v2.
 - OK Backup: The Chef Automate-deployed Chef Infra Server's `/universe` and `/version` endpoints handle correctly.
-- Toggle on: The active/inactive status of a token can now be toggled successfully in the UI.  
+- Toggle on: The active/inactive status of a token can now be toggled successfully in the UI.
+- The ElasticSearch gateway is now only accessible on localhost.
 
 ## Backward Incompatibilities
 -

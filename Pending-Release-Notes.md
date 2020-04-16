@@ -1,15 +1,10 @@
-## New Features
--
-
 ## Improvements
-- The Clear Selection button in the project filter now only clears the selection instead of clearing and applying
+
+- Stand and Deliver: The *Clear Selection* button in the Project filter clears only the selections made instead of clearing and applying the lack of Project selection.
 
 ## Bug Fixes
-- After removing a user from a team, we now show the correct list of users who are still left on the team
-- No more infinite loading after navigating away from compliance profiles before the page finishes loading
-- We fixed a bug in the IAM v2 upgrade that prevented custom v1 policies with a single-term resource (like `cfgmgmt`) from being migrated to IAM v2.
-- [3301](https://github.com/chef/automate/issues/3301) We fixed a bug where the Automate-deployed Infra Server's `/universe` and `/version` endpoints were handled incorrectly.
 
-## Backward Incompatibilities
--
-
+- Roster: The accurate list of remaining users on a team displays after removing a user.
+- As It Should: The loading screen disappears as expected if you navigate away from _Compliance Profiles_ before the page finishes loading.
+- Moving Made Easy: Custom Identity and Access Management (IAM) v1 policies with a single-term resource, such as `cfgmgmt`, correctly migrate to IAM v2.
+- OK Backup: The Chef Automate-deployed Chef Infra Server's `/universe` and `/version` endpoints handle correctly.

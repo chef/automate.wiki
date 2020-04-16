@@ -1,5 +1,5 @@
 ## New Features
--
+- Automate now comes with 2 custom IAM roles and 2 custom IAM policies for compliance only access
 
 ## Improvements
 

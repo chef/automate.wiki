@@ -1,12 +1,3 @@
-## New Features
--
-
 ## Improvements
-- Scan job reports now support project filtering. When creating a node in Automate, it can be tagged with an 'Environment' value. This value will get passed onto the report and the compliance ingestion will use that environment for project assignment.
 
-## Bug Fixes
--
-
-## Backward Incompatibilities
--
-
+- Advanced Sifting: Scan Job Reports support project filtering. When manually creating a node in _Scan Jobs_, tag the new node with an `Environment` value, which will pass into Compliance Reports, and the Compliance ingestion will use that environment for project assignment.

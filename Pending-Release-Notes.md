@@ -11,7 +11,7 @@
 
 ## Bug Fixes
 - Fixed the breadcrumb link on compliance report detail pages to maintain filters
-- Examples and paths are not correct in the [API Docs](https://automate.chef.io/docs/api/)
+- Examples and paths are now correct in the [API Docs](https://automate.chef.io/docs/api/)
 - SSM job functionality (used for aws-ec2 and azure-vm integration node scanning) has been fixed.  
 - Automate will now reject reports when there are too many messages in the buffer at the ingestion level. Buffer size is configurable via config.
 ```

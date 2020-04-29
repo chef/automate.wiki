@@ -5,10 +5,21 @@
 - Small improvements to improve the Apply Changes button in the global projects filter
 - Data Feed UI consistency improvements
 - [IAM Actions](https://automate.chef.io/docs/iam-actions/) are now documented
+- Format of profiles defined when creating a scan job will now be validated (version must be included, and scan job requests without a profile version defined will be rejected).
+- Upgraded Automate's InSpec to be 4.18.108
+- Added a field to the GetNodes ConfigMgmt API: "created_at", to let the user know when the node first reported into Automate.
 
 ## Bug Fixes
 - Fixed the breadcrumb link on compliance report detail pages to maintain filters
 - Examples and paths are not correct in the [API Docs](https://automate.chef.io/docs/api/)
+- SSM job functionality (used for aws-ec2 and azure-vm integration node scanning) has been fixed.  
+- Automate will now reject reports when there are too many messages in the buffer at the ingestion level. Buffer size is configurable via config.
+```
+[compliance.v1.sys.service]
+message_buffer_size = 200
+[ingest.v1.sys.service]
+message_buffer_size = 200
+```
 
 ## Backward Incompatibilities
 -

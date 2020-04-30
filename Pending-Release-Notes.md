@@ -5,7 +5,7 @@
 
 ## Improvements
 
-- Project filtering features a **Apply Changes** button with more consistent behavior.
+- Project filtering features an **Apply Changes** button with more consistent behavior.
 - [IAM Actions](https://automate.chef.io/docs/iam-actions/) are now documented.
 - New Scan Jobs require a defined version for Chef Automate Profiles and validates this requirement at creation.
 - We added a "created_at" field for the Nodes API endpoint, so you can see when the node first reported into Chef Automate.
@@ -15,7 +15,7 @@
 
 - Filters remain as expected in Compliance Reports when using breadcrumbs to navigate between a single node or profile and the previous page.
 - Check out our corrected examples and paths in the [API Docs](https://automate.chef.io/docs/api/).
-- Detect Jobs correctly skip nodes that use System Storage Manager (SSM) back end functionality.
+- We restored SSM node scanning functionality for aws-ec2 and azure-vm scan jobs.
 - Chef Automate rejects reports when too many messages exist in the buffer during ingestion, and now allows buffer size configuration.
 - Compliance and ingest services will no longer crash if they fail to contact authz when ingesting.
 - The ElasticSearch sidecar service no longer double-validates snapshot repositories during backups.

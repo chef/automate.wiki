@@ -20,6 +20,7 @@ message_buffer_size = 200
 [ingest.v1.sys.service]
 message_buffer_size = 200
 ```
+- Compliance and ingest services will no longer crash if they fail to contact authz when ingesting
 
 ## Backward Incompatibilities
 -

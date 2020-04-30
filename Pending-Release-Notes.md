@@ -1,5 +1,6 @@
 ## New Features
 - On API Token creation you can now also assign the token to a policy
+- Users can now validate the integrity of Habitat Builder snapshots that utilize a shared repository. `chef-automate backup integrity` now supports several sub-commands to run validation checks and show validation status for snapshots.  
 
 ## Improvements
 - Small improvements to improve the Apply Changes button in the global projects filter
@@ -8,6 +9,8 @@
 - Format of profiles defined when creating a scan job will now be validated (version must be included, and scan job requests without a profile version defined will be rejected).
 - Upgraded Automate's InSpec to be 4.18.108
 - Added a field to the GetNodes ConfigMgmt API: "created_at", to let the user know when the node first reported into Automate.
+- All Chef Automate services have rebuilt against new core Habitat plans.
+- Habitat has been upgraded to version 1.6.0.
 
 ## Bug Fixes
 - Fixed the breadcrumb link on compliance report detail pages to maintain filters
@@ -21,6 +24,8 @@ message_buffer_size = 200
 message_buffer_size = 200
 ```
 - Compliance and ingest services will no longer crash if they fail to contact authz when ingesting
+- The ElasticSearch sidecar service no longer double-validates snapshot repositories during backups.
+- ElasticSearch now configures the replica count, default refresh interval, and max shards per node at startup.
 
 ## Backward Incompatibilities
 -

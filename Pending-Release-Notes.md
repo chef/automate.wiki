@@ -17,6 +17,6 @@
 - Check out our corrected examples and paths in the [API Docs](https://automate.chef.io/docs/api/).
 - We restored SSM node scanning functionality for aws-ec2 and azure-vm scan jobs.
 - Chef Automate rejects reports when too many messages exist in the buffer during ingestion, and now allows buffer size configuration.
-- Compliance and ingest services will no longer crash if they fail to contact authz when ingesting.
-- The ElasticSearch sidecar service no longer double-validates snapshot repositories during backups.
-- ElasticSearch now configures the replica count, default refresh interval, and max shards per node at startup.
+- Compliance and ingest services do not crash if they fail to contact the AuthZ service when ingesting.
+- The Elasticsearch Sidecar service no longer double-validates snapshot repositories during backups.
+- Elasticsearch configures the replica count, default refresh interval, and maximum shards per node at startup.

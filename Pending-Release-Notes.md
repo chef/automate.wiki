@@ -1,22 +1,18 @@
 ## New Features
 
-- Select one or more policies in a new dropdown option during the creation and assignment of your API token.
-- Validate the integrity of your Chef Habitat Builder snapshots that utilize a shared repository. `chef-automate backup integrity` supports several subcommands to run validation checks and show snapshots' validation status.
+- Pick and Choose: Add policies when you make an API token with the new policy dropdown menu.
+- The Whole Nine Yards: Use the new `chef-automate backup integrity` command to validate your Chef Habitat Builder snapshots. This command includes subcommands to run validation checks and show snapshots' validation status.
 
 ## Improvements
 
-- Project filtering features an **Apply Changes** button with more consistent behavior.
-- [IAM Actions](https://automate.chef.io/docs/iam-actions/) are now documented.
-- New Scan Jobs require a defined version for Chef Automate Profiles and validates this requirement at creation.
-- We added a "created_at" field for the Nodes API endpoint, so you can see when the node first reported into Chef Automate.
-- All Chef Automate services were rebuilt against new core Habitat plans.
+- What's Not To Like?: **Apply Changes** in Project Filtering appears selectable in expected and appropriate situations.
+- Brownie Points: Take a look at our documented [IAM Actions](https://automate.chef.io/docs/iam-actions/).
+- Heads Up: New Scan Jobs require a defined version for Chef Automate Profiles and validates this requirement at creation, which ensures the profile's searchability and prevents profile malformation.
+- Make a Bee-Line: We added a "created_at" field for the Nodes API endpoint, so you can see when the node first reported into Chef Automate.
 
 ## Bug Fixes
 
-- Filters remain as expected in Compliance Reports when using breadcrumbs to navigate between a single node or profile and the previous page.
-- Check out our corrected examples and paths in the [API Docs](https://automate.chef.io/docs/api/).
-- We restored SSM node scanning functionality for aws-ec2 and azure-vm scan jobs.
-- Chef Automate rejects reports when too many messages exist in the buffer during ingestion, and now allows buffer size configuration.
-- Compliance and ingest services do not crash if they fail to contact the AuthZ service when ingesting.
-- The Elasticsearch Sidecar service no longer double-validates snapshot repositories during backups.
-- Elasticsearch configures the replica count, default refresh interval, and maximum shards per node at startup.
+- Easy as Pie: We fixed the breadcrumb navigation, so now you can navigate easily through pages in Compliance Reports with filters intact.
+- Know Your Onions: We fixed our API versioning, making the [API Docs](https://automate.chef.io/docs/api/) even more useful.
+- Rise and Shine: We restored SSM node scanning functionality for AWS EC2 and Azure VM Scan Jobs.
+- Bee's Knees: Chef Automate allows buffer size configuration and rejects reports when too many messages exist in the buffer during ingestion.

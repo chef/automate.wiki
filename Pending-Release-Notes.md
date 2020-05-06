@@ -6,7 +6,7 @@
 - User notifications will now always be visible, even if you are scrolled down the page.
 
 ## Bug Fixes
--
+- Fixed a bug that caused the /status endpoint to stop working.
 
 ## Backward Incompatibilities
 -

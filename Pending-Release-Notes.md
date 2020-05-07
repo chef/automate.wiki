@@ -7,6 +7,7 @@
 
 ## Bug Fixes
 - Fixed a bug that caused the /status endpoint to stop working.
+- Fixed an issue that caused outages when the services (applications) table exhausted all possible 2billion integers for service IDs. 
 
 ## Backward Incompatibilities
 -

@@ -1,6 +1,6 @@
 ## Improvements
 
-- Quick Change: Adding a legacy data collector token automatically adds the created API token to the IAM Ingest Policy.
+- Quick Change: Adding a legacy data collector token automatically adds the created API token to the IAM `Ingest` Policy.
 - In Sight: Experience always visible user notifications, even if you scroll down the page!
 
 ## Bug Fixes

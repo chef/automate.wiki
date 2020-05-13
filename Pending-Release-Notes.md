@@ -9,6 +9,7 @@
 ## Bug Fixes
 - Fixed a bug that caused members of the Viewer policy to not be able to export compliance reports
 - Fixed a bug that caused data for the remove nodes, and label nodes as missing to be swapped in the UI
+- Fixed a bug that caused Applications channel names to be displayed in all caps
 
 ## Backward Incompatibilities
 -

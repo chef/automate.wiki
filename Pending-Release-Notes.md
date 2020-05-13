@@ -5,6 +5,7 @@
 - The Event Feed shows datetime in UTC and is now appropriately labeled as such
 - The Dashboards top nav now only shows when a user has permission to access the **Event Feed** page
 - Updated documentation for compliance reports to provide some details on waivers/what the waived status is all about.
+- The top and left navigation in the UI is now responsive and will work and display correctly on smaller screens
 - You can now specify the maximum number of inflight data collector requests. By default, it is 60 * the number of CPUs.
 ```toml
 [gateway.v1.sys.data_collector.limiter]

@@ -1,28 +1,12 @@
-## New Features
--
-
 ## Improvements
-- The Event Feed shows datetime in UTC and is now appropriately labeled as such
-- The Dashboards top nav now only shows when a user has permission to access the **Event Feed** page
-- Updated documentation for compliance reports to provide some details on waivers/what the waived status is all about.
-- The top and left navigation in the UI is now responsive and will work and display correctly on smaller screens
-- You can now specify the maximum number of inflight data collector requests. By default, it is 60 * the number of CPUs.
-```toml
-[gateway.v1.sys.data_collector.limiter]
-# Setting disable to true will allow an unbounded number of
-# data collector requests to remain inflight concurrently.
-disable = false
-# max_inflight_requests will set the maximum number of
-# concurrent inflight data collector requests. By default,
-# this value is 60 * runtime.CpuCount()
-max_inflight_requests = 100
-```
+
+- Coordinated Universal Time: The time and date displays in *Event Feed* indicate their timezone value with the added "UTC" label.
+- Magic: The *Dashboards* tab in the top navigation bar appears only to users with the authorization access to view *Event Feed*.
+- Try It: Chef Automate works on smaller browser screens with responsive navigational displays.
+- Adjustable: Prevent system overload by specifying the maximum number of inflight data collector requests, which has a default value of sixty times the number of the machine's available CPUs.
 
 ## Bug Fixes
-- Fixed a bug that caused members of the Viewer policy to not be able to export compliance reports
-- Fixed a bug that caused data for the remove nodes, and label nodes as missing to be swapped in the UI
-- Fixed a bug that caused Applications channel names to be displayed in all caps
 
-## Backward Incompatibilities
--
-
+- Expansion: `Viewer` Policy members export compliance reports by default in [PR #3623](https://github.com/chef/automate/pull/3623).
+- Cartography: The values of when to label nodes as missing and to remove node data in _Client Runs_ correctly map as of [PR #3665](https://github.com/chef/automate/pull/3665). Fixes part of [Issue #3651](https://github.com/chef/automate/issues/3651).
+- Less Shouting: Service Group channel names display as expected on the *Applications* dashboard rather than in all capital letters in [PR 3650](https://github.com/chef/automate/pull/3650). Fixes [Issue #3626](https://github.com/chef/automate/issues/3626).

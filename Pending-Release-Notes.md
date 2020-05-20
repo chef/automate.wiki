@@ -12,6 +12,7 @@
 - Fixed a bug that caused user sign in to fail when there is a session for a user but no associated reference #3668
 - Fixed a bug that caused our dropdowns to not toggle close like they toggle open #3533
 - Correctly support 64bit IDs in Applications #3718
+- APIs no longer allow unknown fields #3690
 
 ## Backward Incompatibilities
 -

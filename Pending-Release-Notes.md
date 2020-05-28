@@ -3,7 +3,7 @@
 
 ## Improvements
 - All on-page filter controls are now keyboard accessible [#3375](https://github.com/chef/automate/issues/3375)
-- Compliance report API now includes a field for "removed_control_results" that shows how many failed/passed/skipped results were truncated from the report in cases where the report was too large for Automate to handle and needed to be truncated. This should only happen if a single control has more than 100 results attached to it.
+- Compliance report API now includes a field for "removed_control_results" that shows how many failed/passed/skipped results were truncated from the report in cases where the report was too large for Automate to handle and needed to be truncated. This should only happen if a single control has more than 100 results attached to it. (https://github.com/chef/automate/pull/3769)
 
 ## Bug Fixes
 - Fixed a bug that caused Data feeds to not always include compliance reports if there is no infra data for the node [#3756](https://github.com/chef/automate/issues/3756)

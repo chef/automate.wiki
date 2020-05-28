@@ -2,7 +2,7 @@
 -
 
 ## Improvements
--
+- All on-page filter controls are now keyboard accessible [#3375](https://github.com/chef/automate/issues/3375)
 
 ## Bug Fixes
 - Fixed a bug that caused Data feeds to not always include compliance reports if there is no infra data for the node [#3756](https://github.com/chef/automate/issues/3756)

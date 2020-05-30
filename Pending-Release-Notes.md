@@ -1,15 +1,9 @@
-## New Features
--
-
 ## Improvements
-- All on-page filter controls are now keyboard accessible [#3375](https://github.com/chef/automate/issues/3375)
-- Compliance report API now includes a field for "removed_control_results" that shows how many failed/passed/skipped results were truncated from the report in cases where the report was too large for Automate to handle and needed to be truncated. This should only happen if a single control has more than 100 results attached to it. (https://github.com/chef/automate/pull/3769). Please see https://automate.chef.io/docs/configuration/#compliance-configuration for more info.
+
+- No Mouse: Navigate on-page filter controls by keyboard, such as the Health Status buttons in the _Applications_ dashboard.
+- Keeping Tally: Compliance Report API includes a "removed_control_results" field, which shows how many failed/passed/skipped results are truncated when the report is too large. Learn more about these truncation settings in our [Compliance Configuration documentation](https://automate.chef.io/docs/configuration/#compliance-configuration].
 
 ## Bug Fixes
-- Fixed a bug that caused Data feeds to not always include compliance reports if there is no infra data for the node [#3756](https://github.com/chef/automate/issues/3756)
-- Fixed an issue that caused labels in the Applications right-panel to not wrap correctly [#3767](https://github.com/chef/automate/pull/3767)
-- Fixed a bug that was introduced in build [20200429153636](https://automate.chef.io/release-notes/?v=20200429153636) and caused the *Delete Nodes* button and the checkboxes to be missing from the Client Runs page. [#3802](https://github.com/chef/automate/issues/3802)
 
-## Backward Incompatibilities
--
-
+- As Expected: Labels in the _Applications_ Service Group Details sidebar wrap correctly in [PR #3767](https://github.com/chef/automate/pull/3767). Fixes [Issue #2150](https://github.com/chef/automate/issues/2150).
+- Abracadabra: _Client Runs_ includes restored checkboxes and **Delete Nodes** in [PR #3804](https://github.com/chef/automate/pull/3804). Fixes [Issue #3802](https://github.com/chef/automate/issues/3802).

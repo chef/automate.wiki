@@ -1,7 +1,7 @@
 ## Improvements
 
 - No Mouse: Navigate on-page filter controls by keyboard, such as the Health Status buttons in the _Applications_ dashboard.
-- Keeping Tally: Compliance Report API includes a "removed_control_results" field, which shows how many failed/passed/skipped results are truncated when the report is too large. Learn more about these truncation settings in our [Compliance Configuration documentation](https://automate.chef.io/docs/configuration/#compliance-configuration].
+- Keeping Tally: Compliance Report API includes a "removed_control_results" field, which shows how many failed/passed/skipped results are truncated when the report is too large. Learn more about these truncation settings in our [Compliance Configuration documentation](https://automate.chef.io/docs/configuration/#compliance-configuration).
 
 ## Bug Fixes
 

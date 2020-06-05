@@ -11,5 +11,5 @@
 
 ## Bug Fixes
 
-- We fixed a number of accessibility bugs - all inputs now have labels, all headings are in sequence, and all small text increased to a minimum 11px font size.
+- We fixed a number of accessibility bugs: all inputs now have labels, all headings are in sequence, and all small text increased to a minimum 11px font size.
 - We updated the Chef Habitat supervisor version to fix a memory leak issue.

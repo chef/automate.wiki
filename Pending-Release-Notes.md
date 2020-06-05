@@ -1,16 +1,15 @@
 ## New Features
-- When creating projects, you can now automatically create Admin, Editor, and Viewer teams for those projects [#3762](https://github.com/chef/automate/pull/3762)
+
+- Automatically create `admins`, `editors`, and `viewers` teams during Project creation.
 
 ## Improvements
-- An improved policies dropdown on create token modal that separates the chef managed policies from custom policies [#3810](https://github.com/chef/automate/pull/3810)
-- Extended project filtering to apply to scanned manually added nodes with an environment value that matches a project's rules, meaning your node lists from scan jobs nodes to compliance report nodes will now match where applicable. [#3707](https://github.com/chef/automate/pull/3707)
-- Added the control results to the node detail view for waived controls so users can see the full results. [#3856](https://github.com/chef/automate/pull/3856)
-- Added waived status, waiver justification, and waiver expiration date to the compliance CSV export. [#3855](https://github.com/chef/automate/pull/3855)
+
+- An improved Policies drop-down list in the _API Tokens_ creation window sorts and labels Chef-managed policies and custom policies.
+- Project filtering extends for scanned, manually-added nodes with an environment value that matches a project's rules. Node lists from _Scan Jobs_ and _Compliance Reports_ will match where applicable. 
+- Control results in the _Node Detail_ display waiver details if applicable.
+- _Compliance Reports_ CSV exports include `waived status`, `waiver justification`, and `waiver expiration date` fields.
 
 ## Bug Fixes
-- We fixed a bunch of accessibility bugs: all inputs now have labels, all headings are in sequence, we increased all small text to at least 11px.
-- Updated the Habitat supervisor. The previous version had a memory leak.
 
-## Backward Incompatibilities
--
-
+- We fixed a number of accessibility bugs - all inputs now have labels, all headings are in sequence, and all small text increased to a minimum 11px font size.
+- We updated the Chef Habitat supervisor version to fix a memory leak issue.

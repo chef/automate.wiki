@@ -1,6 +1,7 @@
 ## Improvements
 
 - Vroom: Experience improved report ingestion speed!
+- When migrating from Chef Automate 1 with a Chef Infra Server to Chef Automate 2 we now migrate the Chef Infra Server configuration along with Chef Infra Server data.
 
 ## Bug Fixes
 

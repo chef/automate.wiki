@@ -1,13 +1,13 @@
 ## Improvements
 
 - Vroom: Experience improved report ingestion speed!
-- When migrating from Chef Automate 1 with a Chef Infra Server to Chef Automate 2 we now migrate the Chef Infra Server configuration along with Chef Infra Server data.
-- Application Service Group data lifecycle settings can now be changed in the UI
+- Total Package: Chef Infra Server configuration now migrates with Chef Infra Server data as a part of the Chef Automate 1 migration process.
+- Beyond API: We expanded Applications _Service Groups_ management to the browser! Look under the _Data Lifecycle_ settings.
 
 ## Bug Fixes
 
 - No Misdirection: Users no longer redirect to the Event Feed when trying to view the Scans list on a scheduled Scan Job.
-- Less Clicks: Chef Automate closes the "no license" pop-up window automatically within a few minutes for all users once a new license is applied, rather than requiring users to manually refresh the browser.
-- Fixed some bugs that caused some of the Event Feed filters not to work when filtering by chef server, policy and cookbook.
-- Fixed bug that prevented folks from changing an inactive token to active on the token detail pages
-- Fixed bug that prevented a control match when using the export functionality in combination with a control tag filter with a key and no value.
+- Less Clicks: Chef Automate closes the "no license" pop-up window automatically within a few minutes for all users once a new license is applied, rather than requiring a manual browser refresh.
+- Unblocked: We restored functionality to Event Feed filters when filtering by Chef Infra Server, policyfiles, and cookbooks.
+- Reactivate: You may now change an inactive API token to `active` in _Token Details_.
+- No More Blanks: Compliance Reports during exporting correctly account for control tag filters with a key and no value.

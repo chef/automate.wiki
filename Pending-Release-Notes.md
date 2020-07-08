@@ -13,6 +13,5 @@
 ## Chef Product Versions
 
 This release depends on:
-- Chef Habitat version
-- Chef InSpec version
-EOH
+  Chef Habitat version
+  Chef InSpec version

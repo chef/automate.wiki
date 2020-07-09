@@ -13,5 +13,5 @@
 ## Chef Product Versions
 
 This release depends on:
-- Chef Habitat version
-- Chef InSpec version: 4.21.3
+- Chef Habitat version: 20200601120044
+- Chef InSpec version: 4.21.3/20200702113741

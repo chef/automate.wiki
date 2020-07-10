@@ -1,14 +1,10 @@
-## New Features
--
-
 ## Improvements
-- Filters on the desktop list view are now functional! (https://github.com/chef/automate/pull/3981)
+
+- The Chef Automate Desktop dashboard list view features functional filters. ([#3981](https://github.com/chef/automate/pull/3981))
 
 ## Bug Fixes
-- Failed Chef Infra runs with no failed resources will be sent to the notifications service (https://github.com/chef/automate/pull/4043)
 
-## Backward Incompatibilities
--
+- Receive notifications for failed Chef Infra Client runs with no failed resources. ([#4043](https://github.com/chef/automate/pull/4043))
 
 ## Chef Product Versions
 

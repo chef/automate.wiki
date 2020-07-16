@@ -2,10 +2,12 @@
 -
 
 ## Improvements
--
+- We've added API docs for the event feed (https://github.com/chef/automate/pull/3989)
+- Desktop detail page no longer contains any canned data (https://github.com/chef/automate/pull/4058)
+- Added Data Feed docs (https://github.com/chef/automate/pull/3590)
 
 ## Bug Fixes
--
+- 
 
 ## Backward Incompatibilities
 -

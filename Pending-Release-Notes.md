@@ -7,7 +7,7 @@
 - Added Data Feed docs (https://github.com/chef/automate/pull/3590)
 
 ## Bug Fixes
-- 
+- Corrected the date picker on the compliance reports page. Originally reported by users in the Australia/Asia region, as you selected a date the component switched it immediately to the day before. (https://github.com/chef/automate/pull/4030)
 
 ## Backward Incompatibilities
 -

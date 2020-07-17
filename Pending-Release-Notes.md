@@ -8,6 +8,7 @@
 
 ## Bug Fixes
 - Corrected the date picker on the compliance reports page. Originally reported by users in the Australia/Asia region, as you selected a date the component switched it immediately to the day before. (https://github.com/chef/automate/pull/4030)
+- Resolved an issue that prevented an automate + builder instance from successfully restoring a backup taken from a builder only instance (https://github.com/chef/automate/pull/4061)
 
 ## Backward Incompatibilities
 -

@@ -1,16 +1,19 @@
 ## New Features
+
 -
 
 ## Improvements
-- We've added API docs for the event feed (https://github.com/chef/automate/pull/3989)
-- Desktop detail page no longer contains any canned data (https://github.com/chef/automate/pull/4058)
-- Added Data Feed docs (https://github.com/chef/automate/pull/3590)
+
+- Coming to You Live: _Desktop_'s _Node Details_ displays live data for all fields. ([#4058](https://github.com/chef/automate/pull/4058))
+- Beta This: Learn more about our Data Feed beta feature with our [documentation](https://automate.chef.io/docs/datafeed/). ([#3590](https://github.com/chef/automate/pull/3590))
 
 ## Bug Fixes
-- Corrected the date picker on the compliance reports page. Originally reported by users in the Australia/Asia region, as you selected a date the component switched it immediately to the day before. (https://github.com/chef/automate/pull/4030)
-- Resolved an issue that prevented an automate + builder instance from successfully restoring a backup taken from a builder only instance (https://github.com/chef/automate/pull/4061)
+
+- Across the World: The date picker in _Compliance Reports_ no longer switches to the day before the selected date for users in Australia and parts of Asia. ([#4030](https://github.com/chef/automate/pull/4030))
+- Expanded Buildability: A Chef Automate + Chef Habitat Builder instance now successfully restores a backup taken from a Chef Habitat Builder-only instance. ([#4061](https://github.com/chef/automate/pull/4061))
 
 ## Backward Incompatibilities
+
 -
 
 ## Chef Product Versions

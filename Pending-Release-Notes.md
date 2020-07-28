@@ -13,6 +13,7 @@
 
 - Across the World: The date picker in _Compliance Reports_ no longer switches to the day before the selected date for users in Australia and parts of Asia. ([#4030](https://github.com/chef/automate/pull/4030))
 - Expanded Buildability: A Chef Automate + Chef Habitat Builder instance now successfully restores a backup taken from a Chef Habitat Builder-only instance. ([#4061](https://github.com/chef/automate/pull/4061))
+- Performance enhancement for compliance suggestions on controls and control tags (https://github.com/chef/automate/pull/4134).
 
 ## Backward Incompatibilities
 

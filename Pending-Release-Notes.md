@@ -7,6 +7,7 @@
 - Coming to You Live: _Desktop_'s _Node Details_ displays live data for all fields. ([#4058](https://github.com/chef/automate/pull/4058))
 - Beta This: Learn more about our Data Feed beta feature with our [documentation](https://automate.chef.io/docs/datafeed/). ([#3590](https://github.com/chef/automate/pull/3590))
 - Desktop dashboard update, Use the attributes menu to select columns to display on the list view (https://github.com/chef/automate/pull/4083).
+- Added support for a root level status and status message on InSpec reports to support ingestion of reports generated from InSpec runtime exceptions (https://github.com/chef/automate/pull/4131).
 
 ## Bug Fixes
 

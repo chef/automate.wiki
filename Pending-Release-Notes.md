@@ -14,6 +14,7 @@
 - Across the World: The date picker in _Compliance Reports_ no longer switches to the day before the selected date for users in Australia and parts of Asia. ([#4030](https://github.com/chef/automate/pull/4030))
 - Expanded Buildability: A Chef Automate + Chef Habitat Builder instance now successfully restores a backup taken from a Chef Habitat Builder-only instance. ([#4061](https://github.com/chef/automate/pull/4061))
 - Performance enhancement for compliance suggestions on controls and control tags (https://github.com/chef/automate/pull/4134).
+- [PR 4069](https://github.com/chef/automate/pull/4069) We've bumped the maximum request size for the Infra Server to 4MB to minimize the chances of large reports being dropped. The change only affects new installs; if you are running an earlier version of the Automate-deployed Infra Server and are seeing dropped reports, you can patch your config by hand to get the same effect.
 
 ## Backward Incompatibilities
 

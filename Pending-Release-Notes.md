@@ -12,10 +12,12 @@
 ## Bug Fixes
 
 - Across the World: The date picker in _Compliance Reports_ no longer switches to the day before the selected date for users in Australia and parts of Asia. ([#4030](https://github.com/chef/automate/pull/4030))
-- Expanded Buildability: A Chef Automate + Chef Habitat Builder instance now successfully restores a backup taken from a Chef Habitat Builder-only instance. ([#4061](https://github.com/chef/automate/pull/4061))
+- Fix backup/restore issues. These were caused by an upgrade to minio where configuration was encrypted with an ephemeral key
+  - For builder, fix an issue for builder where restore would fail because of an invalid credential. ([#4061](https://github.com/chef/automate/pull/4061))
+  - For backup-gateway, it was possible for people to run into `Invalid Credential` error messages if multiple automates were using a shared backup directory. ([#4077](https://github.com/chef/automate/pull/4077))
 - Performance enhancement for compliance suggestions on controls and control tags (https://github.com/chef/automate/pull/4134).
 - [PR 4069](https://github.com/chef/automate/pull/4069) We've bumped the maximum request size for the Infra Server to 4MB to minimize the chances of large reports being dropped. The change only affects new installs; if you are running an earlier version of the Automate-deployed Infra Server and are seeing dropped reports, you can patch your config by hand to get the same effect.
-
+- Fix issue where automate would fail to detect hab user and group if it was not local to the system ([#4110](https://github.com/chef/automate/pull/4110)) ([#4122](https://github.com/chef/automate/pull/4122))
 ## Backward Incompatibilities
 
 -

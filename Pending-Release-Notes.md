@@ -1,6 +1,6 @@
 ## Improvements
 
-- Live 24/7: _Node Details_ in the _Desktop_ dashboard displays live data for all fields. ([#4058](https://github.com/chef/automate/pull/4058))
+- Live 24/7: The _Desktop_ dashboard's _Node Details_ displays live data for all fields. ([#4058](https://github.com/chef/automate/pull/4058))
 - Nifty: Customize your columns for the _Filtered Desktop List_ in the _Desktop_ dashboard. ([#4083](https://github.com/chef/automate/pull/4083))
 - Beta Boom: Learn more about our Data Feed beta feature with our [Data Feed documentation](https://automate.chef.io/docs/datafeed/). ([#3590](https://github.com/chef/automate/pull/3590))
 - More Context: Chef Automate now ingests reports generated from Chef InSpec runtime exceptions with the addition of status and root level status messages. ([#4131](https://github.com/chef/automate/pull/4131))

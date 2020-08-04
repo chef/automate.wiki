@@ -1,11 +1,11 @@
 ## New Features
--
+- [Azure AD as a SAML Identity Provider](https://automate.chef.io/docs/saml/#azure-ad) is now supported and documented [#4136](https://github.com/chef/automate/pull/4136) [#2887](https://github.com/chef/automate/issues/2887)
 
 ## Improvements
--
+- Data Lifecycle inputs now adjust to the length of the value, so the information is no longer hidden [#4121](https://github.com/chef/automate/pull/4121) [#4040](https://github.com/chef/automate/issues/4040)
 
 ## Bug Fixes
--
+- We have removed the ability to automatically create local teams when creating a project [#4149](https://github.com/chef/automate/pull/4149)
 
 ## Backward Incompatibilities
 -

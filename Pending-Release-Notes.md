@@ -6,6 +6,7 @@
 
 ## Bug Fixes
 - We have removed the ability to automatically create local teams when creating a project [#4149](https://github.com/chef/automate/pull/4149)
+- Add bookshelf key pair to bootstrap bundle for HA deploys. This is needed for the Chef Server sandbox APIs to work correctly [#4161](https://github.com/chef/automate/pull/4161)
 
 ## Backward Incompatibilities
 -

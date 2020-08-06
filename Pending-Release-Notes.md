@@ -8,6 +8,7 @@
 ## Improvements
 - Data Lifecycle inputs now adjust to the length of the value, so the information is no longer hidden [#4121](https://github.com/chef/automate/pull/4121) [#4040](https://github.com/chef/automate/issues/4040)
 - Added API Documentation for profile download and upload (https://github.com/chef/automate/pull/4159)
+- Desktop Dashboard now has an empty state view (https://github.com/chef/automate/pull/4156)
 
 ## Bug Fixes
 - We have removed the ability to automatically create local teams when creating a project [#4149](https://github.com/chef/automate/pull/4149)

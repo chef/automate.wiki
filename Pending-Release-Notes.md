@@ -1,5 +1,5 @@
 ## Announcements
-- This release includes a migration of Chef Server Actions, changes made to a Chef Server, for the Event Feed dashboard, folks with a large number of actions will have Ingest Service downtime during the migration.
+- This release includes a migration of Chef Server Actions (changes made to a Chef Server) for the Event Feed dashboard, folks with a large number of actions will have Ingest Service downtime during the migration.
 
 ## New Features
 - [Azure AD as a SAML Identity Provider](https://automate.chef.io/docs/saml/#azure-ad) is now supported and documented [#4136](https://github.com/chef/automate/pull/4136) [#2887](https://github.com/chef/automate/issues/2887)

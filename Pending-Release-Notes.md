@@ -1,5 +1,6 @@
 ## New Features
 - [Azure AD as a SAML Identity Provider](https://automate.chef.io/docs/saml/#azure-ad) is now supported and documented [#4136](https://github.com/chef/automate/pull/4136) [#2887](https://github.com/chef/automate/issues/2887)
+- Application services can now be individually deleted from the Application service groups page [#4079](https://github.com/chef/automate/pull/4079) [#1192](https://github.com/chef/automate/issues/1192)
 
 ## Improvements
 - Data Lifecycle inputs now adjust to the length of the value, so the information is no longer hidden [#4121](https://github.com/chef/automate/pull/4121) [#4040](https://github.com/chef/automate/issues/4040)

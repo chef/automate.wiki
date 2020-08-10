@@ -1,27 +1,24 @@
-## Announcements
-- This release includes a migration of Chef Server Actions (changes made to a Chef Server) for the Event Feed dashboard, folks with more than 30,000 actions will have Ingest Service downtime during the migration.
-
 ## New Features
-- [Azure AD as a SAML Identity Provider](https://automate.chef.io/docs/saml/#azure-ad) is now supported and documented [#4136](https://github.com/chef/automate/pull/4136) [#2887](https://github.com/chef/automate/issues/2887)
-- Application services can now be individually deleted from the Application service groups page [#4079](https://github.com/chef/automate/pull/4079) [#1192](https://github.com/chef/automate/issues/1192)
+
+- Knowledge is Power: Learn more about [Azure AD as a SAML Identity Provider](https://automate.chef.io/docs/saml/#azure-ad). [#4136](https://github.com/chef/automate/pull/4136)
+- Weeding: Delete individual services from the _Applications_ dashboard's _Service Groups_ display. [#4079](https://github.com/chef/automate/pull/4079)
 
 ## Improvements
-- Data Lifecycle inputs now adjust to the length of the value, so the information is no longer hidden [#4121](https://github.com/chef/automate/pull/4121) [#4040](https://github.com/chef/automate/issues/4040)
-- Added API Documentation for profile download and upload (https://github.com/chef/automate/pull/4159)
-- Desktop Dashboard now has an empty state view (https://github.com/chef/automate/pull/4156)
+
+- No Matter How Far: Number inputs in _Data Lifecycle_ adjust to show the entire value rather than limiting the display to two digits. [#4121](https://github.com/chef/automate/pull/4121)
+- Data Not Found: _Desktop_ dashboard displays an empty state view when no data is available. [#4156](https://github.com/chef/automate/pull/4156)
 
 ## Bug Fixes
-- We have removed the ability to automatically create local teams when creating a project [#4149](https://github.com/chef/automate/pull/4149)
-- Add bookshelf key pair to bootstrap bundle for HA deploys. This is needed for the Chef Server sandbox APIs to work correctly [#4161](https://github.com/chef/automate/pull/4161)
 
-## Backward Incompatibilities
--
+- Better Option: Creating a project no longer automatically creates local teams. [#4149](https://github.com/chef/automate/pull/4149)
+- High Availability: Adds and populates the bookshelf key pair, ensuring communication with the Chef Infra Server sandbox APIs. This is particularly important for bootstrapping HA deploys. [#4161](https://github.com/chef/automate/pull/4161)
 
 ## Chef Product Versions
 
 This release uses:
-- Chef Habitat version
-- Chef Habitat Builder version
-- Chef Infra Server version
-- Chef InSpec version
+
+- Chef Habitat version:
+- Chef Habitat Builder version:
+- Chef Infra Server version:
+- Chef InSpec version:
 

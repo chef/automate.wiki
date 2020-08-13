@@ -1,5 +1,5 @@
 ## New Features
--
+- Added documentation for backups to GCS
 
 ## Improvements
 -

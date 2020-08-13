@@ -5,7 +5,7 @@
 -
 
 ## Bug Fixes
--
+- Stopped the beta/lega/feat modals from opening when typing into an input [#4204](https://github.com/chef/automate/pull/4202) [#4186](https://github.com/chef/automate/issues/4186)
 
 ## Backward Incompatibilities
 -

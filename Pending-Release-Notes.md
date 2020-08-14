@@ -4,12 +4,12 @@
 
 ## Bug Fixes
 
-- Typing "beta," "lega," or "feat" into a field no longer opens the feature flags window. [#4204](https://github.com/chef/automate/pull/4202)
+- Entering "beta," "lega," or "feat" into a box no longer opens the feature flags window. [#4204](https://github.com/chef/automate/pull/4202)
 
 ## Chef Product Versions
 
 This release uses:
-- Chef Habitat version 1.6.56/20200618202635
-- Chef Habitat Builder version 20200601120044
-- Chef Infra Server version 14.0.22/20200812153858
-- Chef InSpec version 4.22.8/20200804103652
+- Chef Habitat version: 1.6.56/20200618202635
+- Chef Habitat Builder version: 20200601120044
+- Chef Infra Server version: 14.0.22/20200812153858
+- Chef InSpec version: 4.22.8/20200804103652

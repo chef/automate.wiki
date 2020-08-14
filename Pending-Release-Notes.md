@@ -4,7 +4,7 @@
 
 ## Bug Fixes
 
-- Entering "beta," "lega," or "feat" into a box no longer opens the feature flags window. [#4204](https://github.com/chef/automate/pull/4202)
+- Entering "beta," "lega," or "feat" into a box no longer opens the feature flags window. ([#4204](https://github.com/chef/automate/pull/4202))
 
 ## Chef Product Versions
 

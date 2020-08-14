@@ -9,7 +9,7 @@
 ## Chef Product Versions
 
 This release uses:
-- Chef Habitat version
-- Chef Habitat Builder version
-- Chef Infra Server version
-- Chef InSpec version
+- Chef Habitat version 1.6.56/20200618202635
+- Chef Habitat Builder version 8929/20200601120044
+- Chef Infra Server version 14.0.22/20200812153858
+- Chef InSpec version 4.22.8/20200804103652

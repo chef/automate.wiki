@@ -1,13 +1,17 @@
 ## New Features
--
+
+- Moving Day: The Chef Automate documentation has a new URL -- [docs.chef.io/automate](https://docs.chef.io/automate) -- and the same design as the rest of our Chef documentation. You can still make pull requests for documentation changes in the Chef Automate repository, but the documentation directory has changed to `github.com/chef/automate/components/docs-chef-io`. 
 
 ## Improvements
+
 -
 
 ## Bug Fixes
+
 -
 
 ## Backward Incompatibilities
+
 -
 
 ## Chef Product Versions

@@ -4,7 +4,7 @@
 
 ## Improvements
 
--
+- The Chef Server included with Automate now supports a wider range of TLS certificates when configured to send data collector data to an external Automate server.
 
 ## Bug Fixes
 

@@ -17,6 +17,6 @@
 This release uses:
 
 - Chef Habitat version 1.6.56/20200618202635
-- Chef Habitat Builder API version 20200827185135
+- Chef Habitat Builder API version 20200812161534
 - Chef Infra Server version 14.0.25/20200828081545
 - Chef InSpec version 4.22.8/20200804103652

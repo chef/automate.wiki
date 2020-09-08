@@ -3,10 +3,11 @@
 
 ## Improvements
 - Stopped showing Create Rule, Save Rule, and Add Condition when folks do not have permission to take those actions [#4316](https://github.com/chef/automate/pull/4316) [#4317](https://github.com/chef/automate/pull/4317)
+- Added a link to Chef patents in the user menu [#4283](https://github.com/chef/automate/pull/4283)
 
 ## Bug Fixes
 - Fixed a bug that caused anyone with permissions to edit a project to be able to edit all projects [#4304](https://github.com/chef/automate/pull/4304)
-- 
+- Fixed a bug that caused `fakechefserver.eastus.cloudapp.azure.com` to always be shown on the Desktop page [#4299](https://github.com/chef/automate/pull/4299)
 
 ## Backward Incompatibilities
 -

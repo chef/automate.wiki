@@ -1,6 +1,6 @@
 ## Improvements
 
-- Presto Chango: `Create Rule`, `Save Rule`, and `Add Condition` in Projects > Project Details do not appear for users without the `iam:projects:update` permission. ([#4316](https://github.com/chef/automate/pull/4316), [#4317](https://github.com/chef/automate/pull/4317), and [#4300](https://github.com/chef/automate/issues/4300))
+- Presto Chango: `Create Rule`, `Save Rule`, and `Add Condition` in Settings > Projects > Project Details do not appear for users without the `iam:projects:update` permission. ([#4316](https://github.com/chef/automate/pull/4316), [#4317](https://github.com/chef/automate/pull/4317), and [#4300](https://github.com/chef/automate/issues/4300))
 - Did You Know?: The user menu in the top navigation bar includes a link for Chef Patents. ([#4283](https://github.com/chef/automate/pull/4283))
 
 ## Bug Fixes

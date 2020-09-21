@@ -18,5 +18,5 @@ This release uses:
 - Chef Habitat version
 - Chef Habitat Builder version
 - Chef Infra Server version
-- Chef InSpec version
+- Chef InSpec version 4.23.4/20200909235900
 

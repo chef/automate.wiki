@@ -7,7 +7,8 @@
 - Added the ability to filter by name when querying the ListSecrets API ([#4341](https://github.com/chef/automate/pull/4341))
 
 ## Bug Fixes
--
+- Fixed an ugly-looking but essentially innocuous browser console error that appeared if you (a) had any project edits pending and (b) went to view project details for any project. (https://github.com/chef/automate/pull/4362)
+- Fixed rendering bug when adding users to a local team. If the list of users filled the screen, the <kbd>Add</kbd> and <kbd>Cancel</kbd> buttons overlapped the last row of data in the table. (https://github.com/chef/automate/pull/4361)
 
 ## Backward Incompatibilities
 -

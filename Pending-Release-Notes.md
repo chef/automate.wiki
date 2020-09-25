@@ -1,21 +1,18 @@
-## New Features
--
-
 ## Improvements
-- The Go(lang) representation of Automate's external API is now available as a self-contained Go module. Importing packages underneath `github.com/chef/automate/api/external`, you can write type-safe integrations with the Automate API in go. ([#4298](https://github.com/chef/automate/pull/4298))
-- Added the ability to filter for all connected services when querying the Automate API for applications service status. ([#4339](https://github.com/chef/automate/pull/4339)) Equivalent UI change coming soon. 
-- Added the ability to filter by name when querying the ListSecrets API ([#4341](https://github.com/chef/automate/pull/4341))
+
+- The Go(lang) representation of Chef Automate's external API is now available as a self-contained Go module. Write type-safe integrations with the Chef Automate API in `go` when importing packages underneath `github.com/chef/automate/api/external`. ([#4298](https://github.com/chef/automate/pull/4298))
+- Filter for all connected Applications services when querying the Chef Automate API. ([#4339](https://github.com/chef/automate/pull/4339))
+- Filter secrets by name when querying the Chef Automate API. ([#4341](https://github.com/chef/automate/pull/4341))
 
 ## Bug Fixes
-- Fixed an ugly-looking but essentially innocuous browser console error that appeared if you (a) had any project edits pending and (b) went to view project details for any project. (https://github.com/chef/automate/pull/4362)
-- Fixed rendering bug when adding users to a local team. If the list of users filled the screen, the <kbd>Add</kbd> and <kbd>Cancel</kbd> buttons overlapped the last row of data in the table. (https://github.com/chef/automate/pull/4361)
 
-## Backward Incompatibilities
--
+- No Foul: Fixed a bug where a harmless browser console error appeared if you had any pending project edits and viewed _Project Details_ for any project. ([#4362](https://github.com/chef/automate/pull/4362))
+- Unobstructed View: _Add User_ and _Cancel_ correctly appear separate from a full list of users when adding users to a local team in the browser. ([#4361](https://github.com/chef/automate/pull/4361))
 
 ## Chef Product Versions
 
 This release uses:
+
 - Chef Habitat version 1.6.56/20200618202635
 - Chef Habitat Builder version 20200812161534
 - Chef Infra Server version 14.0.25/20200828081545

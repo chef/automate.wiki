@@ -1,6 +1,6 @@
 ## Improvements
 
-- The Go(lang) representation of Chef Automate's external API is now available as a self-contained Go module. Write type-safe integrations with the Chef Automate API in `go` when importing packages underneath `github.com/chef/automate/api/external`. ([#4298](https://github.com/chef/automate/pull/4298))
+- The Go representation of Chef Automate's external API is now available as a self-contained Go module. Write type-safe integrations with the Chef Automate API in Go when importing packages underneath `github.com/chef/automate/api/external`. ([#4298](https://github.com/chef/automate/pull/4298))
 - Filter for all connected Applications services when querying the Chef Automate API. ([#4339](https://github.com/chef/automate/pull/4339))
 - Filter secrets by name when querying the Chef Automate API. ([#4341](https://github.com/chef/automate/pull/4341))
 

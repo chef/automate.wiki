@@ -1,23 +1,16 @@
-## New Features
--
-
 ## Improvements
-- All internal services now listen only on localhost [#4338](https://github.com/chef/automate/pull/4338)
-- Added a message to the compliance page when no tests were run [#4352](https://github.com/chef/automate/pull/4352)
-- We made the applications health filters case insensitive [#4388](https://github.com/chef/automate/pull/4388)
-- Added confirmation when deleting integrations (https://github.com/chef/automate/pull/4348)
-- When deleting integrations, nodes associated with it are also deleted (https://github.com/chef/automate/pull/4348)
-- When admin key is invalid when viewing infra node modules, now shows a message with a button to reset the admin key (https://github.com/chef/automate/pull/4369)
 
+- All internal services now listen only on localhost. ([#4338](https://github.com/chef/automate/pull/4338))
+- The _Node Detail_ view for _Reports_ shows a "No tests were executed" results message when applicable. ([#4352](https://github.com/chef/automate/pull/4352))
+- Filter in _Applications_ with case-insensitive health filters. ([#4388](https://github.com/chef/automate/pull/4388))
+- A confirmation screen appears when deleting a Node Integration. ([#4348](https://github.com/chef/automate/pull/4348))
+- Delete a Node Integration and their associated nodes are also deleted. ([#4348](https://github.com/chef/automate/pull/4348))
 
 ## Bug Fixes
-- When an ingest rule is created for a project, now shows the rule name instead of the rule ID in the notification banner (https://github.com/chef/automate/pull/4331)
-- Fixed a display issue on the compliance reporting page [#4356](https://github.com/chef/automate/pull/4356)
-- Fixes [#4333](https://github.com/chef/automate/issues/4333), a display issue on the compliance report profiles sidebar [#4357](https://github.com/chef/automate/pull/4357)
-- 401 error on infra modules no longer logs you out of automate; instead just shows an error banner (https://github.com/chef/automate/pull/4369)
 
-## Backward Incompatibilities
--
+- The rule name, not the rule ID, appears in the notification banner after creating an ingest rule for a project. ([#4331](https://github.com/chef/automate/pull/4331))
+- The _Report Metadata_ display in _Reports_ no longer needs a horizontal scrollbar. ([#4356](https://github.com/chef/automate/pull/4356))
+- The controls in the _Reports_ scan results sidebar correctly map to their respective nodes. ([#4357](https://github.com/chef/automate/pull/4357))
 
 ## Chef Product Versions
 

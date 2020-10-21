@@ -1,15 +1,7 @@
-## New Features
--
-
 ## Improvements
-- Improved the workflow around managing node credentials (Settings >> Node Credentials) including a new modal dialog for creating, a confirmation dialog for deleting, and a new dropdown for selecting the type. (https://github.com/chef/automate/pull/4323)
-- Can now disable the local user login (https://github.com/chef/automate/pull/4386)
 
-## Bug Fixes
--
-
-## Backward Incompatibilities
--
+- Experience a better workflow when managing node credentials (Settings > Node Credentials) with improved creation and deletion windows. ([#4323](https://github.com/chef/automate/pull/4323))
+- The local users sign in option may be removed from the browser sign in window if no local users exist. ([#4386](https://github.com/chef/automate/pull/4386))
 
 ## Chef Product Versions
 

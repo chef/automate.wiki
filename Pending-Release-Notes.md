@@ -1,8 +1,7 @@
 ## Improvements
 
-- The server name will no longer appear in network response headers. Some security scanners flagged this as a security weakness so we cleaned it up. ([#4397](https://github.com/chef/automate/pull/4397))
-- Added some security scanning of our own, checking the code base for weaknesses with the rulesets provided by Semgrep. ([#4402](https://github.com/chef/automate/pull/4402)), ([#4404](https://github.com/chef/automate/pull/4404))
-
+- The server name no longer appears in network response headers to prevent any potential security scan failure. ([#4397](https://github.com/chef/automate/pull/4397))
+ 
 ## Chef Product Versions
 
 This release uses:

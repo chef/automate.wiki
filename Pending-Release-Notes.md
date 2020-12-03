@@ -1,17 +1,9 @@
-## New Features
--
-
 ## Improvements
-- Compliance backend change to default Automate compliance APIs to showing data for the last 24 hours as opposed to current UTC day. https://github.com/chef/automate/pull/4310
-- Add UI option to select the last 24 hours for compliance reports. https://github.com/chef/automate/pull/4358, https://github.com/chef/automate/pull/4437, https://github.com/chef/automate/pull/4448
+- The default Automate Compliance APIs will now show data for the last 24 hours as opposed to the current UTC day and not any other time zone. ([#4310](https://github.com/chef/automate/pull/4310))
+- You can now select the last 24 hours option for compliance reports. ([#4358](https://github.com/chef/automate/pull/4358)), ([#4437](https://github.com/chef/automate/pull/4437)), ([#4448](https://github.com/chef/automate/pull/4448))
 
 ## Bug Fixes
-- Fix rendering of client run history pagination selector for certain cases. https://github.com/chef/automate/pull/4441
-
-## Backward Incompatibilities
--
-
-## Chef Product Versions
+- The pagination issue has been fixed. Previously, the selectable page was not counted in the sidebar. ([#4441](https://github.com/chef/automate/pull/4441))
 
 This release uses:
 - Chef Habitat version 1.6.181/20201030172917

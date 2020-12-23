@@ -2,7 +2,9 @@
 -
 
 ## Improvements
--
+- We've added the ability to filter Service Groups by Connected Services [#4452](https://github.com/chef/automate/pull/4452)
+- You may now view your waived nodes and controls on the Compliance Trend Graph [#4456](https://github.com/chef/automate/pull/4456)
+- The event feed now displays the name of policyfile cookbook updates [#4469](https://github.com/chef/automate/pull/4469)
 
 ## Bug Fixes
 -

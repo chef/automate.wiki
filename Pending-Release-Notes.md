@@ -1,18 +1,13 @@
-## New Features
--
-
 ## Improvements
-- We've added the ability to filter Service Groups by Connected Services. ([#4452](https://github.com/chef/automate/pull/4452))
-- Waived nodes and controls are now visualized on the Compliance Trend Graph. ([#4456](https://github.com/chef/automate/pull/4456))
-- The event feed displays the name of policyfile cookbook updates. ([#4469](https://github.com/chef/automate/pull/4469))
-- We have added the ability to resolve the externally deployed ElasticSearch and Postgres hostnames dynamically using resolvers/Dynamic Name Servers. ([#4454](https://github.com/chef/automate/pull/4454), [#4486](https://github.com/chef/automate/pull/4486), [#4502](https://github.com/chef/automate/pull/4502))
-- Updated documentation on node credentials ([#4483](https://github.com/chef/automate/pull/4483)), on-prem Chef Habitat Builder ([#4494](https://github.com/chef/automate/pull/4494)), and other minor doc updates ([#4411](https://github.com/chef/automate/pull/4411), [#4492](https://github.com/chef/automate/pull/4492)).
+
+- Filter service instances in the Applications Dashboard by their connected or disconnected status. ([#4452](https://github.com/chef/automate/pull/4452))
+- Visualize waived nodes and controls in _Reports_ Overview graphs. ([#4456](https://github.com/chef/automate/pull/4456))
+- The _Event Feed_ displays the Policyfile cookbook names in updates. ([#4469](https://github.com/chef/automate/pull/4469))
+- Dynamically resolve externally deployed ElasticSearch and PostgreSQL hostnames using resolvers/Dynamic Name Servers. ([#4454](https://github.com/chef/automate/pull/4454), [#4486](https://github.com/chef/automate/pull/4486), and [#4502](https://github.com/chef/automate/pull/4502))
 
 ## Bug Fixes
-- When all Elasticsearch publishers are full, the log message is now an error rather than a warning. ([#4443](https://github.com/chef/automate/pull/4443))
 
-## Backward Incompatibilities
--
+- The log message displays as an error instead of a warning when all Elasticsearch publishers are full. ([#4443](https://github.com/chef/automate/pull/4443))
 
 ## Chef Product Versions
 

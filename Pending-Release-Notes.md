@@ -5,6 +5,10 @@
 - The _Event Feed_ displays the Policyfile cookbook names in updates. ([#4469](https://github.com/chef/automate/pull/4469))
 - Dynamically resolve externally deployed ElasticSearch and PostgreSQL hostnames using resolvers/Dynamic Name Servers. ([#4454](https://github.com/chef/automate/pull/4454), [#4486](https://github.com/chef/automate/pull/4486), and [#4502](https://github.com/chef/automate/pull/4502))
 
+## Compliance Profiles
+- Added the community Google Cloud Platform CIS Profile 1.1.0 [inspec-gcp-cis-benchmark](https://github.com/GoogleCloudPlatform/inspec-gcp-cis-benchmark)
+- Added CIS Profiles for Windows 2019
+
 ## Bug Fixes
 
 - The log message displays an error instead of a warning when all Elasticsearch publishers are full. ([#4443](https://github.com/chef/automate/pull/4443))

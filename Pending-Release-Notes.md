@@ -5,8 +5,6 @@
 - The _Event Feed_ displays the Policyfile cookbook names in updates. ([#4469](https://github.com/chef/automate/pull/4469))
 - Dynamically resolve externally deployed ElasticSearch and PostgreSQL hostnames using resolvers/Dynamic Name Servers. ([#4454](https://github.com/chef/automate/pull/4454), [#4486](https://github.com/chef/automate/pull/4486), and [#4502](https://github.com/chef/automate/pull/4502))
 
-
-
 ## Bug Fixes
 
 - The log message displays an error instead of a warning when all Elasticsearch publishers are full. ([#4443](https://github.com/chef/automate/pull/4443))
@@ -18,4 +16,3 @@ This release uses:
 - Chef Habitat Builder version 8997/20200812161534
 - Chef Infra Server version 14.0.65/20201020065137
 - Chef InSpec version 4.23.4/20200909235900
-

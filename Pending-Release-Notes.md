@@ -1,11 +1,10 @@
 ## Improvements
 - We added a button to make downloading compliance node details easier. ([#4513](https://github.com/chef/automate/pull/4513))
 
-## Compliance Profiles
+### Compliance Profiles
 
-We added:
-- The community Google Cloud Platform CIS Profile 1.1.0 [inspec-gcp-cis-benchmark](https://github.com/GoogleCloudPlatform/inspec-gcp-cis-benchmark)
-- CIS Profiles for Windows 2019
+- Added the community Google Cloud Platform CIS Profile 1.1.0 [inspec-gcp-cis-benchmark](https://github.com/GoogleCloudPlatform/inspec-gcp-cis-benchmark)
+- Added CIS Profiles for Windows 2019
 
 ## Bug Fixes
 

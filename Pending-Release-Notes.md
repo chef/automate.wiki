@@ -3,6 +3,7 @@
 
 ## Compliance Profiles
 
+<span style="padding: 8px; color: white; background-color: #4CAF50;">Added</span>
 - Added the community Google Cloud Platform CIS Profile 1.1.0 [inspec-gcp-cis-benchmark](https://github.com/GoogleCloudPlatform/inspec-gcp-cis-benchmark)
 - Added CIS Profiles for Windows 2019
 

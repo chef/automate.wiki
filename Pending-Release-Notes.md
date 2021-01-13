@@ -2,19 +2,23 @@
 -
 
 ## Improvements
-- Added the community Google Cloud Platform CIS Profile 1.1.0 [inspec-gcp-cis-benchmark](https://github.com/GoogleCloudPlatform/inspec-gcp-cis-benchmark)
-- Added CIS Profiles for Windows 2019
+
 - Added button to Download compliance node details in json/csv ([#4513](https://github.com/chef/automate/pull/4513))
 
+## CIS Profiles
+
+We added:
+- The community Google Cloud Platform CIS Profile 1.1.0 [inspec-gcp-cis-benchmark](https://github.com/GoogleCloudPlatform/inspec-gcp-cis-benchmark)
+- CIS Profiles for Windows 2019
 
 ## Bug Fixes
-- Clicks not working on trend graph and pie chart in compliance page ([#4536](https://github.com/chef/automate/pull/4536))
-- Page crash in trend graph on selecting 3 month/1 year data ([#4489](https://github.com/chef/automate/pull/4489))
-- In Services sidebar, Limit page-picker to 5 pages max displayed at once ([#4508](https://github.com/chef/automate/pull/4508))
-- Fix issue where notifications service failed for ServiceNow requests ([#4500](https://github.com/chef/automate/pull/4500))
 
-## Backward Incompatibilities
--
+- Selecting a specific date from the trend graph on the Compliance Tab loads the compliance data for that day. ([#4536](https://github.com/chef/automate/pull/4536))
+- Selecting the pie chart on the Compliance Tab opens the corresponding report.
+- Selecting "3 months" or "1 year" from the drop-down on the services sidebar loads data on the trend graph. ([#4489](https://github.com/chef/automate/pull/4489))
+- We made the services sidebar easier to navigate by limiting the page-picker to load a maximum of five pages at one time. ([#4508](https://github.com/chef/automate/pull/4508))
+- ServiceNow request failures give you a notification. ([#4500](https://github.com/chef/automate/pull/4500))
+
 
 ## Chef Product Versions
 

@@ -1,11 +1,7 @@
-## New Features
--
-
 ## Improvements
+- We added a button to make downloading compliance node details easier. ([#4513](https://github.com/chef/automate/pull/4513))
 
-- Added button to Download compliance node details in json/csv ([#4513](https://github.com/chef/automate/pull/4513))
-
-## CIS Profiles
+## Compliance Profiles
 
 We added:
 - The community Google Cloud Platform CIS Profile 1.1.0 [inspec-gcp-cis-benchmark](https://github.com/GoogleCloudPlatform/inspec-gcp-cis-benchmark)

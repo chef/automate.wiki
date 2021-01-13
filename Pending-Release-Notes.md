@@ -9,7 +9,7 @@ We added:
 ## Bug Fixes
 
 - Selecting a specific date from the trend graph on the Compliance Tab loads the compliance data for that day. ([#4536](https://github.com/chef/automate/pull/4536))
-- Selecting the pie chart on the Compliance Tab opens the corresponding report.
+- Selecting the pie chart on the Compliance Tab opens the corresponding report. ([#4536](https://github.com/chef/automate/pull/4536))
 - Selecting "3 months" or "1 year" from the drop-down on the services sidebar loads data on the trend graph. ([#4489](https://github.com/chef/automate/pull/4489))
 - We made the services sidebar easier to navigate by limiting the page-picker to load a maximum of five pages at one time. ([#4508](https://github.com/chef/automate/pull/4508))
 - ServiceNow request failures give you a notification. ([#4500](https://github.com/chef/automate/pull/4500))

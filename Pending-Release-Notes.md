@@ -3,7 +3,7 @@
 
 ## Compliance Profiles
 We added:
-- The community Google Cloud Platform CIS Profile 1.1.0 [inspec-gcp-cis-benchmark](https://github.com/GoogleCloudPlatform/inspec-gcp-cis-benchmark)
+- The community Google Cloud Platform CIS Profile 1.1.0 ([inspec-gcp-cis-benchmark](https://github.com/GoogleCloudPlatform/inspec-gcp-cis-benchmark))
 - CIS Profiles for Windows 2019
 
 ## Bug Fixes

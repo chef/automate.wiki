@@ -10,6 +10,7 @@
 ## Bug Fixes
 - Data for any date were not being loaded when clicking on trend graph and pie chart ([#4536](https://github.com/chef/automate/pull/4536))
 - Page crash in trend graph on selecting 3 month/1 year data ([#4489](https://github.com/chef/automate/pull/4489))
+- In Services sidebar, Limit page-picker to 5 pages max displayed at once ([#4508])(https://github.com/chef/automate/pull/4508)
 
 ## Backward Incompatibilities
 -

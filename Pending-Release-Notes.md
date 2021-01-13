@@ -4,10 +4,12 @@
 ## Improvements
 - Added the community Google Cloud Platform CIS Profile 1.1.0 [inspec-gcp-cis-benchmark](https://github.com/GoogleCloudPlatform/inspec-gcp-cis-benchmark)
 - Added CIS Profiles for Windows 2019
+- Added button to Download compliance node details in json/csv ([#4513](https://github.com/chef/automate/pull/4513))
 
 
 ## Bug Fixes
 - Data for any date were not being loaded when clicking on trend graph and pie chart ([#4536](https://github.com/chef/automate/pull/4536))
+- Page crash in trend graph on selecting 3 month/1 year data ([#4489](https://github.com/chef/automate/pull/4489))
 
 ## Backward Incompatibilities
 -

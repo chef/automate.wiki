@@ -3,7 +3,7 @@
 
 ## Improvements
 - Secure the credentials/secrets passed via user configuration ([#4571](https://github.com/chef/automate/pull/4571)):
-   * The secrets configured in the configuration is no more kept in the plain text file.
+   * The secrets configured in the configuration is no more kept in the plain text file. The ldap/msad bind password are currently the only supported secret fields.
    * The secrets can be passed as environmental variable instead in the configuration file.
    * The _config show_ command is not going to show the secrets in the 
 - Minor UI clean ups ([#4593](https://github.com/chef/automate/pull/4593)):

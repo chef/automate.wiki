@@ -1,7 +1,7 @@
 ## Improvements
 
-- We made Chef Automate more secure by moving the credentials from your user configuration into a secrets store. ([#4571](https://github.com/chef/automate/pull/4571)):
-   * Supports LDAP and MSAD bind passwords in the secret field
+- We made Chef Automate more secure by moving the credentials from your user configuration into a secrets store ([#4571](https://github.com/chef/automate/pull/4571)):
+   * Supports LDAP and MSAD bind passwords in the secrets field
    * You can pass secrets as environment variables
    * The terminal output from the `config show` command is secrets-free
 

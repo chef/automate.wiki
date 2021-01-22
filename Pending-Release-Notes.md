@@ -1,17 +1,9 @@
-## New Features
--
-
 ## Improvements
-- Secure the credentials/secrets passed via user configuration ([#4571](https://github.com/chef/automate/pull/4571)):
-   * The secrets configured in the configuration is no more kept in the plain text file. The ldap/msad bind password are currently the only supported secret fields.
-   * The secrets can be passed as environmental variable instead in the configuration file.
-   * The _config show_ command is not going to show the secrets in the console.
 
-## Bug Fixes
-- Fixed documentation for postgres/elasticsearch dns resolver config examples 
-
-## Backward Incompatibilities
--
+- We made Chef Automate more secure by moving the credentials from your user configuration into a secrets store. ([#4571](https://github.com/chef/automate/pull/4571)):
+   * Supports LDAP and MSAD bind passwords in the secret field
+   * You can pass secrets as environment variables
+   * The terminal output from the `config show` command is secrets-free
 
 ## Chef Product Versions
 
@@ -21,3 +13,4 @@ This release uses:
 - Chef Infra Server version 14.0.65/20201020065137
 - Chef InSpec version 4.23.4/20200909235900
 
+View the [package manifest](https://packages.chef.io/manifests/current/automate/latest.json) for the latest release.

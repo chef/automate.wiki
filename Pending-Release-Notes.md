@@ -1,9 +1,6 @@
-## Improvements
+## Bug Fixes
 
-- We made Chef Automate more secure by moving the credentials from your user configuration into a secrets store ([#4571](https://github.com/chef/automate/pull/4571)):
-   * Supports LDAP and MSAD bind passwords in the secrets field
-   * You can pass secrets as environment variables
-   * The terminal output from the `config show` command is secrets-free
+- Fix issue where deployment-service was crashing for those who upgraded to the 20210116175706 release due to migrating ldap/msad passwords to an encrypted format.
 
 ## Chef Product Versions
 

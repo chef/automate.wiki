@@ -1,6 +1,6 @@
 ## Bug Fixes
 
-- Fix issue where deployment-service was crashing for those who upgraded to the 20210116175706 release due to migrating ldap/msad passwords to an encrypted format.
+- Fixed a bug in the `20210116175706` release that caused the `deployment-service` to crash because of the migration of LDAP and MSAD passwords to an encrypted format.
 
 ## Chef Product Versions
 

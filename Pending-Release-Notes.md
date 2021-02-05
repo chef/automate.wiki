@@ -8,3 +8,4 @@ This release uses:
 - Chef Infra Server version 14.0.65/20201020065137
 - Chef InSpec version 4.23.4/20200909235900
 
+View the [package manifest](https://packages.chef.io/manifests/current/automate/latest.json) for the latest release.

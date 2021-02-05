@@ -1,4 +1,4 @@
-## The Winter 2021 Self-Care Edition
+## Winter 2021 Self-Care Release
 
 We resolved some internal technical debt in this release. Reduced technical debt strongly correlates with increased developer well-being, and happier devs are already at work improving Chef Automate for the next release.
 

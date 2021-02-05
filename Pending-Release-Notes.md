@@ -1,16 +1,6 @@
-## New Features
--
+## The Winter 2021 Self-Care Edition
 
-## Improvements
-- This release includes only some minor tech debt.
-
-## Bug Fixes
--
-
-## Backward Incompatibilities
--
-
-## Chef Product Versions
+We resolved some internal technical debt in this release. Reduced technical debt strongly correlates with increased developer well-being, and happier devs are already at work improving Chef Automate for the next release.
 
 This release uses:
 - Chef Habitat version 1.6.181/20201030172917

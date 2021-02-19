@@ -10,7 +10,7 @@
 - Minor UI improvement to show IDs on project list and role list pages in **Settings Page** ([4393](https://github.com/chef/automate/pull/4393))
 
 ## Bug Fixes
-- Allow nginx to start even if external automate upstream fails to resolve ([4684](https://github.com/chef/automate/pull/4684))
+- When data-collector is enabled, if the Automate server isn't running the chef-automate deployed Chef Infra Server would not start. This change allows for nginx to start even if Automate server isn't running or external automate upstream fails to resolve. ([4684](https://github.com/chef/automate/pull/4684))
 
 ## Backward Incompatibilities
 - 

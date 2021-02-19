@@ -10,7 +10,7 @@
 - Minor UI improvement to show IDs on project list and role list pages in **Settings Page** ([4393](https://github.com/chef/automate/pull/4393))
 
 ## Bug Fixes
-- Fixes Chef Infra Server not starting when data collector is enabled and if Automate server is not running or external automate upstream fails to resolve.([4684](https://github.com/chef/automate/pull/4684))
+- Fix Chef Infra Server not starting when data collector is enabled and if Automate server is not running or external automate upstream fails to resolve.([4684](https://github.com/chef/automate/pull/4684))
 
 ## Backward Incompatibilities
 - 

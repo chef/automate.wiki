@@ -1,19 +1,16 @@
 ## New Features
-- View your Chef Servers in infrastructure tab. ([4638](https://github.com/chef/automate/pull/4638), [4640](https://github.com/chef/automate/pull/4640), [4673](https://github.com/chef/automate/pull/4673), [4675](https://github.com/chef/automate/pull/4675), [4679](https://github.com/chef/automate/pull/4679), [4725](https://github.com/chef/automate/pull/4725))
+- You can now view Chef Servers in Infrastructure tab ([4638](https://github.com/chef/automate/pull/4638), [4640](https://github.com/chef/automate/pull/4640), [4673](https://github.com/chef/automate/pull/4673), [4675](https://github.com/chef/automate/pull/4675), [4679](https://github.com/chef/automate/pull/4679), [4725](https://github.com/chef/automate/pull/4725)).
 > - Add multiple Chef Servers to the infrastructure tab to have a comprehensive view of the Chef managed Infrastructure.
 > - Add organizations to each Chef Server.
 > - View cookbooks, roles, environments, data bags, clients for each organization.
 > - Search and find roles, environments, data bag items and clients in an easy way.  
 
 ## Improvements
-- Ruby version is upgraded to version 2.6 ([4425](https://github.com/chef/automate/pull/4425))
-- Minor UI improvement to show IDs on project list and role list pages in **Settings Page** ([4393](https://github.com/chef/automate/pull/4393))
+- Ruby version has been upgraded to Version 2.6 ([4425](https://github.com/chef/automate/pull/4425)).
+- The **Settings Page** has been improved to show IDs on the Project list and Role List Pages ([4393](https://github.com/chef/automate/pull/4393)).
 
 ## Bug Fixes
-- Fix Chef Infra Server not starting when data collector is enabled and if Automate server is not running or external automate upstream fails to resolve.([4684](https://github.com/chef/automate/pull/4684))
-
-## Backward Incompatibilities
-- 
+- Chef Infra Server now works as expected when data collector is enabled. It works even if Automate server is not running or external automate upstream fails to resolve ([4684](https://github.com/chef/automate/pull/4684)).
 
 ## Chef Product Versions
 

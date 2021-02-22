@@ -1,9 +1,9 @@
 ## New Features
 -  The the updated _Infrastructure_ tab lets you add Chef Infra Servers, giving you a comprehensive view of your Chef-managed systems.
-  - Add Chef Infra Servers.
-  - Add organizations to each Chef Infra Server.
-  - View cookbooks, roles, environments, data bags, and clients for each organization.
-  - Search and find roles, environments, data bag items, and clients in an easy way.  
+>   - Add Chef Infra Servers.
+>   - Add organizations to each Chef Infra Server.
+>   - View cookbooks, roles, environments, data bags, and clients for each organization.
+>   - Search and find roles, environments, data bag items, and clients from Chef Automate.  
 
 ## Improvements
 - Upgraded to Ruby version 2.6 ([4425](https://github.com/chef/automate/pull/4425)).

@@ -8,6 +8,7 @@
 ## Improvements
 - Upgraded to Ruby version 2.6 ([4425](https://github.com/chef/automate/pull/4425)).
 - Added IDs on the **Project** and **Role** pages in the _Settings_ tab ([4393](https://github.com/chef/automate/pull/4393)).
+- Added capability to create backup from AWS ES service to AWS S3 ([4664](https://github.com/chef/automate/pull/4664))
 
 ## Bug Fixes
 - Chef Infra Server now works as expected with data collection enabled. It works even if your Chef Automate instance is stopped or fails to resolve ([4684](https://github.com/chef/automate/pull/4684)).

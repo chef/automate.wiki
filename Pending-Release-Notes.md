@@ -1,7 +1,6 @@
 ## New Features
--  The updated _Infrastructure_ tab lets you add Chef Servers, giving you a comprehensive view of your Chef-managed systems.
->   - Add Chef Servers.
->   - Add organizations to each Chef Server.
+-  The updated _Infrastructure_ tab lets you add Chef Infra Servers, giving you a comprehensive view of your Chef-managed systems.
+>   - Add organizations to each server.
 >   - View cookbooks, roles, environments, data bags, and clients for each organization.
 >   - Search and find roles, environments, data bag items, and clients from Chef Automate.  
 

@@ -11,7 +11,7 @@
 
 ## Bug Fixes
 - Chef Infra Server will proxy data-collector requests to Chef Automate (internal or external) instead of localhost. ([4711](https://github.com/chef/automate/pull/4711)).
-- Chef Infra Server will start up even if the local Chef Automate instance is stopped or external Chef Automate fails to resolve. ([4684] (https://github.com/chef/automate/pull/4684))
+- Chef Infra Server will start up even if the local Chef Automate instance is stopped or external Chef Automate fails to resolve. ([4684](https://github.com/chef/automate/pull/4684))
 
 ## Chef Product Versions
 

@@ -4,6 +4,8 @@
 >
 > Ability to create clients.
 
+- We have identified some UI issues which we are tracking in [4808](https://github.com/chef/automate/issues/4808)
+
 ## Improvements
 - Compliance profiles updated. ([4724](https://github.com/chef/automate/pull/4724))
 - Elasticsearch is upgraded to 6.8.14 ([4761](https://github.com/chef/automate/pull/4761))

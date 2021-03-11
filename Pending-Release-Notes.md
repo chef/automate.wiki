@@ -1,10 +1,8 @@
 ## New Features
-- Chef Infra servers now have the following abilities ([4786](https://github.com/chef/automate/pull/4786), [4787](https://github.com/chef/automate/pull/4787), [4788](https://github.com/chef/automate/pull/4788), [4790](https://github.com/chef/automate/pull/4790), [4791](https://github.com/chef/automate/pull/4791), [4792](https://github.com/chef/automate/pull/4792), [4793](https://github.com/chef/automate/pull/4793)):
+- Chef Infra servers now have the following abilities ([4786](https://github.com/chef/automate/pull/4786), [4787](https://github.com/chef/automate/pull/4787), [4788](https://github.com/chef/automate/pull/4788), [4790](https://github.com/chef/automate/pull/4790), [4791](https://github.com/chef/automate/pull/4791), [4792](https://github.com/chef/automate/pull/4792), [4793](https://github.com/chef/automate/pull/4793), [4808](https://github.com/chef/automate/issues/4808): small UI issues):
 > Delete Infra Server Views, it's associated organisations along with roles, environments, data-bags and clients from Automate UI.
 >
 > Ability to create clients.
-
-- We have identified some UI issues which we are tracking in [4808](https://github.com/chef/automate/issues/4808)
 
 ## Improvements
 - Compliance profiles updated. ([4724](https://github.com/chef/automate/pull/4724))

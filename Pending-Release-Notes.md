@@ -5,7 +5,10 @@
 > Ability to create clients.
 
 ## Known Issues
-[4808](https://github.com/chef/automate/issues/4808): small UI issues
+We are tracking the following UI issues in [4808](https://github.com/chef/automate/issues/4808):
+* Create client button is misaligned
+* Delete popup modal width needs to be increased.
+* Roles list page is misaligned.
 
 ## Improvements
 - Compliance profiles updated. ([4724](https://github.com/chef/automate/pull/4724))

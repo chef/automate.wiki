@@ -31,9 +31,9 @@ This release uses:
 
 ## Service Versions
 This release uses:
-- Postgres:
-- ElasticSearch:
-- Nginx:
-- Haproxy:
+- Postgres: 9.6.11
+- ElasticSearch: 6.8.14
+- Nginx: 1.19.2
+- Haproxy: 2.2.2
 
 View the [package manifest](https://packages.chef.io/manifests/current/automate/latest.json) for the latest release.

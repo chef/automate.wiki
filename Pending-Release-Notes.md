@@ -29,3 +29,11 @@ This release uses:
 - Chef Infra Server version 14.1.0/20210225010013
 - Chef InSpec version 4.24.32/20210112215549
 
+## Service Versions
+This release uses:
+- Postgres:
+- ElasticSearch:
+- Nginx:
+- Haproxy:
+
+View the [package manifest](https://packages.chef.io/manifests/current/automate/latest.json) for the latest release.

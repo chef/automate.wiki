@@ -10,6 +10,8 @@
 - OpenJDK 11.0.2 is moved to AdoptOpenJDK version 11.0.10+9 ([4761](https://github.com/chef/automate/pull/4761))
 - Chef Server updated to version 14.1 ([4780](https://github.com/chef/automate/pull/4780))
 
+## Known Issues
+
 ## Bug Fixes
 - Fix connectivity to Elasticsearch Service cluster nodes ([4769](https://github.com/chef/automate/pull/4769))
 

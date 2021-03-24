@@ -1,5 +1,15 @@
 ## New Features
--
+- Chef Infra Servers comes with following new abilities ([4801](https://github.com/chef/automate/pull/4801), [4803](https://github.com/chef/automate/pull/4803), [4813](https://github.com/chef/automate/pull/4813), [4814](https://github.com/chef/automate/pull/4814), [4824](https://github.com/chef/automate/pull/4824), [4827](https://github.com/chef/automate/pull/4827), [4829](https://github.com/chef/automate/pull/4829), [4832](https://github.com/chef/automate/pull/4832), [4833](https://github.com/chef/automate/pull/4833), [4834](https://github.com/chef/automate/pull/4834), [4836](https://github.com/chef/automate/pull/4836), [4844](https://github.com/chef/automate/pull/4844), [4826](https://github.com/chef/automate/pull/4826)):
+
+> Ability to create and edit Environment.
+>
+> Ability to create, edit and delete databag item
+>
+> Ability to reset Client key.
+>
+> Ability to create Role.
+>
+> Documentation on the Read Mode
 
 ## Improvements
 -

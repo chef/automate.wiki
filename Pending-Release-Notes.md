@@ -3,7 +3,7 @@
 
 > Ability to create and edit Environment.
 >
-> Ability to create and delete Data Bag.
+> Ability to create Data Bag.
 >
 > Ability to create, edit and delete Data Bag Item.
 >

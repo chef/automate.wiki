@@ -9,7 +9,7 @@
 >
 > Ability to reset Client Key.
 >
-> Documentation on the Read Mode is now available on the official [Chef documentation page](docs.chef.io).
+> Documentation on the Read Mode is now available on the official Chef documentation page.
 
 ## Improvements
 -

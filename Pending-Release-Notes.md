@@ -3,13 +3,13 @@
 
 > Ability to create and edit Environment.
 >
-> Ability to create, edit and delete databag item
+> Ability to create and delete Data Bag.
 >
-> Ability to reset Client key.
+> Ability to create, edit and delete Data Bag Item.
 >
-> Ability to create Role.
+> Ability to reset Client Key.
 >
-> Documentation on the Read Mode
+> Documentation on the Read Mode is now available on the official [Chef documentation page](docs.chef.io).
 
 ## Improvements
 -

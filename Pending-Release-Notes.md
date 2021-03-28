@@ -1,15 +1,7 @@
 ## New Features
-- New Features have been added to the Chef Infra Servers in Chef Automate ([#4801](https://github.com/chef/automate/pull/4801), [#4803](https://github.com/chef/automate/pull/4803), [#4813](https://github.com/chef/automate/pull/4813), [#4814](https://github.com/chef/automate/pull/4814), [#4824](https://github.com/chef/automate/pull/4824), [#4827](https://github.com/chef/automate/pull/4827), [#4829](https://github.com/chef/automate/pull/4829), [#4832](https://github.com/chef/automate/pull/4832), [#4833](https://github.com/chef/automate/pull/4833), [#4834](https://github.com/chef/automate/pull/4834), [#4836](https://github.com/chef/automate/pull/4836), [#4844](https://github.com/chef/automate/pull/4844), [#4826](https://github.com/chef/automate/pull/4826)):
-
-> Environment object can be created and edited from Chef Infra Server UI.
->
-> Data Bags object can be created from Chef Infra Server UI.
->
-> The Data bags items can be created, edited, or deleted from the Chef Infra Server UI.
->
-> You can also reset the Client Key from the Chef Infra Server UI.
->
-> The Read mode of the Chef Infra Server has been added to the official Chef Documentation Page.
+- This release lets you manage more of your Chef Infra Server directly from Chef Automate. 
+> - Create, update, and delete environments and data bag items in the Cookbook Attributes window.
+> - Rename clients and reset client keys.
 
 ## Chef Product Versions
 

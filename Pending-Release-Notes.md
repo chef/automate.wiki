@@ -1,7 +1,7 @@
 ## New Features
 - This release lets you manage more of your Chef Infra Server directly from Chef Automate. 
-> - Create, update, and delete environments and data bag items in the Cookbook Attributes window.
-> - Rename clients and reset client keys.
+> - Create and update environments, data bag(along with data bag items).
+> - Create clients and reset client keys.
 
 ## Chef Product Versions
 

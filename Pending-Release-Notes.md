@@ -1,7 +1,7 @@
 ## New Features
 - This release lets you manage more of your Chef Infra Server directly from Chef Automate. You can:
-> - Create and update environments and data bags (along with data bag items).
-> - Create clients and reset client keys.
+> - Create and update environments and data bags (along with data bag items).([4801](https://github.com/chef/automate/pull/4801), [4803](https://github.com/chef/automate/pull/4803]))
+> - Create clients and reset client keys.([4813](https://github.com/chef/automate/pull/4813))
 
 ## Chef Product Versions
 

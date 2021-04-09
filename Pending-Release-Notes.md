@@ -1,20 +1,14 @@
-## New Features
--
-
 ## Improvements
-- UI Improvements around Chef Server management ([4888](https://github.com/chef/automate/pull/4888))
+- UI Improvements have been made around Chef Server management ([#4888](https://github.com/chef/automate/pull/4888))
+
+## Bug Fixes
+- Removed the 5 character restriction on **TLD** in **FQDN** while adding Chef Infra Servers ([#4890](https://github.com/chef/automate/pull/4890))
 
 ## Compliance Profile Updates
 - 1.0.0/20210324103413
 
-## Bug Fixes
-- Removed the 5 character restriction on TLD in FQDN while adding chef infra servers ([4890](https://github.com/chef/automate/pull/4890))
-
 ## Maintenance
-- Dependent Node modules updated ([4835](https://github.com/chef/automate/pull/4835))
-
-## Backward Incompatibilities
--
+- Dependent node modules updated ([#4835](https://github.com/chef/automate/pull/4835))
 
 ## Chef Product Versions
 

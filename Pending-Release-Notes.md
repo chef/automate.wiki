@@ -1,25 +1,16 @@
-## New Features
--
-
 ## Improvements
-- UI Improvements made across Chef Infra Server:
-- Change references to Chef Server need to be Chef Infra Server or Infra Server ([#4947](https://github.com/chef/automate/pull/4947))
-- First focus on the Chef Infra Server Models ([#4830](https://github.com/chef/automate/pull/4830))
-- UI Validation while adding a Chef Server ([#4937](https://github.com/chef/automate/pull/4937))
-- Better UX improvements for Data Bags, Environments ([#4954](https://github.com/chef/automate/pull/4954))
-
+- Chef Infra Server UI has been improved and updated with more features.
+- The UX of the Data Bags and Environments has been improved in Chef Infra Server ([#4954](https://github.com/chef/automate/pull/4954))
+.
+## Bug Fixes
+- The content tab data can now be loaded on the Cookbook details page ([#4927](https://github.com/chef/automate/pull/4927)).
+- The message will now be shown if the admin key is invalid and the loading is active ([#4946](https://github.com/chef/automate/pull/4946))
+.
 ## Compliance Profile Updates
 - 1.0.0/20210415075651
 
-## Bug Fixes
-- Fixed content tab data not loading on cookbook details page ([#4927](https://github.com/chef/automate/pull/4927))
-- Fixed loading still active & not showing the message if admin key is invalid ([#4946](https://github.com/chef/automate/pull/4946))
-
 ## Maintenance
 - Dependent Node Module updated ([#4781](https://github.com/chef/automate/pull/4781), [#4884](https://github.com/chef/automate/pull/4884))
-
-## Backward Incompatibilities
--
 
 ## Chef Product Versions
 
@@ -38,4 +29,3 @@ This release uses:
 - Haproxy: 2.2.2
 
 View the [package manifest](https://packages.chef.io/manifests/current/automate/latest.json) for the latest release.
-

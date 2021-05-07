@@ -4,6 +4,8 @@
 ## Bug Fixes 
 - The unintended button expansion while creating the chef infra server has now been fixed [4987](https://github.com/chef/automate/pull/4987).
 
+- A marginal improvement to download the large reports while exporting nodes using Chef Infra Server. The deadline to download the report has been increased to five minutes [#5002](https://github.com/chef/automate/pull/5002).
+
 ## Compliance Profile Updates
 - 1.0.0/20210428072809
 

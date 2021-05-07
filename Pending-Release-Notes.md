@@ -1,23 +1,11 @@
 ## New Features
-- This release lets you manage more of your Chef Infra Server directly from Chef Automate. You can   
- 
-> Create and Modify Roles [4948](https://github.com/chef/automate/pull/4948)
+- Chef Automate UI now allows you to manage, create and modify _roles_ object under Chef Infra Server [#4948](https://github.com/chef/automate/pull/4948), [#4991](https://github.com/chef/automate/pull/4991).
 
-## Improvements
-- UI-Improvement for Infra Server Role 
-[4991](https://github.com/chef/automate/pull/4991).
+## Bug Fixes 
+- The unintended button expansion while creating the chef infra server has now been fixed [4987](https://github.com/chef/automate/pull/4987).
 
 ## Compliance Profile Updates
 - 1.0.0/20210428072809
-
-## Bug Fixes 
-- UnIntended Button expansion [4987](https://github.com/chef/automate/pull/4987).
-- Increases report export deadlines to 5 minutes from 1 minute [5002](https://github.com/chef/automate/pull/5002).
-## Maintenance
--
-
-## Backward Incompatibilities
--
 
 ## Chef Product Versions
 

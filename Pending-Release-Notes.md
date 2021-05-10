@@ -5,7 +5,7 @@
 ## Bug Fixes
 
 - We fixed the button for creating Chef Infra Servers so it stays the same size when you use it. [4987](https://github.com/chef/automate/pull/4987).
-- We increased the time limit for downloading large reports to five minutes, giving you more time to export your reports from Chef Infra Server. [#5002](https://github.com/chef/automate/pull/5002).
+- We increased the time limit for downloading large Client Run reports to five minutes, giving you more time to export your reports from Chef Automate. [#5002](https://github.com/chef/automate/pull/5002).
 
 ## Compliance Profile Updates
 

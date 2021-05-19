@@ -1,21 +1,19 @@
 ## New Features
-- You can view the list of nodes and delete nodes in Chef Automate using Infra Server tab. ([#5018](https://github.com/chef/automate/pull/5018), [#5042](https://github.com/chef/automate/pull/5042))
-- You can view the details of a node in Chef Automate using Infra Server tab. ([#5071](https://github.com/chef/automate/pull/5071)) 
+
+- Using the Chef Infra Server tab in Chef Automate, you can:
+  - View the list of the node object. ([#5018](https://github.com/chef/automate/pull/5018)
+  - View the details of a particular node. ([#5071](https://github.com/chef/automate/pull/5071))
+  - Delete a created node. ([#5042](https://github.com/chef/automate/pull/5042) 
 
 ## Improvements
-- Added UI validation for create pop up and search box in Role/Data bag item/Client/Environment of Infra Server tab ([#5026](https://github.com/chef/automate/pull/5026))
-
-## Compliance Profile Updates
--
+- The notes and instructions in the create pop up and search box has been updated for following Infra Server objects: ([#5026](https://github.com/chef/automate/pull/5026))
+  - Roles
+  - Environment
+  - Data bag item
+  - Client
 
 ## Bug Fixes
-- Fix for empty Event Feed in Automate with an embedded Chef Server enabled ([#5052](https://github.com/chef/automate/pull/5052))
-
-## Maintenance
--
-
-## Backward Incompatibilities
--
+- The empty event feed in Chef Automate with an embedded Chef Server enabled has been fixed. ([#5052](https://github.com/chef/automate/pull/5052))
 
 ## Chef Product Versions
 

@@ -1,9 +1,12 @@
 ## New Features
-- Chef Infra server now let's you view the list of nodes and delete a specific node. ([#5018](https://github.com/chef/automate/pull/5018) ([#5042](https://github.com/chef/automate/pull/5042)
-- In Chef Infra Server you can view the details of a specific node using `Environment`tab. ([#5071](https://github.com/chef/automate/pull/5071))
+
+- A new tab **Nodes** has been included in the Chef Infra Server, which allows you to search for a specific node, view the list of nodes, and delete a node. You can access it at: **Infrastructure** >> **Chef Infra Server** >> `Server Name` >> **Organization**. ([#5018](https://github.com/chef/automate/pull/5018)) ([#5042](https://github.com/chef/automate/pull/5042))
+
+- In addition, selecting a specific node lets you view the information on Metadata, Update History, and Associated Tags for the selected node. ([#5071](https://github.com/chef/automate/pull/5071))
 
 ## Improvements
-- An improved text validation has been included in the text input tab of the roles, data bags, clients, and environment in Chef infra Server. The validation has also been added to the create popup text bars as well as the search bars of the mentioned objects. ([#5026](https://github.com/chef/automate/pull/5026))
+
+- An improved text validation has been included in the text fields of the roles, data bags, clients, and environment in Chef infra Server. ([#5026](https://github.com/chef/automate/pull/5026))
 
 ## Bug Fixes
 - The empty event feed in Chef Automate with an embedded Chef Server enabled has been fixed. ([#5052](https://github.com/chef/automate/pull/5052))

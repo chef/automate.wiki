@@ -1,9 +1,6 @@
 ## New Features
-
-- The Chef Infra Server has come up with three new features in the node object. Using Chef Automate you can:
-  - View the list of the node object. ([#5018](https://github.com/chef/automate/pull/5018)
-  - View the details of a particular node. ([#5071](https://github.com/chef/automate/pull/5071))
-  - Delete a created node. ([#5042](https://github.com/chef/automate/pull/5042) 
+- Chef Infra server now let's you view the list of nodes and delete a specific node. ([#5018](https://github.com/chef/automate/pull/5018) ([#5042](https://github.com/chef/automate/pull/5042)
+- In Chef Infra Server you can view the details of a specific node using `Environment`tab. ([#5071](https://github.com/chef/automate/pull/5071))
 
 ## Improvements
 - An improved text validation has been included in the text input tab of the roles, data bags, clients, and environment in Chef infra Server. The validation has also been added to the create popup text bars as well as the search bars of the mentioned objects. ([#5026](https://github.com/chef/automate/pull/5026))

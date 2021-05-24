@@ -2,7 +2,7 @@
 
 - A new tab **Nodes** has been included in the Chef Infra Server, which allows you to search for a specific node, view the list of nodes, and delete a node. You can access it at: **Infrastructure** >> **Chef Infra Server** >> `Server Name` >> **Organization**. ([#5018](https://github.com/chef/automate/pull/5018)) ([#5042](https://github.com/chef/automate/pull/5042))
 
-- In addition, selecting a specific node lets you view the information on Metadata, Update History, and Associated Tags for the selected node. ([#5071](https://github.com/chef/automate/pull/5071))
+- In addition, selecting a specific node lets you view and update the information on Metadata, and Associated Tags for the selected node. ([#5071](https://github.com/chef/automate/pull/5071))
 
 ## Improvements
 

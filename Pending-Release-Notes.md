@@ -2,7 +2,7 @@
 -
 
 ## Improvements
-- Now you can search the Data bags under Data bags tab in Chef Infra Server
+- Now you can search the Data bags under "Data Bags" tab in Chef Infra Server
 
 ## Compliance Profile Updates
 - Compliance profiles are updated to version 1.0.0/20210519101158 which includes the following profiles:

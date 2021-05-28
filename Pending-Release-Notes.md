@@ -1,8 +1,5 @@
-## New Features
--
-
 ## Improvements
-- Now you can search the Data bags under "Data Bags" tab in Chef Infra Server
+- You can now search data Bags by specifying the name under the **Data Bags** tab in Chef Infra Server. You can search it at: **Infrastructure >> Chef Infra Server >> Server Name >> Organization >> Data Bags**.
 
 ## Compliance Profile Updates
 - Compliance profiles are updated to version 1.0.0/20210519101158 which includes the following profiles:
@@ -10,15 +7,6 @@
 > * Stig windows Server 2019 v2.1.0
 > * CIS SLES 15 V1.0.0
 > * CIS MongoDB 3.6 v1.0.0
-
-## Bug Fixes
--
-
-## Maintenance
--
-
-## Backward Incompatibilities
--
 
 ## Chef Product Versions
 

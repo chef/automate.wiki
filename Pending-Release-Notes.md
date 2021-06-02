@@ -2,13 +2,15 @@
 -
 
 ## Improvements
--
+- Added node run list UI [[#5086]](https://github.com/chef/automate/pull/5086).
+- Infra node reset client key [[#5088]](https://github.com/chef/automate/pull/5088)
+- Added Update node tag UI modal and cypress testcases.[[#5108]](https://github.com/chef/automate/pull/5108)
 
 ## Compliance Profile Updates
--
+- 1.0.0/20210527104155
 
 ## Bug Fixes
--
+- Fixed Chef Environment Cookbooks constraints capitalisation [[#5089](https://github.com/chef/automate/pull/5089)]
 
 ## Maintenance
 -
@@ -19,18 +21,19 @@
 ## Chef Product Versions
 
 This release uses:
-- Chef Habitat version:
-- Chef Habitat Builder version:
-- Chef Infra Server version:
-- Chef InSpec version:
+- Chef Habitat version: 1.6.181/20201030172917
+- Chef Habitat Builder version: 8997/20200812161534
+- Chef Infra Server version: 14.1.0/20210225010013
+- Chef InSpec version: 4.24.32/20210112215549
 
 ## Service Versions
 
 This release uses:
-- Postgres:
-- ElasticSearch:
-- Nginx:
-- Haproxy:
+- Postgres: 9.6.11
+- ElasticSearch: 6.8.14
+- Nginx: 1.19.2
+- Haproxy: 2.2.2
+
 
 View the [package manifest](https://packages.chef.io/manifests/current/automate/latest.json) for the latest release.
 

@@ -1,16 +1,19 @@
 ## New Features
--
+- Added node run list UI ([#5086](https://github.com/chef/automate/pull/5086))
+- Infra node reset client key ([#5088](https://github.com/chef/automate/pull/5088))
+- Added Update node tag UI modal ([#5108](https://github.com/chef/automate/pull/5108))
 
 ## Improvements
-- Added node run list UI [[#5086]](https://github.com/chef/automate/pull/5086).
-- Infra node reset client key [[#5088]](https://github.com/chef/automate/pull/5088)
-- Added Update node tag UI modal and cypress testcases.[[#5108]](https://github.com/chef/automate/pull/5108)
+
 
 ## Compliance Profile Updates
-- 1.0.0/20210527104155
+- Compliance profiles are updated to version 1.0.0/20210527104155 which includes the following profiles:
+> CIS Windows 10 2004 v1.9.1
+>
+> CIS MSSQL Server 2019 V1.1.0
 
 ## Bug Fixes
-- Fixed Chef Environment Cookbooks constraints capitalisation [[#5089](https://github.com/chef/automate/pull/5089)]
+- Fixed Chef Environment Cookbooks constraints capitalisation ([#5089](https://github.com/chef/automate/pull/5089))
 
 ## Maintenance
 -

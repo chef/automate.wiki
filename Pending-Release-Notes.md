@@ -1,12 +1,12 @@
 ## New Features
-- You can now check and update the run list of the nodes from Chef Infra Server. Navigate to the run list tab from: **Infrastructure >> Chef Infra Server >> Server Name >> Organization >> Nodes**. ([#5086](https://github.com/chef/automate/pull/5086))
-- Chef Infra Server now allows you to reset the client key of the node. ([#5088](https://github.com/chef/automate/pull/5088))
-- You can now add the tags to the specific nodes by selecting the `Manage Tags` option from ellipses icon in the node list. ([#5108](https://github.com/chef/automate/pull/5108))
+- You can check and update the run list of the nodes from Chef Infra Server. Navigate to the run list tab: **Infrastructure > Chef Infra Server > Server Name > Organization > Nodes**. ([#5086](https://github.com/chef/automate/pull/5086))
+- Reset the client key for a node from the Chef Infra Server page. ([#5088](https://github.com/chef/automate/pull/5088))
+- Add tags to specific nodes by selecting **Manage Tags** from the node list options (Find it in the "more information" ellipses `...`). ([#5108](https://github.com/chef/automate/pull/5108))
 
 ## Compliance Profile Updates
-- Compliance profiles are updated to version 1.0.0/20210527104155 which includes the following profiles:
+- Compliance profiles are updated to version 1.0.0/20210527104155, which includes the following profiles:
 > CIS Windows 10 2004 v1.9.1
->
+> 
 > CIS MSSQL Server 2019 V1.1.0
 
 ## Bug Fixes

@@ -19,8 +19,13 @@
 
 
 ## Maintenance
-- Chef Server is updated to version 14.4.4 which has the following changes ([#5213](https://github.com/chef/automate/pull/5213)):
-> Error pages no longer display the running version of OpenResty
+- Chef Infra Server is updated from 14.1.0 to 14.4.4 which has the following changes ([#5213](https://github.com/chef/automate/pull/5213)):
+  - Error pages no longer display the running version of OpenResty
+  - The opscode user which runs Chef Infra Server is no longer configured with an interactive shell.
+  - Reindexing will now gracefully fail if there is not 2.2x the current ElasticSearch data available on disk before attempting the reindex
+  - The HTTP Strict-Transport-Security (HSTS) max-age value for the default Chef Infra Server website can now be configured. Set the new node['private_chef']['nginx']['hsts_max_age'] to define the time in seconds the browser should remember that a site is only to be accessed using HTTPS. This configuration defaults to 31536000 (1 year) and accepts a maximum value of 63072000 (2 years).
+  - The Bifrost service was previously exposed externally on port 9683. This service is no longer required externally and is now only exposed to the local system to improve security.
+  - Chef Infra Server now defaults to supporting only TLS 1.2 for API communication. This new default may require upgrading older releases of Chef Infra Client, which do not support TLS 1.2. On Linux/Unix/macOS systems TLS 1.2 is supported in Chef Infra Client 10.16.4 and later. On Windows systems, TLS 1.2 is supported on Chef Infra Client 12.8 or later.
 
 ## Backward Incompatibilities
 -

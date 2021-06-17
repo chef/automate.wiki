@@ -2,7 +2,7 @@
 - You can check and update the attributes of the nodes from Chef Infra Server. Navigate to the attributes tab: Infrastructure > Chef Infra Server > Server Name > Organization > Nodes. ([#5194](https://github.com/chef/automate/pull/5194))
 
 ## Improvements
-- Disabled the ability of editing of Roles of Environment other then Default. ([#5201](https://github.com/chef/automate/pull/5201))
+- Disabled the ability of editing of Roles of Environment other then _Default. ([#5201](https://github.com/chef/automate/pull/5201))
 - Added spinner to every delete operation performed in Chef Infra Server ([#5234](https://github.com/chef/automate/pull/5234))
 
 ## Compliance Profile Updates

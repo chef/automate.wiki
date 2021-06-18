@@ -7,8 +7,6 @@
 
 ## Compliance Profile Updates
 - Compliance profiles are updated to version 1.0.0/20210605110738, which includes the following profiles ([#5195](https://github.com/chef/automate/pull/5195)):
-> Tomcat8 V1.1.0 - Bug Fix (Fixed Nokogiri dependency )
->
 > CIS sles15 v1.0.0 - Optimisation and code clean  
 >
 > CIS Mssql server 2017 V1.2.0

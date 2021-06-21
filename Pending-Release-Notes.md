@@ -2,7 +2,7 @@
 - You can now check and update the node attributes from Chef Infra Server. Navigate to the Attributes tab: **Infrastructure > Chef Infra Server > Server Name > Organization > Nodes**. ([#5194](https://github.com/chef/automate/pull/5194))
 
 ## Improvements
-- The **Edit** functionality of Roles in Environment has been disabled. ([#5201](https://github.com/chef/automate/pull/5201))
+- The **Edit** functionality of Roles in **Environment** has been disabled. ([#5201](https://github.com/chef/automate/pull/5201))
 - A spinner has been added to every delete operation performed in Chef Infra Server. ([#5234](https://github.com/chef/automate/pull/5234))
 
 ## Compliance Profile Updates
@@ -12,7 +12,7 @@
 > CIS Mssql server 2017 V1.2.0
 
 ## Bug Fixes
-- The page redirection has been fixed while adding node credentials from the Scan Job tab on the Compliance page. ([#5009](https://github.com/chef/automate/pull/5009))
+- The page redirection has been fixed while adding node credentials from the **Scan Job** tab on the Compliance page. ([#5009](https://github.com/chef/automate/pull/5009))
 - The Chef Environment Attributes capitalization has been fixed. ([#5205](https://github.com/chef/automate/pull/5205))
 
 ## Maintenance

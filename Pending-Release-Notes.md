@@ -1,5 +1,5 @@
 ## New Features
-- You can now check and update the node attributes from Chef Infra Server. Navigate to the Attributes tab: **Infrastructure > Chef Infra Server > Server Name > Organization > Nodes**. ([#5194](https://github.com/chef/automate/pull/5194))
+- You can now check and update the node **attributes** from Chef Infra Server. Navigate to the Attributes tab: **Infrastructure > Chef Infra Server > Server Name > Organization > Nodes**. ([#5194](https://github.com/chef/automate/pull/5194))
 
 ## Improvements
 - The **Edit** functionality of Roles in **Environment** has been disabled. ([#5201](https://github.com/chef/automate/pull/5201))

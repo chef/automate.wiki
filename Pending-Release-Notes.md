@@ -18,13 +18,13 @@
 
 ## Compliance Profile Updates
 - Compliance profiles are updated to version 1.0.0/20210625122945, which includes the following profiles ([#5292](https://github.com/chef/automate/pull/5292))
+> STIG Windows 10 v2.1.0
+>
+> Bug Fix - CentOS 8 v1.0.0
 
 ## Bug Fixes
 - Removed the ability to change the data bag ID on `Edit Data Bag` model ([#5249](https://github.com/chef/automate/pull/5249))
 - Fixed extra node in Automate UI while running `Node Scans` ([#5290](https://github.com/chef/automate/pull/5290)):
-> STIG Windows 10 v2.1.0
->
-> Bug Fix - CentOS 8 v1.0.0
 
 ## Maintenance
 -

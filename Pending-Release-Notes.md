@@ -4,8 +4,8 @@
 - You can now check all the Policy Files from Chef Infra Server. Navigate to the Policy files tab: **Infrastructure > Chef Infra Server > Server Name > Organization > Policyfiles**. ([#5277](https://github.com/chef/automate/pull/5277))
 
 ## Improvements
-- We have removed the unnecessary infra server object classes from the Chef infra server tab. ([#5276](https://github.com/chef/automate/pull/5276))
-- The buttons are now aligned properly throughout the Infra chef server tabs. ([#5276](https://github.com/chef/automate/pull/5276))
+- We have removed the unnecessary Chef Infra Server object classes from the Chef Infra Server tab. ([#5276](https://github.com/chef/automate/pull/5276))
+- The buttons are now aligned properly throughout the Chef Infra Server tabs. ([#5276](https://github.com/chef/automate/pull/5276))
 - The margin between the search box and the list in the **Data Bags** tabs has been reduced. ([#5276](https://github.com/chef/automate/pull/5276))
 - The buttons in the Data Bags details page and the Environment tab will now have **Mouse hover styles**. ([#5276](https://github.com/chef/automate/pull/5276))
 - In the Chef Infra Server, the **Create** and **Save** buttons get enabled only when you are done and ready to save. ([#5276](https://github.com/chef/automate/pull/5276))

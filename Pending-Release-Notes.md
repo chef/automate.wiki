@@ -12,9 +12,7 @@
 - A `subscription id` is added in **Node Integration** for Azure API in **Settings > Node Integration > Azure > API** ([#5291](https://github.com/chef/automate/pull/5291))
 
 ## Compliance Profile Updates
-- Compliance profiles are updated to version 1.0.0/20210625122945, which includes the following profiles ([#5292](https://github.com/chef/automate/pull/5292))
-> STIG Windows 10 v2.1.0
->
+- Compliance profiles are updated to version 1.0.0/20210625122945, which includes the following profile ([#5292](https://github.com/chef/automate/pull/5292))
 > Bug Fix - CentOS 8 v1.0.0
 
 ## Bug Fixes

@@ -18,7 +18,7 @@
 > Bug Fix - CentOS 8 v1.0.0
 
 ## Bug Fixes
-- Removed the ability to change the data bag `id` on the **Edit Data Bag** model. ([#5249](https://github.com/chef/automate/pull/5249)
+- Removed the ability to change the data bag `id` on the **Edit Data Bag** model. ([#5249](https://github.com/chef/automate/pull/5249))
 - Fixed extra node creation in Chef Automate Interface while running `Node Scans`. ([#5290](https://github.com/chef/automate/pull/5290))
 
 ## Security

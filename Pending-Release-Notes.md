@@ -24,9 +24,9 @@
 ## Security
 
 ### Security Updates
-Following CVE issues are fixed:
-- [CVE-2020-28499](https://github.com/advisories/GHSA-7wpw-2hjm-89gp)
-- [CVE-2021-23337](https://github.com/advisories/GHSA-35jh-r3h4-6jhm)
+The node modules are updated to fix the following CVE issues:
+- [CVE-2020-28499](https://github.com/advisories/GHSA-7wpw-2hjm-89gp) - Updated `merge` to **2.1.1**
+- [CVE-2021-23337](https://github.com/advisories/GHSA-35jh-r3h4-6jhm) - Updated `lodash` to **4.17.21**
 
 
 ## Chef Product Versions

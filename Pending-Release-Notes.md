@@ -4,12 +4,9 @@
 - You can now check all the Policy Files from Chef Infra Server. Navigate to the Policy files tab: **Infrastructure > Chef Infra Server > Server Name > Organization > Policyfiles**. ([#5277](https://github.com/chef/automate/pull/5277))
 
 ## Improvements
-- We have removed the unnecessary Chef Infra Server object classes from the Chef Infra Server tab. ([#5276](https://github.com/chef/automate/pull/5276))
-- The buttons are now aligned properly throughout the Chef Infra Server tabs. ([#5276](https://github.com/chef/automate/pull/5276))
-- The margin between the search box and the list in the **Data Bags** tabs has been reduced. ([#5276](https://github.com/chef/automate/pull/5276))
-- The buttons in the Data Bags details page and the Environment tab will now have **Mouse hover styles**. ([#5276](https://github.com/chef/automate/pull/5276))
 - In the Chef Infra Server, the **Create** and **Save** buttons get enabled only when you are done and ready to save. ([#5276](https://github.com/chef/automate/pull/5276))
 - A `subscription id` is added in **Node Integration** for Azure API in **Settings > Node Integration > Azure > API** ([#5291](https://github.com/chef/automate/pull/5291))
+- We have made various changes like button alignment and unnecessary spaces to improve your user experience while working on Chef Automate Interface.
 
 ## Compliance Profile Updates
 - Compliance profiles are updated to version 1.0.0/20210625122945, which includes the following profile ([#5292](https://github.com/chef/automate/pull/5292))

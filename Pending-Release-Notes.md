@@ -1,5 +1,5 @@
 ## New Features
-- You can now search and delete the Policy Files from Chef Infra Server. Navigate to the Policy files tab: Infrastructure > Chef Infra Server > Server Name > Organization > Policyfiles ([#5321](https://github.com/chef/automate/pull/5321), [#5307](https://github.com/chef/automate/pull/5307))
+- You can now search and delete the **Policyfiles** from Chef Infra Server. Navigate to the Policyfiles tab: **Infrastructure > Chef Infra Server > Server Name > Organization > Policyfiles**. ([#5321](https://github.com/chef/automate/pull/5321), [#5307](https://github.com/chef/automate/pull/5307))
 
 ## Compliance Profile Updates
 - Compliance profiles are updated to version 1.0.0/20210707133250, which includes the following profile ([#5297](https://github.com/chef/automate/pull/5297)):
@@ -11,8 +11,7 @@
 > STIG Windows 2012/2012 R2 Domain Controller v3.1.0.  
 
 ### Security Improvements
-(examples: new security configurations)
-We have made the following security improvements: ([#4765](https://github.com/chef/automate/issues/4765))
+We have made the following security improvements (Examples: New Security Configurations): ([#4765](https://github.com/chef/automate/issues/4765))
 > Enabled Strict-Transport-Security header in API  
 > Enabled Cross-site scripting (XSS) filters in browsers  
 > Disabled Content Sniffing  

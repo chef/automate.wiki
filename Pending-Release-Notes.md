@@ -14,7 +14,7 @@
 > Fixed the user preference settings in Automate ([#5284](https://github.com/chef/automate/pull/5284))
 
 ### Security Improvements
-We have made the following security improvements (Examples: New Security Configurations): ([#4765](https://github.com/chef/automate/issues/4765))
+We have made the following security improvements (Examples: New Security Configurations): ([#5286](https://github.com/chef/automate/pull/5286))
 > Enabled Strict-Transport-Security header in API  
 > Enabled Cross-site scripting (XSS) filters in browsers  
 > Disabled Content Sniffing  

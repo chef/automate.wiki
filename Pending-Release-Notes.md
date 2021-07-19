@@ -11,7 +11,7 @@
 > STIG Windows 2012/2012 R2 Domain Controller v3.1.0.  
 
 ### Bug Fixes
-- Fixed the user preference settings in Automate ([#5284](https://github.com/chef/automate/pull/5284))
+- Fixed the User Preference Settings in Chef Automate ([#5284](https://github.com/chef/automate/pull/5284))
 
 ### Security Improvements
 We have made the following security improvements (Examples: New Security Configurations): ([#5286](https://github.com/chef/automate/pull/5286))
@@ -21,7 +21,6 @@ We have made the following security improvements (Examples: New Security Configu
 > Enabled X-Content-Type-Options header  
 > Enabled X-XSS-Protection header  
 > Enabled HTTP Strict-Transport-Security header  
-
 
 ## Chef Product Versions
 

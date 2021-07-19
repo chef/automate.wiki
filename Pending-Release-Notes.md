@@ -10,6 +10,9 @@
 > Fix for - Expand user shell timeout check to scan files in /etc/profiles.d - CentOS 8.  
 > STIG Windows 2012/2012 R2 Domain Controller v3.1.0.  
 
+### Bug Fixes
+> Fixed the user preference settings in Automate ([#5284](https://github.com/chef/automate/pull/5284))
+
 ### Security Improvements
 We have made the following security improvements (Examples: New Security Configurations): ([#4765](https://github.com/chef/automate/issues/4765))
 > Enabled Strict-Transport-Security header in API  

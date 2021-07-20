@@ -1,31 +1,11 @@
-## New Features
--
-
-## Improvements
--
-
 ## Compliance Profile Updates
 - Compliance profiles are updated to version 1.0.0/20210714100005, which includes the following profile ([#5356](https://github.com/chef/automate/pull/5356)):
 > STIG Windows 10 v2.1.0  
 > Fix for - ASLR check in CIS CentOS 8  
 
 ## Bug Fixes
-- Hot fix for the blank screen when logging using SAML ([#5368](https://github.com/chef/automate/pull/5368))
+- The black screen when logging in using SAML has been removed. ([#5368](https://github.com/chef/automate/pull/5368))
 
-## Maintenance
--
-
-## Backward Incompatibilities
--
-
-## Security
-
-### Security Improvements
-(examples: new security configurations)
--
-### Security Updates
-(examples: dependency updates, CVE fixes)
--
 ## Chef Product Versions
 
 This release uses:

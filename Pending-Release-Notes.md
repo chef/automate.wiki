@@ -6,7 +6,7 @@
 - Show Login landing page for all types of logins ([#5375](https://github.com/chef/automate/pull/5375))
 
 ## Compliance Profile Updates
-- Compliance profiles are updated to version 1.0.0/20210720091254, which includes the following profile changes:
+- Compliance profiles are updated to version 1.0.0/20210720091254, which includes the following profile changes ([#5367](https://github.com/chef/automate/pull/5367)):
 > STIG Windows 10 v2.1.0  
 > Fix for - ASLR check in CIS  
 
@@ -22,7 +22,7 @@
 ## Security
 
 ### Security Improvements
-- We have made the following security improvements (Examples: New Security Configurations):
+- We have made the following security improvements (Examples: New Security Configurations): ([#5363](https://github.com/chef/automate/pull/5363))
 > Added SameSite=Lax to the Session Cookie
 
 ### Security Updates

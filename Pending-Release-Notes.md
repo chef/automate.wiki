@@ -22,7 +22,7 @@
 ## Security
 
 ### Security Improvements
-- We have made the following security improvements (Examples: New Security Configurations): ()
+- We have made the following security improvements (Examples: New Security Configurations):
 > Added SameSite=Lax to the Session Cookie
 
 ### Security Updates

@@ -1,23 +1,17 @@
 ## New Features
-- You can now check the Policy Files from Chef Infra Server. Navigate to the Policy files tab: Infrastructure > Chef Infra Server > Server Name > Organization > Policyfiles > PolicyFile ([#5327](https://github.com/chef/automate/pull/5327), [#5374](https://github.com/chef/automate/pull/5374), [#5377](https://github.com/chef/automate/pull/5377))
+- You can now check the `Policyfiles` from Chef Infra Server. Navigate to the policyfiles tab: **Infrastructure > Chef Infra Server > Server Name > Organization > Policyfiles > PolicyFile**. ([#5327](https://github.com/chef/automate/pull/5327), [#5374](https://github.com/chef/automate/pull/5374), [#5377](https://github.com/chef/automate/pull/5377))
 
 ## Improvements
-- Compliance report by ID and export APIs would now also return the Profile tags. ([#5353](https://github.com/chef/automate/pull/5353))
-- Show Login landing page for all types of logins ([#5375](https://github.com/chef/automate/pull/5375))
+- Compliance Report by `ID` and `export APIs` will now also return the Profile tags. ([#5353](https://github.com/chef/automate/pull/5353))
+- **Login Landing Page** will now be displayed for all types of login. ([#5375](https://github.com/chef/automate/pull/5375))
 
-## Compliance Profile Updates
-- Compliance profiles are updated to version 1.0.0/20210720091254, which includes the following profile changes ([#5367](https://github.com/chef/automate/pull/5367)):
+## Compliance Profile Updates:
+- Compliance profiles are updated to version 1.0.0/20210720091254, which includes the following profile changes: ([#5367](https://github.com/chef/automate/pull/5367)):
 > STIG Windows 10 v2.1.0  
 > Fix for - ASLR check in CIS  
 
 ## Bug Fixes
-- Fix to display the correct paginations in Compliance Report ([#5360](https://github.com/chef/automate/pull/5360))
-
-## Maintenance
--
-
-## Backward Incompatibilities
--
+- Fixed the pagination in **Compliance Report**. ([#5360](https://github.com/chef/automate/pull/5360))
 
 ## Security
 

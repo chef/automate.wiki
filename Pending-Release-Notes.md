@@ -1,5 +1,5 @@
 ## New Features
-- You can now check the `Policyfiles` from Chef Infra Server. Navigate to the policyfiles tab: **Infrastructure > Chef Infra Server > Server Name > Organization > Policyfiles > PolicyFile**. ([#5327](https://github.com/chef/automate/pull/5327), [#5374](https://github.com/chef/automate/pull/5374), [#5377](https://github.com/chef/automate/pull/5377))
+- You can now check the `Policyfiles` from Chef Infra Server. Navigate to the Policyfiles tab: **Infrastructure > Chef Infra Server > Server Name > Organization > Policyfiles > PolicyFile**. ([#5327](https://github.com/chef/automate/pull/5327), [#5374](https://github.com/chef/automate/pull/5374), [#5377](https://github.com/chef/automate/pull/5377))
 
 ## Improvements
 - Compliance Report by `ID` and `export APIs` will now also return the Profile tags. ([#5353](https://github.com/chef/automate/pull/5353))

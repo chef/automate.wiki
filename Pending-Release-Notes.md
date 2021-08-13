@@ -1,9 +1,9 @@
 ## New Features
-- You can now check the `Included Policies` and `Revisions` in the Policy Details page. Navigate to the Policyfiles tab: **Infrastructure > Chef Infra Server > Server Name > Organization > Policyfiles > PolicyFile** ([#5398](https://github.com/chef/automate/pull/5398))
+- You can now check the `Included Policies` and `Revisions` in the Policyfiles details page. Navigate to the Policyfile tab: **Infrastructure > Chef Infra Server > Server Name > Organization > Policyfiles > PolicyFile** ([#5398](https://github.com/chef/automate/pull/5398))
 - You can view and search the list of `Policy Group` in the Policy Groups page. Navigate to the Policy Groups tab: **Infrastructure > Chef Infra Server > Server Name > Organization > Policy Groups** ([#5409](https://github.com/chef/automate/pull/5409))
 
 ## Improvements
-- Data feed service can now process 50k+ nodes in a given feed 
+- Data feed service can now process 50k+ nodes in a given feed.
 
 ## Compliance Profile Updates
 - Compliance profiles are updated to version 1.0.0/20210806131012, which includes the following profile changes: ([#5406](https://github.com/chef/automate/pull/5406))
@@ -13,15 +13,9 @@
 > Ensure no unconfined services exist fails to check for unconfined_service_t 
 
 ## Bug Fixes
-- Fix filtering out nodes using tags for Azure VMs in scan `job -> create job` page. ([#5355](https://github.com/chef/automate/pull/5355))
-- Fix frequent logouts for `/refresh` api failures ([#5395](https://github.com/chef/automate/pull/5395))
-- Fetch correct serial number for `windows` platform ([#5445](https://github.com/chef/automate/pull/5445))
-
-## Maintenance
--
-
-## Backward Incompatibilities
--
+- The filtering out nodes using tags for Azure VMs in scan `Job -> Create Job` page is fixed. ([#5355](https://github.com/chef/automate/pull/5355))
+- The frequent logouts for `/refresh` api failures has been fixed. ([#5395](https://github.com/chef/automate/pull/5395))
+- The serial number for `windows` platform will be fetched correctly. ([#5445](https://github.com/chef/automate/pull/5445))
 
 ## Security
 
@@ -32,9 +26,6 @@
 - [CWE-1333](https://cwe.mitre.org/data/definitions/1333.html) - updated **addressable** to 2.8.0
 - Upgrade the **tar** version to 3.2.3
 
-### Security Updates
-(examples: dependency updates, CVE fixes)
--
 ## Chef Product Versions
 
 This release uses:

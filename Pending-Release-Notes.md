@@ -7,10 +7,10 @@
 
 ## Compliance Profile Updates
 - Compliance profiles are updated to version 1.0.0/20210806131012, which includes the following profile changes: ([#5406](https://github.com/chef/automate/pull/5406))
-> Bootloader permission check for CIS CentOS Linux 8 ver-1.0.0
-> CIS windows 10 enterprise 1909 v1.8.1
-> Update azure-inspec version for azure foundation profile
-> Ensure no unconfined services exist fails to check for unconfined_service_t 
+> Bootloader permission check for CIS CentOS Linux 8 ver-1.0.0  
+> CIS windows 10 enterprise 1909 v1.8.1  
+> Update azure-inspec version for azure foundation profile  
+> Ensure no unconfined services exist fails to check for unconfined_service_t  
 
 ## Bug Fixes
 - The filtering out nodes using tags for Azure VMs in scan `Job -> Create Job` page is fixed. ([#5355](https://github.com/chef/automate/pull/5355))

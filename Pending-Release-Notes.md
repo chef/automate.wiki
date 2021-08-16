@@ -1,6 +1,7 @@
 ## New Features
-- You can now check the `Included Policies` and `Revisions` in the Policyfiles details page. Navigate to the Policyfile tab: **Infrastructure > Chef Infra Server > Server Name > Organization > Policyfiles > PolicyFile** ([#5398](https://github.com/chef/automate/pull/5398))
-- You can view and search the list of `Policy Group` in the Policy Groups page. Navigate to the Policy Groups tab: **Infrastructure > Chef Infra Server > Server Name > Organization > Policy Groups** ([#5409](https://github.com/chef/automate/pull/5409))
+- You can now check the `Included Policies`, `Cookbook Dependencies` and `Revisions` in the Policyfiles details page. Navigate to the Policyfile tab: **Infrastructure > Chef Infra Server > Server Name > Organization > Policyfiles > PolicyFile** ([#5398](https://github.com/chef/automate/pull/5398))
+- You can view and search the list of `Policy Group` in the Policy Groups page in paginated format. Navigate to the Policy Groups tab: **Infrastructure > Chef Infra Server > Server Name > Organization > Policy Groups** ([#5409](https://github.com/chef/automate/pull/5409))  
+- Local Automate users can set the time format across the Automate UI by setting it in the Profiles. **Profile** > Time Format ([#5378](https://github.com/chef/automate/pull/5378))
 
 ## Improvements
 - Data feed service can now process 50k+ nodes in a given feed.

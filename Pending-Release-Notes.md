@@ -7,8 +7,7 @@
 - You can now set the **Log out time** duration if your system is idle upto a specific time. ([#5362](https://github.com/chef/automate/pull/5362))
 
 ## Compliance Profile Updates
-- Compliance profiles are updated to version 1.0.0/20210823105624, which includes the following profile changes:
-> Version fix for centos 8  
+- Compliance profiles are updated to version 1.0.0/20210823105624, which includes the following profile changes:  
 > Ubuntu 18.04 fix for SSHD Configuration MACs  
 > Centos 7 fix for SSHD Configuration MACs  
 > Rhel-7 v2.2.0 fix for SSHD Configuration MACs  

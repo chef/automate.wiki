@@ -28,8 +28,8 @@
 
 ### Security Updates
 (examples: dependency updates, CVE fixes)
-- Upgraded package handlebars to 4.7.7 from 4.5.3 
-- Upgrade package tar to 4.4.15 from 3.2.3
+- Upgraded package **handlebars** to 4.7.7
+- Upgrade package **tar** to 4.4.15
 
 ## Chef Product Versions
 

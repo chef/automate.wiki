@@ -6,9 +6,19 @@
 - Chef Automate will now validate the availability of Chef Infra Server while adding. ([#5643](https://github.com/chef/automate/pull/5643))  
 
 ## Compliance Profile Updates
-- Compliance profiles are updated to version 1.0.0/20210902061132, which includes the following profile changes:
+Compliance profiles are updated to version 1.0.0/20210902061132, which includes the following profile changes:  
+> CentOS 6 IPV6 fixes  
+> Centos 6 control 6.2.6 Ensure root path fix  
+> CentOS 7 IPV6 fixes   
+> Centos 7 control 6.2.6 Ensure root path fix  
+> Centos 8 Boot loader EFI fix  
+> CentOS 8 - test to ensure base chains exist updated  
+> RHEL 7 v2.2.0 IPV6 fixes  
+> RHEL 6 IPV6 fixes  
+> RHEL 7 v2.1.1 IPV6 fixes  
+> Ubuntu 16.04 IPV6 fixes  
 > CIS Ubuntu 20.04 v1.0.0  
-> CIS Windows Server 2016 v1.2.0  
+> Stig windows server 2019 v1.1.0 few controls with incorrect logic updated  
 
 ## Bug Fixes
 - Chef Automate now gets updated in Roles without description getting validated in Chef Infra Server. ([#5648](https://github.com/chef/automate/pull/5648))

@@ -7,7 +7,8 @@
 
 ## Compliance Profile Updates
 - Compliance profiles are updated to version 1.0.0/20210902061132, which includes the following profile changes:
->
+> CIS Ubuntu 20.04 v1.0.0  
+> CIS Windows Server 2016 v1.2.0  
 
 ## Bug Fixes
 - Will now allow updation of Roles without description of a Chef Infra Server ([#5648](https://github.com/chef/automate/pull/5648))

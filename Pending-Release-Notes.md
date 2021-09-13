@@ -3,7 +3,8 @@
 - You can now view the **Details of the Nodes** a Policy Group is associated with. Navigate to the Policy Group: **Infrastructure > Chef Infra Server > Server Name > Organization > policygroups > PolicyGroup > Node** ([#5630](https://github.com/chef/automate/pull/5630))
 
 ## Improvements
-- Chef Automate will now validate the availability of Chef Infra Server while adding. ([#5643](https://github.com/chef/automate/pull/5643))  
+- Chef Automate will now validate the availability of Chef Infra Server while adding. ([#5643](https://github.com/chef/automate/pull/5643))
+- We've made the navigation to the ServiceNow integration docs more intuitive. Find them on [docs.chef.io](https://docs.chef.io/) by navigating to **Chef Automate > Integrations > ServiceNow**
 
 ## Compliance Profile Updates
 Compliance profiles are updated to version 1.0.0/20210902061132, which includes the following profile changes:  

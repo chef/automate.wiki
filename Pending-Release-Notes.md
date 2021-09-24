@@ -1,5 +1,5 @@
 ## New Features
-- 
+- Telemetry opt-out option is now moved under Users Profile tab ([#5729](https://github.com/chef/automate/pull/5629))
 
 ## Improvements
 - You can add a Chef Infra Server using either FQDN or IP address ([#5724](https://github.com/chef/automate/pull/5724))

@@ -1,15 +1,16 @@
 ## New Features
 
 ## Improvements
+
 - Manage **Telemetry** options from your **Profile** ([#5729](https://github.com/chef/automate/pull/5629))
 - Add a Chef Infra Server using either a FQDN or an IP address ([#5724](https://github.com/chef/automate/pull/5724))
-- Encrypted data bags should not be edited ([#5754](https://github.com/chef/automate/pull/5754))
+- Encrypted data bags cannot be edited in Automate.([#5754](https://github.com/chef/automate/pull/5754))
 
 ## Compliance Profile Updates
 -
 
 ## Bug Fixes
-- Fixed the issue of Modal pop up not closing for Edit Attributes in Infra Server Nodes page ([#5255](https://github.com/chef/automate/issues/5255))
+- The **Edit Attributes** in Infra Server Nodes page ([#5255](https://github.com/chef/automate/issues/5255))
 
 ## Maintenance
 -

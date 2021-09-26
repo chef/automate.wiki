@@ -1,4 +1,3 @@
-## New Features
 
 ## Improvements
 
@@ -6,27 +5,13 @@
 - Add a Chef Infra Server using either a FQDN or an IP address ([#5724](https://github.com/chef/automate/pull/5724))
 - Encrypted data bags cannot be edited in Automate.([#5754](https://github.com/chef/automate/pull/5754))
 
-## Compliance Profile Updates
--
-
 ## Bug Fixes
-- The **Edit Attributes** in Infra Server Nodes page ([#5255](https://github.com/chef/automate/issues/5255))
-
-## Maintenance
--
-
-## Backward Incompatibilities
--
-
-## Security
+- The **Edit Attributes** form for **Chef Infra Servers > Organizations > Your Org** closes correctly. ([#5255](https://github.com/chef/automate/issues/5255))
 
 ### Security Improvements
-(examples: new security configurations)
-- Secure HTTP endpoint from DNS rebinding using arbitrary host header ([#5647](https://github.com/chef/automate/pull/5647)) 
 
-### Security Updates
-(examples: dependency updates, CVE fixes)
--
+- Added host header validation to secure the HTTP endpoint from attacks using DNS rebinding to bypass any IP or firewall-based access restrictions. ([#5647](https://github.com/chef/automate/pull/5647)) 
+
 ## Chef Product Versions
 
 This release uses:

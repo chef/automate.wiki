@@ -1,32 +1,44 @@
+## New Features
+-
 
 ## Improvements
+-
 
-- Manage **Telemetry** options from your **Profile** ([#5729](https://github.com/chef/automate/pull/5629))
-- Add a Chef Infra Server using either a FQDN or an IP address ([#5724](https://github.com/chef/automate/pull/5724))
-- Encrypted data bags cannot be edited in Automate.([#5754](https://github.com/chef/automate/pull/5754))
+## Compliance Profile Updates
+-
 
 ## Bug Fixes
-- The **Edit Attributes** form for **Chef Infra Servers > Organizations > Your Org** closes correctly. ([#5255](https://github.com/chef/automate/issues/5255))
+-
+
+## Maintenance
+-
+
+## Backward Incompatibilities
+-
+
+## Security
 
 ### Security Improvements
-
-- Added host header validation to secure the HTTP endpoint from attacks using DNS rebinding to bypass any IP or firewall-based access restrictions. ([#5647](https://github.com/chef/automate/pull/5647)) 
-
+(examples: new security configurations)
+-
+### Security Updates
+(examples: dependency updates, CVE fixes)
+-
 ## Chef Product Versions
 
 This release uses:
-- Chef Habitat version: 1.6.181/20201030172917
-- Chef Habitat Builder version: 8997/20200812161534
-- Chef Infra Server version: 14.4.4/20210520120637
-- Chef InSpec version: 4.24.32/20210112215549
+- Chef Habitat version:
+- Chef Habitat Builder version:
+- Chef Infra Server version:
+- Chef InSpec version:
 
 ## Service Versions
 
 This release uses:
-- Postgres: 9.6.11
-- ElasticSearch: 6.8.14
-- Nginx: 1.19.2
-- Haproxy: 2.2.2
+- Postgres:
+- ElasticSearch:
+- Nginx:
+- Haproxy:
 
 View the [package manifest](https://packages.chef.io/manifests/current/automate/latest.json) for the latest release.
 

@@ -1,31 +1,16 @@
-## New Features
--
-
 ## Improvements
-- UI Improvements made for Chef Infra Server ([#5819](https://github.com/chef/automate/pull/5819), [#5837](https://github.com/chef/automate/pull/5837))
-- Azure API scan can run on multiple subscription ids. ([#5792](https://github.com/chef/automate/pull/5792))
-
-## Compliance Profile Updates
--
+- We've made UI Improvements for **Chef Infra Server** ([#5819](https://github.com/chef/automate/pull/5819), [#5837](https://github.com/chef/automate/pull/5837))
+- **Azure API scan** can now run on multiple subscription ids. ([#5792](https://github.com/chef/automate/pull/5792))
 
 ## Bug Fixes
-- Automate can now accommodate more than 100 nodes for Compliance Scan ([#5761](https://github.com/chef/automate/pull/5761))
-
-## Maintenance
--
-
-## Backward Incompatibilities
--
+- Chef Automate can now accommodate more than 100 nodes for Compliance Scan. ([#5761](https://github.com/chef/automate/pull/5761))
 
 ## Security
 
 ### Security Improvements
 (examples: new security configurations)
-- Changes are made to mask user credentials in Data Feed debug logs. ([#5845](https://github.com/chef/automate/pull/5845))
+- Changes are made to mask user credentials in **Data Feed Debug Logs**. ([#5845](https://github.com/chef/automate/pull/5845))
 
-### Security Updates
-(examples: dependency updates, CVE fixes)
--
 ## Chef Product Versions
 
 This release uses:
@@ -43,4 +28,3 @@ This release uses:
 - Haproxy: 2.2.2
 
 View the [package manifest](https://packages.chef.io/manifests/current/automate/latest.json) for the latest release.
-

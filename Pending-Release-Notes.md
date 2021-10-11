@@ -2,6 +2,11 @@
 - We've made UI Improvements for **Chef Infra Server** ([#5819](https://github.com/chef/automate/pull/5819), [#5837](https://github.com/chef/automate/pull/5837))
 - **Azure API scan** can now run on multiple subscription ids. ([#5792](https://github.com/chef/automate/pull/5792))
 
+## Compliance Profile Updates
+Compliance profiles are updated to version 1.0.0/20211007053103, which includes the following profile changes:  
+> RHEL 8 V1.0.0 fixed for removing extra escape characters  
+> Apple Mac OS 11 Profile V1.2.0  
+
 ## Bug Fixes
 - Chef Automate can now accommodate more than 100 nodes for Compliance Scan. ([#5761](https://github.com/chef/automate/pull/5761))
 

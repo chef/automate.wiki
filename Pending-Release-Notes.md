@@ -1,5 +1,18 @@
 ## New Features
-- 
+- Data feed is now made GA.
+- Data feed supports 2 types of Integrations:
+  * Webhook Integration\
+    This supports 4 kinds of RESTful API based webhook integrations.
+    * ServiceNow
+    * Splunk
+    * ELK
+    * Custom Webhook
+  * Storage Integration\
+    This supports 2 kinds of storage types.
+    * AWS S3
+    * Minio
+
+  For detailed documentation please refer to [docs.chef.io](https://docs.chef.io)
 
 ## Improvements
 -

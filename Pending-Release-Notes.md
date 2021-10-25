@@ -1,33 +1,15 @@
 ## New Features
-- Data feed is now made GA.
-- Data feed supports 2 types of Integrations:
-  * Webhook Integration\
-    This supports 4 kinds of RESTful API based webhook integrations.
+- Data Feed is now made GA. Data Feed supports 2 types of Integrations:
+  * Webhook Integration - Supports 4 kinds of RESTful API based webhook integrations.
     * ServiceNow
     * Splunk
     * ELK
     * Custom Webhook
-  * Storage Integration\
-    This supports 2 kinds of storage types.
+  * Storage Integration - Supports 2 kinds of storage types.
     * AWS S3
     * Minio
 
   For detailed documentation please refer to [docs.chef.io](https://docs.chef.io)
-
-## Improvements
--
-
-## Compliance Profile Updates
--
-
-## Bug Fixes
--
-
-## Maintenance
--
-
-## Backward Incompatibilities
--
 
 ## Security
 
@@ -35,9 +17,6 @@
 (examples: new security configurations)
 - Automate stops displaying the hidden directories and contents ([https://github.com/chef/automate/pull/5872](#5872))  
 
-### Security Updates
-(examples: dependency updates, CVE fixes)
--
 ## Chef Product Versions
 
 This release uses:

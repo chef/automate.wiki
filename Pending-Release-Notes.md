@@ -2,7 +2,7 @@
 -
 
 ## Improvements
-- Easy to use accordion to select credentials while adding node under Compliance -> Scan Jobs ([#5788](https://github.com/chef/automate/pull/5788))
+- Easy to use accordion to select credentials while adding node under `Compliance -> Scan Jobs` ([#5788](https://github.com/chef/automate/pull/5788))
 - Azure compliance scan now allows you to filter subscriptions based on tags ([#5870](https://github.com/chef/automate/pull/5870))
 - Infra Server UI now provides the option to change the number of items in a page ([#6025](https://github.com/chef/automate/pull/6025))
 
@@ -10,7 +10,7 @@
 -
 
 ## Bug Fixes
-- Automate allows you to add organisations of same name but in different Chef Server under Infrastructure->Infra Server ([#6017](https://github.com/chef/automate/pull/6017))
+- Automate allows you to add organisations of same name but in different Chef Server under `Infrastructure->Infra Server` ([#6017](https://github.com/chef/automate/pull/6017))
 - 
 
 ## Maintenance

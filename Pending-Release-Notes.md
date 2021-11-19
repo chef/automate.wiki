@@ -4,7 +4,7 @@
 ## Improvements
 - New global events to understand node summary count ([#5810](https://github.com/chef/automate/pull/5810))
 - Ability to enable Content-Security-Policy header ([#5757](https://github.com/chef/automate/pull/5757))
-- Ability to search nodes by name and filter nodes by Cloud provider in `Settings -> Node-Integration` ([#6039](https://github.com/chef/automate/pull/6039))
+- Ability to search node managers by name and filter node managers by Cloud provider in `Settings -> Node-Integration` ([#6039](https://github.com/chef/automate/pull/6039))
 - Ability to modify the number of items in a page for `Infrastructure -> Infra-Server` page ([#6074](https://github.com/chef/automate/pull/6074), [#6196](https://github.com/chef/automate/pull/6196))
 
 

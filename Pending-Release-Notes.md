@@ -19,6 +19,7 @@
 
 ## Maintenance
 - Upgraded Ruby to v3.0 ([#5852](https://github.com/chef/automate/pull/5852))
+- Upgraded OpenJDK to 11.0.12+7 ([#5405](https://github.com/chef/automate/pull/5405))
 
 ## Backward Incompatibilities
 -
@@ -27,11 +28,15 @@
 
 ### Security Improvements
 (examples: new security configurations)
--
+- Added more request id validation in the authentication module ([#6085](https://github.com/chef/automate/pull/6085))
+
 ### Security Updates
 (examples: dependency updates, CVE fixes)
 - [CVE-2021-23017](https://nvd.nist.gov/vuln/detail/CVE-2021-23017) - Upgraded Nginx to 1.21.3
 - [CVE-2021-2161](https://nvd.nist.gov/vuln/detail/CVE-2021-2161), [CVE-2021-2163](https://nvd.nist.gov/vuln/detail/CVE-2021-2163) - Upgraded OpenJDK to 11.0.12+7
+- [CVE-2019-20149](https://nvd.nist.gov/vuln/detail/CVE-2019-20149) - Upgraded kind-of to 6.0.3
+- [CVE-2020-7789](https://nvd.nist.gov/vuln/detail/CVE-2020-7789) - Upgraded node-notifier to 8.0.2
+
 ## Chef Product Versions
 
 This release uses:

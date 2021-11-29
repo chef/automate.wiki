@@ -1,11 +1,8 @@
-## New Features
--
-
 ## Improvements
-- New global events to understand node summary count ([#5810](https://github.com/chef/automate/pull/5810))
-- Ability to enable Content-Security-Policy header ([#5757](https://github.com/chef/automate/pull/5757))
-- Ability to search node managers by name and filter node managers by Cloud provider in `Settings -> Node-Integration` ([#6039](https://github.com/chef/automate/pull/6039))
-- Ability to modify the number of items in a page for `Infrastructure -> Infra-Server` page ([#6074](https://github.com/chef/automate/pull/6074), [#6196](https://github.com/chef/automate/pull/6196))
+- New global events have been added to understand Node Summary Count ([#5810](https://github.com/chef/automate/pull/5810)).
+- You can enable Content-Security-Policy Header ([#5757](https://github.com/chef/automate/pull/5757)).
+- You can search **Node Managers** by name and filter Node Managers by Cloud Provider in `Settings -> Node-Integration` ([#6039](https://github.com/chef/automate/pull/6039)).
+- You can now modify the number of items in a page for `Infrastructure -> Infra-Server` page ([#6074](https://github.com/chef/automate/pull/6074), [#6196](https://github.com/chef/automate/pull/6196)).
 
 
 ## Compliance Profile Updates
@@ -13,16 +10,13 @@
 > Window 2016 v1.2.0
 
 ## Bug Fixes
-- Blank page while adding new credentials `Compliance -> scan job -> Nodes Added` ([#6073](https://github.com/chef/automate/pull/6073))
-- Improper display of Webhook Type in `Settings -> Notifications` ([#6104](https://github.com/chef/automate/issues/6104))
-- Save button for `Reset credentials` under `Settings -> Node Credential` not working properly ([#6147](https://github.com/chef/automate/pull/6147))
+- Blank page while adding new credentials has been fixes. Navigate to the page by: `Compliance -> scan job -> Nodes Added` ([#6073](https://github.com/chef/automate/pull/6073)).
+- Improper display of Webhook Type has been fixed. Navigate to the page by: `Settings -> Notifications` ([#6104](https://github.com/chef/automate/issues/6104)).
+- The issue with the **Save** button for `Reset Credentials` under `Settings -> Node Credential` has been fixed  ([#6147](https://github.com/chef/automate/pull/6147)).
 
 ## Maintenance
 - Upgraded Ruby to v3.0 ([#5852](https://github.com/chef/automate/pull/5852))
 - Upgraded OpenJDK to 11.0.12+7 ([#5405](https://github.com/chef/automate/pull/5405))
-
-## Backward Incompatibilities
--
 
 ## Security
 
@@ -54,4 +48,3 @@ This release uses:
 - Haproxy: 2.2.2
 
 View the [package manifest](https://packages.chef.io/manifests/current/automate/latest.json) for the latest release.
-

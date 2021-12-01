@@ -1,29 +1,7 @@
-## New Features
--
-
-## Improvements
--
-
-## Compliance Profile Updates
--
-
 ## Bug Fixes
-- Fixed the high CPU usage and ingestion failure issue seen ([#6295](https://github.com/chef/automate/pull/6295))
 
-## Maintenance
--
+- The last release caused high CPU usage and ingestion failures, described in ([#6295](https://github.com/chef/automate/pull/6295)). This release reverts the code changes made in `compliance` and `ingest-service`.
 
-## Backward Incompatibilities
--
-
-## Security
-
-### Security Improvements
-(examples: new security configurations)
--
-### Security Updates
-(examples: dependency updates, CVE fixes)
--
 ## Chef Product Versions
 
 This release uses:

@@ -8,7 +8,7 @@
 -
 
 ## Bug Fixes
-- To fix compliance profile upload issues related to permission ([#6146](https://github.com/chef/automate/pull/6146))
+- Failed to upload compliance profile related to permission ([#6146](https://github.com/chef/automate/pull/6146))
 
 ## Maintenance
 - 

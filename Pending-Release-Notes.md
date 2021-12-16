@@ -2,7 +2,7 @@
 -
 
 ## Improvements
-- Automate cli commands to fetch the client run node usage data ([#6355](https://github.com/chef/automate/pull/6335))
+- Automate cli commands to fetch the client run node count data ([#6355](https://github.com/chef/automate/pull/6335))
 
 ## Compliance Profile Updates
 -

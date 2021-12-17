@@ -23,7 +23,7 @@
 -
 ### Security Updates
 (examples: dependency updates, CVE fixes)
-- [CVE-2021-44228](https://nvd.nist.gov/vuln/detail/CVE-2021-44228), [CVE-2021-22144](https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2021-22144), [#CVE-2021-22137](https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2021-22137) - Upgraded Elasticsearch to 6.8.21 ([#6373](https://github.com/chef/automate/pull/6373))
+- [CVE-2021-44228](https://nvd.nist.gov/vuln/detail/CVE-2021-44228), [CVE-2021-22137](https://nvd.nist.gov/vuln/detail/CVE-2021-22137), [CVE-2021-22144](https://nvd.nist.gov/vuln/detail/CVE-2021-22144) - Upgraded Elasticsearch to 6.8.21 ([#6373](https://github.com/chef/automate/pull/6373))
 - [CVE-2021-35550](https://nvd.nist.gov/vuln/detail/CVE-2021-35550), [CVE-2021-35556](https://nvd.nist.gov/vuln/detail/CVE-2021-35556), [CVE-2021-35559](https://nvd.nist.gov/vuln/detail/CVE-2021-35559),  [CVE-2021-35561](https://nvd.nist.gov/vuln/detail/CVE-2021-35561),  [CVE-2021-35564](https://nvd.nist.gov/vuln/detail/CVE-2021-35564),  [CVE-2021-35565](https://nvd.nist.gov/vuln/detail/CVE-2021-35565), [CVE-2021-35567](https://nvd.nist.gov/vuln/detail/CVE-2021-35567),  [CVE-2021-35578](https://nvd.nist.gov/vuln/detail/CVE-2021-35578),  [CVE-2021-35586](https://nvd.nist.gov/vuln/detail/CVE-2021-35586),  [CVE-2021-35603](https://nvd.nist.gov/vuln/detail/CVE-2021-35603) - Upgraded AdoptOpenJDK version to 11.0.13+8 
 
 ## Chef Product Versions

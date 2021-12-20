@@ -10,7 +10,7 @@ Added two new CLI options:
 - Fixed an issue where compliance profiles would not upload in ZIP format. ([#6146](https://github.com/chef/automate/pull/6146))
 
 ## Security
--
+
 ### Security Updates
 
 - [CVE-2021-45046](https://nvd.nist.gov/vuln/detail/CVE-2021-45046)

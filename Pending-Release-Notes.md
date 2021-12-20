@@ -13,10 +13,15 @@ Added two new CLI options:
 
 ### Security Updates
 
+Upgraded Elasticsearch to 6.8.22:
+
 - [CVE-2021-45046](https://nvd.nist.gov/vuln/detail/CVE-2021-45046)
 - [CVE-2021-44228](https://nvd.nist.gov/vuln/detail/CVE-2021-44228)
 - [CVE-2021-22137](https://nvd.nist.gov/vuln/detail/CVE-2021-22137)
-- [CVE-2021-22144](https://nvd.nist.gov/vuln/detail/CVE-2021-22144) - Upgraded Elasticsearch to 6.8.22
+- [CVE-2021-22144](https://nvd.nist.gov/vuln/detail/CVE-2021-22144)
+
+Upgraded AdoptOpenJDK version to 11.0.13+8 :
+
 - [CVE-2021-35550](https://nvd.nist.gov/vuln/detail/CVE-2021-35550)
 - [CVE-2021-35556](https://nvd.nist.gov/vuln/detail/CVE-2021-35556)
 - [CVE-2021-35559](https://nvd.nist.gov/vuln/detail/CVE-2021-35559)
@@ -26,7 +31,7 @@ Added two new CLI options:
 - [CVE-2021-35567](https://nvd.nist.gov/vuln/detail/CVE-2021-35567)
 - [CVE-2021-35578](https://nvd.nist.gov/vuln/detail/CVE-2021-35578)
 - [CVE-2021-35586](https://nvd.nist.gov/vuln/detail/CVE-2021-35586)
-- [CVE-2021-35603](https://nvd.nist.gov/vuln/detail/CVE-2021-35603) - Upgraded AdoptOpenJDK version to 11.0.13+8 
+- [CVE-2021-35603](https://nvd.nist.gov/vuln/detail/CVE-2021-35603)
 
 ## Chef Product Versions
 

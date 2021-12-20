@@ -38,7 +38,7 @@ This release uses:
 
 This release uses:
 - Postgres: 9.6.11
-- ElasticSearch: 6.8.21
+- ElasticSearch: 6.8.22
 - Nginx: 1.21.3
 - Haproxy: 2.2.2
 

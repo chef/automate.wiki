@@ -1,30 +1,32 @@
-## New Features
--
-
 ## Improvements
-- Automate cli commands to fetch the client run node count data ([#6355](https://github.com/chef/automate/pull/6335))
 
-## Compliance Profile Updates
--
+Added two new CLI options:
+
+- **uniqNodeRunReport** returns the number of unique nodes reporting to Chef Automate within a range of dates. ([#6355](https://github.com/chef/automate/pull/6335))
+- **nodeRunReport** returns a CSV file that contains data about nodes that have reported to Chef Automate within a range of dates. ([#6355](https://github.com/chef/automate/pull/6335))
 
 ## Bug Fixes
-- Failed to upload compliance profile related to permission ([#6146](https://github.com/chef/automate/pull/6146))
 
-## Maintenance
-- 
-
-## Backward Incompatibilities
--
+- Fixed an issue where compliance profiles would not upload in ZIP format. ([#6146](https://github.com/chef/automate/pull/6146))
 
 ## Security
-
-### Security Improvements
-(examples: new security configurations)
 -
 ### Security Updates
-(examples: dependency updates, CVE fixes)
-- [CVE-2021-45046](https://nvd.nist.gov/vuln/detail/CVE-2021-45046), [CVE-2021-44228](https://nvd.nist.gov/vuln/detail/CVE-2021-44228), [CVE-2021-22137](https://nvd.nist.gov/vuln/detail/CVE-2021-22137), [CVE-2021-22144](https://nvd.nist.gov/vuln/detail/CVE-2021-22144) - Upgraded Elasticsearch to 6.8.22
-- [CVE-2021-35550](https://nvd.nist.gov/vuln/detail/CVE-2021-35550), [CVE-2021-35556](https://nvd.nist.gov/vuln/detail/CVE-2021-35556), [CVE-2021-35559](https://nvd.nist.gov/vuln/detail/CVE-2021-35559),  [CVE-2021-35561](https://nvd.nist.gov/vuln/detail/CVE-2021-35561),  [CVE-2021-35564](https://nvd.nist.gov/vuln/detail/CVE-2021-35564),  [CVE-2021-35565](https://nvd.nist.gov/vuln/detail/CVE-2021-35565), [CVE-2021-35567](https://nvd.nist.gov/vuln/detail/CVE-2021-35567),  [CVE-2021-35578](https://nvd.nist.gov/vuln/detail/CVE-2021-35578),  [CVE-2021-35586](https://nvd.nist.gov/vuln/detail/CVE-2021-35586),  [CVE-2021-35603](https://nvd.nist.gov/vuln/detail/CVE-2021-35603) - Upgraded AdoptOpenJDK version to 11.0.13+8 
+
+- [CVE-2021-45046](https://nvd.nist.gov/vuln/detail/CVE-2021-45046)
+- [CVE-2021-44228](https://nvd.nist.gov/vuln/detail/CVE-2021-44228)
+- [CVE-2021-22137](https://nvd.nist.gov/vuln/detail/CVE-2021-22137)
+- [CVE-2021-22144](https://nvd.nist.gov/vuln/detail/CVE-2021-22144) - Upgraded Elasticsearch to 6.8.22
+- [CVE-2021-35550](https://nvd.nist.gov/vuln/detail/CVE-2021-35550)
+- [CVE-2021-35556](https://nvd.nist.gov/vuln/detail/CVE-2021-35556)
+- [CVE-2021-35559](https://nvd.nist.gov/vuln/detail/CVE-2021-35559)
+- [CVE-2021-35561](https://nvd.nist.gov/vuln/detail/CVE-2021-35561)
+- [CVE-2021-35564](https://nvd.nist.gov/vuln/detail/CVE-2021-35564)
+- [CVE-2021-35565](https://nvd.nist.gov/vuln/detail/CVE-2021-35565)
+- [CVE-2021-35567](https://nvd.nist.gov/vuln/detail/CVE-2021-35567)
+- [CVE-2021-35578](https://nvd.nist.gov/vuln/detail/CVE-2021-35578)
+- [CVE-2021-35586](https://nvd.nist.gov/vuln/detail/CVE-2021-35586)
+- [CVE-2021-35603](https://nvd.nist.gov/vuln/detail/CVE-2021-35603) - Upgraded AdoptOpenJDK version to 11.0.13+8 
 
 ## Chef Product Versions
 
@@ -43,4 +45,3 @@ This release uses:
 - Haproxy: 2.2.2
 
 View the [package manifest](https://packages.chef.io/manifests/current/automate/latest.json) for the latest release.
-

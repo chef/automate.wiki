@@ -2,7 +2,8 @@
 -
 
 ## Improvements
-- Automate now supports externally deployed Postgres 13 ([#6491](https://github.com/chef/automate/pull/6491))
+- Automate now supports externally deployed PostgreSQL 13 ([#6491](https://github.com/chef/automate/pull/6491))\
+To see the steps to upgrade your External PostgreSQL from 9.6 to 13 go to: https://docs.chef.io/automate/postgres_external_upgrade
 
 ## Compliance Profile Updates
 -

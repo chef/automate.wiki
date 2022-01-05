@@ -11,7 +11,7 @@
 -
 
 ## Maintenance
-- Automate embedded chef server is not upgraded to 14.11.36 ([#6183](https://github.com/chef/automate/pull/6183))
+- Automate embedded chef server is now upgraded to 14.11.36 ([#6183](https://github.com/chef/automate/pull/6183))
 
 ## Backward Incompatibilities
 -

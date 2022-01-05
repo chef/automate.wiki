@@ -1,9 +1,13 @@
 ## Improvements
-- Automate now supports externally deployed PostgreSQL 13 ([#6491](https://github.com/chef/automate/pull/6491))\
-To see the steps to upgrade your External PostgreSQL from 9.6 to 13 go to: [postgres_external_upgrade](https://docs.chef.io/automate/postgres_external_upgrade)
+
+- Chef Automate now supports externally deployed PostgreSQL 13 ([#6491](https://github.com/chef/automate/pull/6491)).
+
+See [our documentation](https://docs.chef.io/automate/postgres_external_upgrade) for steps on upgrading an external PostgreSQL database from 9.6 to 13.
+
 
 ## Maintenance
-- Automate embedded chef server is now upgraded to 14.11.36 ([#6183](https://github.com/chef/automate/pull/6183))
+
+- Upgraded the embedded version of Chef Infra Server to 14.11.36 ([#6183](https://github.com/chef/automate/pull/6183))
 
 ## Chef Product Versions
 
@@ -22,4 +26,3 @@ This release uses:
 - Haproxy: 2.2.2
 
 View the [package manifest](https://packages.chef.io/manifests/current/automate/latest.json) for the latest release.
-

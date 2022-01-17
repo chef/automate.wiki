@@ -1,8 +1,8 @@
 ## Improvements
 
 - Added two new CLI options:
-  - `complianceUniqNodeRunReport` will return a **CSV** file with the number of unique compliance resources reporting to Chef Automate within a range of dates. ([#6448](https://github.com/chef/automate/pull/6448))
-  - `complianceNodeRunReport` will return a **CSV** file that contains data about compliance resources reported to Chef Automate within a range of dates. ([#6448](https://github.com/chef/automate/pull/6448))
+  - `complianceResourceRunCount` will return a **CSV** file with the number of unique compliance resources reporting to Chef Automate within a range of dates. ([#6448](https://github.com/chef/automate/pull/6448))
+  - `complianceResourceRunReport` will return a **CSV** file that contains data about compliance resources reported to Chef Automate within a range of dates. ([#6448](https://github.com/chef/automate/pull/6448))
 
 ## Chef Product Versions
 

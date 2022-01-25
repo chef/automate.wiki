@@ -1,18 +1,5 @@
-## New Features
--
-
-## Improvements
--
-
-## Compliance Profile Updates
--
-
 ## Bug Fixes
-- Automate can now run Compliance scan to a any resource outside private cloud using proxy settings ([#5905](https://github.com/chef/automate/pull/5905))
-
-## Maintenance
-
-## Backward Incompatibilities
+- Automate can now run **Compliance** scan to any resource outside the private cloud using proxy settings ([#5905](https://github.com/chef/automate/pull/5905)).
 
 ## Security
 
@@ -38,4 +25,3 @@ This release uses:
 - Haproxy: 2.2.2
 
 View the [package manifest](https://packages.chef.io/manifests/current/automate/latest.json) for the latest release.
-

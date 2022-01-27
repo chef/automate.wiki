@@ -1,6 +1,3 @@
-## Bug Fixes
-- Automate can now run **Compliance** scan to any resource outside the private cloud using proxy settings ([#5905](https://github.com/chef/automate/pull/5905)).
-
 ## Security
 
 ### Security Updates

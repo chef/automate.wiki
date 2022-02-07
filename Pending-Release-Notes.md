@@ -8,7 +8,7 @@
 -
 
 ## Bug Fixes
-- Automate can now run Compliance cloud scan to any AWS-API resource using proxy settings ([#6641](https://github.com/chef/automate/pull/6641))
+- Automate can now run Compliance cloud scan to any AWS-API resource outside private cloud using proxy settings ([#6641](https://github.com/chef/automate/pull/6641))
 - chef-server-ctl commands like cleanup-bifrost, grant-server-admin-permissions etc., will work with external postgres as well([#6643](https://github.com/chef/automate/pull/6643))
 
 ## Maintenance

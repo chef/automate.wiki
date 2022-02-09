@@ -24,12 +24,12 @@
 -
 ### Security Updates
 (examples: dependency updates, CVE fixes)
--
+- CVE-2021-23017 - Upgraded Nginx to 1.21.3 for habitat builder-api-proxy
 ## Chef Product Versions
 
 This release uses:
 - Chef Habitat version:
-- Chef Habitat Builder version:
+- Chef Habitat Builder version: 9392/20220201134130
 - Chef Infra Server version:
 - Chef InSpec version:
 

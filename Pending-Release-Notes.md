@@ -28,18 +28,18 @@
 ## Chef Product Versions
 
 This release uses:
-- Chef Habitat version:
+- Chef Habitat version: 1.6.181/20201030172917
 - Chef Habitat Builder version: 9978/20211221122808
-- Chef Infra Server version:
-- Chef InSpec version:
+- Chef Infra Server version: 14.4.4/20210520120637
+- Chef InSpec version: 4.24.32/20210112215549
 
 ## Service Versions
 
 This release uses:
-- Postgres:
-- ElasticSearch:
-- Nginx:
-- Haproxy:
+- Postgres: 9.6.11
+- ElasticSearch: 6.8.23
+- Nginx: 1.21.3
+- Haproxy: 2.2.2
 
 View the [package manifest](https://packages.chef.io/manifests/current/automate/latest.json) for the latest release.
 

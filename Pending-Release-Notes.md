@@ -24,7 +24,7 @@
 -
 ### Security Updates
 (examples: dependency updates, CVE fixes)
-- CVE-2021-23017 - Upgraded Nginx to 1.21.3 for habitat builder-api-proxy
+- [CVE-2021-23017](https://nvd.nist.gov/vuln/detail/CVE-2021-23017) - Upgraded Nginx to 1.21.3 for habitat builder-api-proxy
 ## Chef Product Versions
 
 This release uses:

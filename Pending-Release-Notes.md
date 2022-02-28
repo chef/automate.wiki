@@ -1,30 +1,13 @@
-## New Features
--
-
 ## Improvements
-- Improved telemetry coverage for Infra Server Roles under Infrastructure ([#6708](https://github.com/chef/automate/pull/6708))
 
-## Compliance Profile Updates
--
-
-## Bug Fixes
--
-
-## Maintenance
--
-
-## Backward Incompatibilities
--
+- Improved telemetry coverage for Chef Infra Server Roles under Infrastructure ([#6708](https://github.com/chef/automate/pull/6708))
 
 ## Security
 
 ### Security Improvements
-(examples: new security configurations)
-- Security improvements to stop sending login token in URL during Automate login ([#6716](https://github.com/chef/automate/pull/6716))
 
-### Security Updates
-(examples: dependency updates, CVE fixes)
--
+- Improved security by removing login tokens from URL strings and instead using an HTTP POST request. ([#6716](https://github.com/chef/automate/pull/6716))
+
 ## Chef Product Versions
 
 This release uses:

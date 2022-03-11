@@ -22,8 +22,11 @@
 (examples: new security configurations)
 -
 ### Security Updates
-(examples: dependency updates, CVE fixes)
--
+
+Upgraded PostgreSQL to 9.6.24:
+- CVE-2021-23222
+- CVE-2021-23214
+
 ## Chef Product Versions
 
 This release uses:

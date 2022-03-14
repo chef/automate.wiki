@@ -1,27 +1,14 @@
-## New Features
--
-
 ## Improvements
-- Improved telemetry coverage for Chef Infra Server Environments, Clients, Nodes and Data Bags under Infrastructure ([#6740](https://github.com/chef/automate/pull/6740), [#6749](https://github.com/chef/automate/pull/6749), [#6760](https://github.com/chef/automate/pull/6760), [#6775](https://github.com/chef/automate/pull/6775))
-- 
- 
-## Compliance Profile Updates
--
+- Improved telemetry coverage for **Chef Infra Server Environments**, **Clients**, **Nodes** and **Data Bags** under **Infrastructure** ([#6740](https://github.com/chef/automate/pull/6740), [#6749](https://github.com/chef/automate/pull/6749), [#6760](https://github.com/chef/automate/pull/6760), [#6775](https://github.com/chef/automate/pull/6775)).
 
 ## Bug Fixes
-- Fix backup timeout issue for large data backups ([#6733](https://github.com/chef/automate/pull/6733))
+- The backup timeout issue for the large data backups has been fixed ([#6733](https://github.com/chef/automate/pull/6733)).
 
 ## Maintenance
-- Upgrade Postgres to 9.6.24 ([#6759](https://github.com/chef/automate/pull/6759))
-
-## Backward Incompatibilities
--
+- Upgraded **Postgres** to **9.6.24** ([#6759](https://github.com/chef/automate/pull/6759)).
 
 ## Security
 
-### Security Improvements
-(examples: new security configurations)
--
 ### Security Updates
 
 Upgraded PostgreSQL to 9.6.24:
@@ -45,4 +32,3 @@ This release uses:
 - Haproxy: 2.2.2
 
 View the [package manifest](https://packages.chef.io/manifests/current/automate/latest.json) for the latest release.
-

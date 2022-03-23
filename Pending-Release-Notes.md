@@ -2,20 +2,6 @@
 - The **Internal Database Services** can be skipped when it is externally configured to optimize host resources ([#6606](https://github.com/chef/automate/pull/6606)).
 - Improved telemetry coverage for **Chef Infra Server** Policy Files and Policy Groups under Infrastructure ([#6797](https://github.com/chef/automate/pull/6797), [#6805](https://github.com/chef/automate/pull/6805)).
 
-## Compliance Profile Updates
-- Compliance profiles are updated to version 1.0.0/20220307172833, which includes the following changes:
-> CIS Windows 2019
-> Rhel 7 v3.1.1  
-> windows 2016 v1.3.0  
-> Oracle 12c v3.0.0  
-> Oracle 19c v1.0.0  
-> RHEL 6 v3.0.0  
-> Centos7 v3.1.2  
-> Centos 8 v 1.0.1  
-> RHEL 8 v1.0.1  
-> Ubuntu 18.04 v2.1.0  
-> Ubuntu 20.04 v 1.1.0  
-
 ## Chef Product Versions
 
 This release uses:

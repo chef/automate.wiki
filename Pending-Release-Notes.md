@@ -8,7 +8,7 @@
 -
 
 ## Bug Fixes
--
+- [Bug - 652](https://github.com/chef/customer-bugs/issues/652) related to License expiration banner being shown at wrong time, is now fixed in [PR-6830](https://github.com/chef/automate/pull/6830)
 
 ## Maintenance
 -

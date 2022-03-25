@@ -1,3 +1,6 @@
+## Announcement
+_This is a milestone release. The next release is a major version upgrade. Automate would not upgrade to the next version by itself. This would require upgrade commands to run. Refer https://www.chef.io/blog/change-to-chef-automate-version-and-release-numbering for more information_
+
 ## New Features
 -
 

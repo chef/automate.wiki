@@ -3,10 +3,10 @@ _This is the last release of the current series of releases. The upcoming releas
 
 ## Bug Fixes
 - The License expiration issue of the banner being shown at the incorrect time has now been fixed ([#6830](https://github.com/chef/automate/pull/6830)).
-- Fixed `chef-server-ctl test` command for chef server running embedded with Automate ([#6726](https://github.com/chef/automate/pull/6726))
+- Fixed `chef-server-ctl test` command for Chef Server running embedded with Chef Automate ([#6726](https://github.com/chef/automate/pull/6726)).
 
 ## Improvements
-- Improved telemetry coverage for Notifications under Settings page ([#6812](https://github.com/chef/automate/pull/6812))
+- Improved **Telemetry Coverage** for notifications under **Settings** page ([#6812](https://github.com/chef/automate/pull/6812)).
 
 ## Chef Product Versions
 

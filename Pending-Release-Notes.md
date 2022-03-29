@@ -14,7 +14,7 @@ This release uses:
 - Chef Habitat version:1.6.181/20201030172917
 - Chef Habitat Builder version: 9978/20211221122808
 - Chef Infra Server version: 14.13.42/20220228221324
-- Chef InSpec version: 4.24.32/20210112215549
+- Chef InSpec version: 4.51.1/20211201163039
 
 ## Service Versions
 

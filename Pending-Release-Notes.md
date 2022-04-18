@@ -49,7 +49,7 @@ This release uses:
 ## Service Versions
 
 This release uses:
-- Postgres:
+- Postgres: 13.5
 - ElasticSearch:
 - Nginx:
 - Haproxy:

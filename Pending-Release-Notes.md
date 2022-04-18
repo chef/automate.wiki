@@ -1,8 +1,22 @@
+## Upgrade Journey
+
+Please choose following upgrade journey based on your current version of Chef Automate. All of these upgrades are manual upgrades.
+
+| Your Current Version | Upgrade To |
+| -------------------- | ---------- |
+| Any version before 20220329091442| 20220329091442|
+| 20220329091442| 3.0.x|
+
+For example, if today you are on version 2021201164433, then your upgrade journey should be:
+
+1. Manual upgrade to 20220329091442.
+1. Manual upgrade to 3.0.x.
+
 ## New Features
--
+- Support for Embedded PostgreSQL version 13.5 added.
 
 ## Improvements
--
+- 
 
 ## Compliance Profile Updates
 -

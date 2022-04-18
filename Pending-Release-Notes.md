@@ -10,7 +10,7 @@ Please choose following upgrade journey based on your current version of Chef Au
 For example, if today you are on version 2021201164433, then your upgrade journey should be:
 
 1. Manual upgrade to 20220329091442.
-1. Manual upgrade to 3.0.x.
+1. Manual upgrade to 3.0.x. (This will be a Major Upgrade, thus, refer to [Upgrade to Chef Automate 3](/automate/major_upgrade/)
 
 ## New Features
 - Support for Embedded PostgreSQL version 13.5 added.

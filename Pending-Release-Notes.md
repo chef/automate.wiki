@@ -1,42 +1,17 @@
 ## Upgrade Journey
 
-Please choose following upgrade journey based on your current version of Chef Automate. All of these upgrades are manual upgrades.
+Chef lets you choose your **upgrade journey** based on your current version of Chef Automate. You can do all the version upgrades manually.
 
 | Your Current Version | Upgrade To |
 | -------------------- | ---------- |
 | Any version before 20220329091442| 20220329091442|
 | 20220329091442| 3.0.x|
 
-For example, if today you are on version 2021201164433, then your upgrade journey should be:
-
-1. Manual upgrade to 20220329091442.
-1. Manual upgrade to 3.0.x. (This will be a Major Upgrade, thus, refer to [Upgrade to Chef Automate 3](/automate/major_upgrade/)
-
-## New Features
-
-## Improvements
-- 
-
-## Compliance Profile Updates
--
-
-## Bug Fixes
--
+Click [here](/automate/major_upgrade/) to know more.
 
 ## Maintenance
-- Support for Embedded PostgreSQL version 13.5 added.
+- Support for **Embedded PostgreSQL Version 13.5** added.
 
-## Backward Incompatibilities
--
-
-## Security
-
-### Security Improvements
-(examples: new security configurations)
--
-### Security Updates
-(examples: dependency updates, CVE fixes)
--
 ## Chef Packaged Product Versions
 
 This release uses:
@@ -62,4 +37,3 @@ This release supports the following external chef products:
 - Chef Habitat: 0.81+
 
 View the [package manifest](https://packages.chef.io/manifests/current/automate/latest.json) for the latest release.
-

@@ -19,32 +19,32 @@ Click [here](/automate/major_upgrade/) to know more.
 
 ## Compliance Profile Updates
 - Compliance profiles are updated to version 1.0.0/20220422141333, which includes the following profile changes:
-> STIG Windows 2012R2 v3 release 1
-> STIG Windows 2016 2.1.0
-> CIS Windows 2012R2 2.5.0
-> CIS Windows 2012 2.3.0
-> Mac OS 11 1.2.0
-> Microsoft IIS
-> Windows 2016 1.3.0
-> CIS Windows 2019 1.2.1
-> Ubuntu 20.04 1.1.0
-> CIS Oracle Database 19c (Linux) 1.0.0
-> CIS AWS Linux 2 2.0.0
-> CIS Oracle Database 12c  3.0.0
-> RHEL 7 3.1.1
-> RHEL 8 1.0.1
-> Centos 8 1.0.1
-> Centos 7 3.1.2
-> RHEL 6 3.0.0
-> Ubuntu 18.04 2.1.0
-> Debian Linux 9 1.0.1
-> Windows 10 H2 1.10.0
-> Centos 6 3.0.0
-> Oracle Linux 7 3.1.1
-> Oracle 18c 1.0.0
-> STIG RHEL8 1.2.0
-> CIS MSSQL Server 2016 v1.3.0
-> IS MSSQL Server 2019 v1.2.0
+> STIG Windows 2012R2 v3 release 1 
+> STIG Windows 2016 2.1.0  
+> CIS Windows 2012R2 2.5.0  
+> CIS Windows 2012 2.3.0  
+> Mac OS 11 1.2.0  
+> Microsoft IIS  
+> Windows 2016 1.3.0  
+> CIS Windows 2019 1.2.1  
+> Ubuntu 20.04 1.1.0  
+> CIS Oracle Database 19c (Linux) 1.0.0  
+> CIS AWS Linux 2 2.0.0  
+> CIS Oracle Database 12c 3.0.0  
+> RHEL 7 3.1.1  
+> RHEL 8 1.0.1  
+> Centos 8 1.0.1  
+> Centos 7 3.1.2  
+> RHEL 6 3.0.0  
+> Ubuntu 18.04 2.1.0  
+> Debian Linux 9 1.0.1  
+> Windows 10 H2 1.10.0  
+> Centos 6 3.0.0  
+> Oracle Linux 7 3.1.1  
+> Oracle 18c 1.0.0  
+> STIG RHEL8 1.2.0  
+> CIS MSSQL Server 2016 v1.3.0  
+> IS MSSQL Server 2019 v1.2.0  
 
 ## Bug Fixes
 - Fix infinite render loop in checkin history in desktop dashboard ([#6756](https://github.com/chef/automate/pull/6756))

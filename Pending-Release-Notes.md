@@ -3,7 +3,7 @@ Next is Major version release with support for Open search. Click [here](https:/
 
 ## Upgrade Journey
 
-Chef lets you choose your **upgrade journey** based on your current version of Chef Automate. You have to do all the version upgrades manually.
+Chef lets you choose your **upgrade journey** based on your current version of Chef Automate. You have to do all the major version upgrades manually.
 
 | Your Current Version | Upgrade To |
 | -------------------- | ---------- |

@@ -1,9 +1,9 @@
 ## Announcement
-_The next release will be a **Major Version Upgrade** with support for Open Search. Chef Automate will not upgrade automatically to the major upgrade. Click [here](https://www.chef.io/blog/chef-automate-is-moving-to-opensearch) to know more._
+The upcoming release will be a **Major Version Upgrade** with support for Open Search. Chef Automate will not automatically upgrade to the major upgrade. Click [here](https://www.chef.io/blog/chef-automate-is-moving-to-opensearch) to know more.
 
 ## Upgrade Journey
 
-Chef lets you choose your **upgrade journey** based on your current version of Chef Automate. You have to manually upgrade to the major versions.
+Chef lets you choose your **Upgrade Journey** based on your current version of Chef Automate. You have to manually upgrade to the major versions.
 
 | Your Current Version | Upgrade To |
 | -------------------- | ---------- |
@@ -12,12 +12,9 @@ Chef lets you choose your **upgrade journey** based on your current version of C
 
 Click [here](https://docs.chef.io/automate/major_upgrade/) to know more.
 
-## New Features
--
-
 ## Improvements
-- Improved the look of Check-In history in node details on desktop dashboard ([#6702](https://github.com/chef/automate/pull/6702))
-- Included opt-in telemetry for Profiles search, Data Feed, Data Lifecycle, Identity Management, Access Management, Node Management, ([#6840](https://github.com/chef/automate/pull/6840), [#6863](https://github.com/chef/automate/pull/6863), [#6864](https://github.com/chef/automate/pull/6864), [#6903](https://github.com/chef/automate/pull/6903), [#6913](https://github.com/chef/automate/pull/6913), [#6917](https://github.com/chef/automate/pull/6917))
+- The Check-In history in node details will have an improved look and feel on desktop dashboard ([#6702](https://github.com/chef/automate/pull/6702)).
+- Included opt-in telemetry for Profiles search, Data Feed, Data Lifecycle, Identity Management, Access Management, and Node Management ([#6840](https://github.com/chef/automate/pull/6840), [#6863](https://github.com/chef/automate/pull/6863), [#6864](https://github.com/chef/automate/pull/6864), [#6903](https://github.com/chef/automate/pull/6903), [#6913](https://github.com/chef/automate/pull/6913), [#6917](https://github.com/chef/automate/pull/6917)).
 
 
 ## Compliance Profile Updates
@@ -50,25 +47,18 @@ Click [here](https://docs.chef.io/automate/major_upgrade/) to know more.
 > IS MSSQL Server 2019 v1.2.0  
 
 ## Bug Fixes
-- Fix infinite render loop in checkin history in desktop dashboard ([#6756](https://github.com/chef/automate/pull/6756))
-- Fixed 0-byte file download of Compliance Reports in Chrome/Edge ([#6824](https://github.com/chef/automate/pull/6824))
-- Fixed Bug to show the check-in time of nodes in Nodes tab under Infra Server ([#6858](https://github.com/chef/automate/pull/6858))
+- The Infinite render loop in check-in history on the desktop dashboard has been fixed ([#6756](https://github.com/chef/automate/pull/6756)).
+- The 0-byte file download of Compliance Reports in Chrome/Edge has been fixed ([#6824](https://github.com/chef/automate/pull/6824)).
+- The visualization of the check-in time of nodes in the Nodes tab under Infra Server has been fixed([#6858](https://github.com/chef/automate/pull/6858)).
 
 ## Maintenance
 - Updated Inspec version to 4.56.22 ([#6958](https://github.com/chef/automate/pull/6958))
-
-## Backward Incompatibilities
--
 
 ## Security
 
 ### Security Improvements
 (examples: new security configurations)
 - Enable Strict Transport Security header for Automate services ([#6846](https://github.com/chef/automate/pull/6846))
-
-### Security Updates
-(examples: dependency updates, CVE fixes)
--
 
 ## Chef Packaged Product Versions
 
@@ -95,4 +85,3 @@ This release supports the following external chef products:
 - Chef Habitat: 0.81+
 
 View the [package manifest](https://packages.chef.io/manifests/current/automate/latest_semver.json) for the latest release.
-

@@ -22,7 +22,7 @@ Click [here](/automate/major_upgrade/) to know more.
 
 ## Compliance Profile Updates
 - Compliance profiles are updated to version 1.0.0/20220422141333, which includes the following profile changes:
-> STIG Windows 2012R2 v3 release 1 
+> STIG Windows 2012R2 v3 release 1  
 > STIG Windows 2016 2.1.0  
 > CIS Windows 2012R2 2.5.0  
 > CIS Windows 2012 2.3.0  

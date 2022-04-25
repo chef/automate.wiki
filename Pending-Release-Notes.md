@@ -1,5 +1,5 @@
 ## Announcement
-_The next release will be a Major Version Upgrade with support for Open Search. Chef Automate will not upgrade automatically to the major upgrade. Click [here](https://www.chef.io/blog/chef-automate-is-moving-to-opensearch) to know more._
+_The next release will be a **Major Version Upgrade** with support for Open Search. Chef Automate will not upgrade automatically to the major upgrade. Click [here](https://www.chef.io/blog/chef-automate-is-moving-to-opensearch) to know more._
 
 ## Upgrade Journey
 

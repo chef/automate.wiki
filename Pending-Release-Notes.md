@@ -8,7 +8,7 @@ Chef lets you choose your **upgrade journey** based on your current version of C
 | 20220329091442| 3.0.49|
 | 3.0.49| 4.0.x|
 
-Click [here](/automate/major_upgrade_4.x/) to know more.
+Click [here](https://docs.chef.io/automate/major_upgrade_4.x/) to know more.
 
 
 ## Bug Fixes
@@ -23,7 +23,7 @@ Click [here](/automate/major_upgrade_4.x/) to know more.
 This release uses:
 - Chef Habitat version: 1.6.181/20201030172917
 - Chef Habitat Builder version: 9978/20211221122808
-- Chef Infra Server version: 14.15.10/
+- Chef Infra Server version: 14.15.10/20220510065931
 - Chef InSpec version: 4.51.1/20211201163039
 
 ## Service Versions

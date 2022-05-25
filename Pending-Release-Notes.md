@@ -8,7 +8,7 @@ Chef lets you choose your **upgrade journey** based on your current version of C
 | 20220329091442| 3.0.49|
 | 3.0.49| 4.0.x|
 
-Click [here](/automate/major_upgrade/) to know more.
+Click [here](https://docs.chef.io/automate/major_upgrade_4.x) to know more.
 
 ## New Features
 - Automate has security feature to lock users on multiple failed attempts while login ([#6923](https://github.com/chef/automate/pull/6923))

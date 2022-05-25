@@ -11,30 +11,18 @@ Chef lets you choose your **upgrade journey** based on your current version of C
 Click [here](https://docs.chef.io/automate/major_upgrade_4.x) to know more.
 
 ## New Features
-- Automate has security feature to lock users on multiple failed attempts while login ([#6923](https://github.com/chef/automate/pull/6923))
-- Automate bundle for airgapped customers can be downloaded from packages.chef.io. ([#6973](https://github.com/chef/automate/pull/6973))
+- In Chef Automate a new security feature has been implemented to lock users on multiple failed attempts while logging in ([#6923](https://github.com/chef/automate/pull/6923)).
+- The Chef Automate bundle for airgapped customers is now available. Click [here](https://packages.chef.io/airgap_bundle/current/automate/latest.aib) to download the bundle ([#6973](https://github.com/chef/automate/pull/6973)).
 
 ## Improvements
-- ListControl API can show all the controls in paginated manner ([#6910](https://github.com/chef/automate/pull/6910))
+- Pagination has been implemented to show all the controls of the `ListControl` API ([#6910](https://github.com/chef/automate/pull/6910)).
 
 ## Compliance Profile Updates
 - Compliance profiles are updated to version 1.0.0/20220518045206, which includes the following profile changes:
 > Postgres 11 v1.0.0
 
-## Bug Fixes
--
-
-## Maintenance
--
-
-## Backward Incompatibilities
--
-
 ## Security
 
-### Security Improvements
-(examples: new security configurations)
--
 ### Security Updates
 Updated url-parse to v1.5.10:
 - CVE-2022-0686
@@ -43,7 +31,7 @@ Updated url-parse to v1.5.10:
 - CVE-2022-0512
 - CVE-2021-3664
 
-Updated minimise to 1.2.6
+Updated minimize to 1.2.6
 - CVE-2021-44906
 
 ## Chef Packaged Product Versions

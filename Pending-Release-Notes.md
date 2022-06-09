@@ -6,7 +6,7 @@ Chef lets you choose your **upgrade journey** based on your current version of C
 | -------------------- | ---------- |
 | Any version before 20220329091442| 20220329091442|
 | 20220329091442| 3.0.49|
-| 3.0.49| 4.0.27|
+| 3.0.49| 4.x|
 
 Click [here](https://docs.chef.io/automate/major_upgrade_4.x/) to know more.
 
@@ -46,7 +46,7 @@ and Fixes for:
 
 ### Security Updates
 (examples: dependency updates, CVE fixes)
-OpenJDK is updated to 11.0.15_10 which fixes following vulnerabilities:
+OpenJDK is updated to 11.0.15_10 which fixes the following vulnerabilities:
 - CVE-2022-21426
 - CVE-2022-21434
 - CVE-2022-21443

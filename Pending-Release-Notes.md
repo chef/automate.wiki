@@ -14,7 +14,7 @@ Click [here](https://docs.chef.io/automate/major_upgrade_4.x/) to know more.
 -
 
 ## Improvements
--
+- Automate supports substring search consistently in Compliance and Infra tabs ([#7076](https://github.com/chef/automate/pull/7076))
 
 ## Compliance Profile Updates
 -
@@ -32,7 +32,8 @@ Click [here](https://docs.chef.io/automate/major_upgrade_4.x/) to know more.
 
 ### Security Improvements
 (examples: new security configurations)
--
+- Stop showing OpenSearch credentials in plain text ([#7024](https://github.com/chef/automate/pull/7024))
+
 ### Security Updates
 (examples: dependency updates, CVE fixes)
 -

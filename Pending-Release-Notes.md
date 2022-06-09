@@ -36,7 +36,13 @@ Click [here](https://docs.chef.io/automate/major_upgrade_4.x/) to know more.
 
 ### Security Updates
 (examples: dependency updates, CVE fixes)
--
+OpenJDK is updated to 11.0.15_10 which fixes following vulnerabilities:
+- CVE-2022-21426
+- CVE-2022-21434
+- CVE-2022-21443
+- CVE-2022-21449
+- CVE-2022-21476
+- CVE-2022-21496
 
 ## Chef Packaged Product Versions
 

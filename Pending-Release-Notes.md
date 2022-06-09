@@ -42,7 +42,7 @@ and Fixes for:
 
 ### Security Improvements
 (examples: new security configurations)
-- Stop showing OpenSearch credentials in plain text ([#7024](https://github.com/chef/automate/pull/7024))
+- Stop showing external OpenSearch credentials in plain text ([#7024](https://github.com/chef/automate/pull/7024))
 
 ### Security Updates
 (examples: dependency updates, CVE fixes)

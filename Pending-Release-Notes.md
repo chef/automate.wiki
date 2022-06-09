@@ -10,11 +10,8 @@ Chef lets you choose your **upgrade journey** based on your current version of C
 
 Click [here](https://docs.chef.io/automate/major_upgrade_4.x/) to know more.
 
-## New Features
--
-
 ## Improvements
-- Automate supports substring search consistently in Compliance and Infra tabs ([#7076](https://github.com/chef/automate/pull/7076))
+- Automate supports substring search consistently in Compliance and Infra tabs ([#7076](https://github.com/chef/automate/pull/7076)).
 
 ## Compliance Profile Updates
 - Compliance profiles are updated to version 1.0.0/20220603123504, which includes the following profile changes:  
@@ -29,20 +26,11 @@ and Fixes for:
 > Windows 2012 Server r2 v 2.5.0  
 > Windows 2019 Server v1.2.1  
 
-## Bug Fixes
--
-
-## Maintenance
--
-
-## Backward Incompatibilities
--
-
 ## Security
 
 ### Security Improvements
 (examples: new security configurations)
-- Stop showing external OpenSearch credentials in plain text ([#7024](https://github.com/chef/automate/pull/7024))
+- Stop showing external OpenSearch credentials in plain text ([#7024](https://github.com/chef/automate/pull/7024)).
 
 ### Security Updates
 (examples: dependency updates, CVE fixes)
@@ -80,4 +68,3 @@ This release supports the following external chef products:
 - Chef Habitat: 0.81+
 
 View the [package manifest](https://packages.chef.io/manifests/current/automate/latest_semver.json) for the latest release.
-

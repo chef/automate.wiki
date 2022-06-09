@@ -17,7 +17,17 @@ Click [here](https://docs.chef.io/automate/major_upgrade_4.x/) to know more.
 - Automate supports substring search consistently in Compliance and Infra tabs ([#7076](https://github.com/chef/automate/pull/7076))
 
 ## Compliance Profile Updates
--
+- Compliance profiles are updated to version 1.0.0/20220603123504, which includes the following profile changes:  
+> RHEL 8 v 2.0.0  
+> Mongo DB 3.6 v1.1.0  
+
+and Fixes for:  
+> Windows 2016 Server 1607 v 1.3.0  
+> Window 10 Enterprise 1909 v1.8.1  
+> Stig Windows 10 Server 
+> Stig Windows 12 Server r2 v3  
+> Windows 2012 Server r2 v 2.5.0  
+> Windows 2019 Server v1.2.1  
 
 ## Bug Fixes
 -

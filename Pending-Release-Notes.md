@@ -13,7 +13,7 @@ Click [here](https://docs.chef.io/automate/major_upgrade_4.x/) to know more.
 ## New Features
 - Automate HA package availability with this release of Automate
 - Automate HA public documentation available [here](https://docs.chef.io/automate/ha/)
-- Managed services support (Postgres and Open search only) to Automate with version (4.1.0)
+- Managed services support (AWS RDS and AWS OpenSearch only) from Automate version - 4.1.0. Refer [here](https://docs.chef.io/automate/managed_services/)
 
 ## Improvements
 -

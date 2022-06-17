@@ -1,3 +1,7 @@
+## Announcement
+
+**Chef Automate High Availability** is now available with supported [Public Documentation](https://docs.chef.io/automate/ha/).
+
 ## Upgrade Journey
 
 Chef lets you choose your **upgrade journey** based on your current version of Chef Automate. You can do all the version upgrades manually.
@@ -10,15 +14,8 @@ Chef lets you choose your **upgrade journey** based on your current version of C
 
 Click [here](https://docs.chef.io/automate/major_upgrade_4.x/) to know more.
 
-Announcement: Automate HA is now generally available with supported public documentation
-
 ## New Features
-- High availability capability of Automate is generally available.
-- Public [documentation](https://docs.chef.io/automate/ha/) of Automate HA is available now.
-- Automate now supports managed services of AWS RDS and AWS OpenSearch. Refer [here](https://docs.chef.io/automate/managed_services/)
-
-## Improvements
--
+- Chef Automate now supports the [Managed Services](https://docs.chef.io/automate/managed_services/) of **AWS RDS** and **AWS OpenSearch**.
 
 ## Compliance Profile Updates
 - Compliance profiles are updated to version 1.0.0/20220609120848, which includes the following profile changes:  
@@ -32,24 +29,6 @@ and Fixes for:
 > Stig Windows 12 r2 v3  
 > Windows 2012 r2 v2.5.0  
 > Windows 2019 v1.2.1  
-
-## Bug Fixes
--
-
-## Maintenance
--
-
-## Backward Incompatibilities
--
-
-## Security
-
-### Security Improvements
-(examples: new security configurations)
--
-### Security Updates
-(examples: dependency updates, CVE fixes)
--
 
 ## Chef Packaged Product Versions
 
@@ -68,4 +47,3 @@ This release uses:
 - Haproxy: 2.2.2
 
 View the [package manifest](https://packages.chef.io/manifests/current/automate/latest_semver.json) for the latest release.
-

@@ -10,10 +10,12 @@ Chef lets you choose your **upgrade journey** based on your current version of C
 
 Click [here](https://docs.chef.io/automate/major_upgrade_4.x/) to know more.
 
+Announcement: Automate HA is now generally available with supported public documentation
+
 ## New Features
-- Automate HA package availability with this release of Automate
-- Automate HA public documentation available [here](https://docs.chef.io/automate/ha/)
-- Managed services support (AWS RDS and AWS OpenSearch only) from Automate version - 4.1.0. Refer [here](https://docs.chef.io/automate/managed_services/)
+- High availability capability of Automate is generally available.
+- Public [documentation](https://docs.chef.io/automate/ha/) of Automate HA is available now.
+- Automate now supports managed services of AWS RDS and AWS OpenSearch. Refer [here](https://docs.chef.io/automate/managed_services/)
 
 ## Improvements
 -

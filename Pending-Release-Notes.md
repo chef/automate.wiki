@@ -41,7 +41,7 @@ Please refer: https://docs.chef.io/automate/large_compliance_report/
 ## Chef Packaged Product Versions
 
 This release uses:
-- Chef Habitat version:1.6.181/20201030172917  
+- Chef Habitat version: 1.6.181/20201030172917  
 - Chef Habitat Builder version: 9978/20211221122808  
 - Chef Infra Server version: 14.15.10/20220510065931  
 - Chef InSpec version: 4.56.22/20220517052126  
@@ -49,7 +49,7 @@ This release uses:
 ## Service Versions
 
 This release uses:
-- Postgres:13.5  
+- Postgres: 13.5  
 - OpenSearch: 1.2.4  
 - Nginx: 1.21.3  
 - Haproxy: 2.2.2  

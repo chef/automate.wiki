@@ -5,7 +5,9 @@ Chef lets you choose your **upgrade journey** based on your current version of C
 | Your Current Version | Upgrade To |
 | -------------------- | ---------- |
 | Any version before 20220329091442| 20220329091442|
-| 20220329091442| 3.0.x|
+| 20220329091442| 3.0.49|
+|3.0.49 | 4.x|
+
 
 Click [here](/automate/major_upgrade/) to know more.
 
@@ -14,7 +16,7 @@ Click [here](/automate/major_upgrade/) to know more.
 Please refer: https://docs.chef.io/automate/large_compliance_report/
 
 ## Improvements
--
+- Automate HA documentation improvements
 
 ## Compliance Profile Updates
 - Compliance profiles are updated to version 1.0.0/20220609120848, which includes the fixes for:

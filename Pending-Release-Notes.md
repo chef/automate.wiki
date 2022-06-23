@@ -10,8 +10,8 @@ Chef lets you choose your **upgrade journey** based on your current version of C
 Click [here](/automate/major_upgrade/) to know more.
 
 ## New Features
-- Automate can now ingest and process Inspec Scan reports of size larger than 4MB ([#7074](https://github.com/chef/automate/pull/7074))
-Please refer: /automate/large_compliance_report/
+- Automate can now ingest and process Inspec Scan reports of size larger than 4MB ([#7074](https://github.com/chef/automate/pull/7074)). 
+Please refer: https://docs.chef.io/automate/large_compliance_report/
 
 ## Improvements
 -

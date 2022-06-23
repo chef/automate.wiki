@@ -5,45 +5,52 @@ Chef lets you choose your **upgrade journey** based on your current version of C
 | Your Current Version | Upgrade To |
 | -------------------- | ---------- |
 | Any version before 20220329091442| 20220329091442|
-| 20220329091442| 3.0.49|
-|3.0.49 | 4.x|
+| 20220329091442| 3.0.x|
 
-See the [Chef Automate Major Upgrade documentation](/automate/major_upgrade/) to learn more.
+Click [here](/automate/major_upgrade/) to know more.
 
 ## New Features
-
-- Chef Automate can now ingest and process Inspec Scan reports of size larger than 4MB ([#7074](https://github.com/chef/automate/pull/7074)).  
-  See the [Large Compliance Report Ingestion documentation](https://docs.chef.io/automate/large_compliance_report/) for more information.
+-
 
 ## Improvements
-
-- Automate HA documentation improvements
+-
 
 ## Compliance Profile Updates
-
-- Compliance profiles are updated to version 1.0.0/20220609120848, which includes the fixes for:
-  - CIS RHEL 8 v2.0.0
+-
 
 ## Bug Fixes
+-
 
-- Restricted SSH access to bastion nodes in Automate HA to the bastion server ([#7186](https://github.com/chef/automate/pull/7188)).
+## Maintenance
+-
+
+## Backward Incompatibilities
+-
+
+## Security
+
+### Security Improvements
+(examples: new security configurations)
+-
+### Security Updates
+(examples: dependency updates, CVE fixes)
+-
 
 ## Chef Packaged Product Versions
 
 This release uses:
-- Chef Habitat version: 1.6.181/20201030172917  
-- Chef Habitat Builder version: 9978/20211221122808  
-- Chef Infra Server version: 14.15.10/20220510065931  
-- Chef InSpec version: 4.56.22/20220517052126  
+- Chef Habitat version:
+- Chef Habitat Builder version:
+- Chef Infra Server version:
+- Chef InSpec version:
 
 ## Service Versions
 
 This release uses:
-- Postgres: 13.5  
-- OpenSearch: 1.2.4  
-- Nginx: 1.21.3  
-- Haproxy: 2.2.2  
+- Postgres:
+- OpenSearch:
+- Nginx:
+- Haproxy:
 
-See the [package manifest](https://packages.chef.io/manifests/current/automate/latest_semver.json) for the latest release.
+View the [package manifest](https://packages.chef.io/manifests/current/automate/latest_semver.json) for the latest release.
 
- 

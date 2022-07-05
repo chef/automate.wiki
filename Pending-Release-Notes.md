@@ -10,34 +10,18 @@ Chef lets you choose your **upgrade journey** based on your current version of C
 
 Click [here](/automate/major_upgrade/) to know more.
 
-## New Features
--
-
 ## Improvements
-- Automate now checks the proxy environment setting while trying to download latest manifest. ([#7170](https://github.com/chef/automate/pull/7170))
-- Support for OpenSearch connectivity over HTTP ([#7209](https://github.com/chef/automate/pull/7209))
-
-## Compliance Profile Updates
--
+- Chef Automate can now check the proxy environment setting when you download the latest manifest ([#7170](https://github.com/chef/automate/pull/7170)).
+- Support for OpenSearch connectivity over HTTP ([#7209](https://github.com/chef/automate/pull/7209)).
 
 ## Bug Fixes
-- Fixed the listing of requested reports for Project Editor and Viewer roles when Large Compliance Report ingestion enabled. ([#7206](https://github.com/chef/automate/pull/7206))
-
-## Maintenance
--
-
-## Backward Incompatibilities
--
+- The listing of requested reports for Project Editor and Viewer roles when Large Compliance Report ingestion is enabled is now fixed. ([#7206](https://github.com/chef/automate/pull/7206))
 
 ## Security
 
 ### Security Improvements
 (examples: new security configurations)
-- The Login id_token flow is modified not to use cookie but from the HTTP response ([#7145](https://github.com/chef/automate/pull/7145))
-
-### Security Updates
-(examples: dependency updates, CVE fixes)
--
+- The Login id_token flow is modified not to use cookie but from the HTTP response ([#7145](https://github.com/chef/automate/pull/7145)).
 
 ## Chef Packaged Product Versions
 
@@ -56,4 +40,3 @@ This release uses:
 - Haproxy: 2.2.2  
 
 View the [package manifest](https://packages.chef.io/manifests/current/automate/latest_semver.json) for the latest release.
-

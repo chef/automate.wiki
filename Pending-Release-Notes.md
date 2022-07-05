@@ -16,7 +16,8 @@ Click [here](/automate/major_upgrade/) to know more.
 
 ## Bug Fixes
 - The listing of requested reports for Project Editor and Viewer roles when Large Compliance Report ingestion is enabled is now fixed. ([#7206](https://github.com/chef/automate/pull/7206))
-- The listing of profiles when Passed, Failed or Skipped nodes tab is selected. ([#7215](https://github.com/chef/automate/pull/7215))
+- 
+- The listing of profiles is fixed when the Passed, Failed or Skipped nodes tab is selected. ([#7215](https://github.com/chef/automate/pull/7215))
 
 ## Security
 

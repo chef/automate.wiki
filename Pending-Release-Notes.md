@@ -10,36 +10,50 @@ Chef lets you choose your **upgrade journey** based on your current version of C
 
 Click [here](/automate/major_upgrade/) to know more.
 
-## Improvements
-- Ability to install Automate HA on instances configured to use a different SSH port other than the default one ([#7261](https://github.com/chef/automate/pull/7261))
-- The upgrade process of Chef Automate HA has been improved ([#7270](https://github.com/chef/automate/pull/7270)).
+## New Features
+-
 
-## Maintenance
-- The downloadable Automate Airgapped Bundles will be retained for 60 days instead of 30 days.
+## Improvements
+-
+
+## Compliance Profile Updates
+-
 
 ## Bug Fixes
-- To display the organization name in the breadcrumbs in Infra Server View ([#7213](https://github.com/chef/automate/pull/7213))
-- To display the disclosure banner in the Automate UI ([#7243](https://github.com/chef/automate/pull/7243))
-- To delete the corresponding Client when a Node is deleted in Infra Server View ([#7271](https://github.com/chef/automate/pull/7271))
-- To display controls with special characters on the Compliance Report Controls page ([#7289](https://github.com/chef/automate/pull/7289))
+-
+
+## Maintenance
+-
+
+## Backward Incompatibilities
+-
+
+## Security
+
+### Security Improvements
+(examples: new security configurations)
+-
+### Security Updates
+(examples: dependency updates, CVE fixes)
+-
 
 ## Chef Packaged Product Versions
 
 This release uses:
-- Chef Habitat version: 1.6.181/20201030172917
-- Chef Habitat Builder version: 9978/20211221122808
-- Chef Infra Server version: 14.13.42/20220228221324
-- Chef InSpec version: 4.51.1/20211201163039
+- Chef Habitat version:
+- Chef Habitat Builder version:
+- Chef Infra Server version:
+- Chef InSpec version:
 
 ## Service Versions
 
 This release uses:
-- Postgres: 13.5
-- OpenSearch: 1.2.4
-- Nginx: 1.21.3
-- Haproxy: 2.2.18
+- Postgres:
+- OpenSearch:
+- Nginx:
+- Haproxy:
 
-Supported External Chef Products 
+## Supported External Chef Products
 
 This release supports the following external chef products:
 - Chef Infra Server version: 14.0.58+
@@ -48,3 +62,4 @@ This release supports the following external chef products:
 - Chef Habitat: 0.81+
 
 View the [package manifest](https://packages.chef.io/manifests/current/automate/latest_semver.json) for the latest release.
+

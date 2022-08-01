@@ -14,6 +14,9 @@ Click [here](/automate/major_upgrade/) to know more.
 - Ability to install Automate HA on instances configured to use a different SSH port other than the default one ([#7261](https://github.com/chef/automate/pull/7261))
 - The upgrade process of Chef Automate HA has been improved ([#7270](https://github.com/chef/automate/pull/7270)).
 
+## Maintenance
+- The downloadable Automate Airgapped Bundles will be retained for 60 days instead of 30 days.
+
 ## Bug Fixes
 - To display the organization name in the breadcrumbs in Infra Server View ([#7213](https://github.com/chef/automate/pull/7213))
 - To display the disclosure banner in the Automate UI ([#7243](https://github.com/chef/automate/pull/7243))

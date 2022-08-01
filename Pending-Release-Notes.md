@@ -10,36 +10,15 @@ Chef lets you choose your **upgrade journey** based on your current version of C
 
 Click [here](/automate/major_upgrade/) to know more.
 
-## New Features
--
-
 ## Improvements
 - Ability to install Automate HA on instances configured to use a different SSH port other than the default one ([#7261](https://github.com/chef/automate/pull/7261))
-- Improve Automate upgrade process in Automate HA ([#7270](https://github.com/chef/automate/pull/7270))
-
-## Compliance Profile Updates
--
+- The upgrade process of Chef Automate HA has been improved ([#7270](https://github.com/chef/automate/pull/7270)).
 
 ## Bug Fixes
-- To display Organisation name in the breadcrumbs in Infra Server View ([#7213](https://github.com/chef/automate/pull/7213))
+- To display the organization name in the breadcrumbs in Infra Server View ([#7213](https://github.com/chef/automate/pull/7213))
 - To display the disclosure banner in the Automate UI ([#7243](https://github.com/chef/automate/pull/7243))
 - To delete the corresponding Client when a Node is deleted in Infra Server View ([#7271](https://github.com/chef/automate/pull/7271))
-- To display controls with special characters in the Compliance Report Controls page ([#7289](https://github.com/chef/automate/pull/7289))
-
-## Maintenance
--
-
-## Backward Incompatibilities
--
-
-## Security
-
-### Security Improvements
-(examples: new security configurations)
--
-### Security Updates
-(examples: dependency updates, CVE fixes)
--
+- To display controls with special characters on the Compliance Report Controls page ([#7289](https://github.com/chef/automate/pull/7289))
 
 ## Chef Packaged Product Versions
 
@@ -66,4 +45,3 @@ This release supports the following external chef products:
 - Chef Habitat: 0.81+
 
 View the [package manifest](https://packages.chef.io/manifests/current/automate/latest_semver.json) for the latest release.
-

@@ -53,7 +53,7 @@ This release uses:
 
 This release uses:
 - Postgres: 13.5
-- OpenSearch: 6.8.23
+- OpenSearch: 1.2.4
 - Nginx: 1.21.3
 - Haproxy: 2.2.18
 

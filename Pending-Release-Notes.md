@@ -11,7 +11,8 @@ Chef lets you choose your **upgrade journey** based on your current version of C
 Click [here](/automate/major_upgrade/) to know more.
 
 ## New Features
--
+- Updated the Habitat version to 1.6.521 [4517](https://github.com/chef/automate/pull/4517). 
+- Supporting SUSE 12 SP5 version for Chef Automate HA.
 
 ## Improvements
 -
@@ -20,7 +21,7 @@ Click [here](/automate/major_upgrade/) to know more.
 -
 
 ## Bug Fixes
--
+- Fix to show suggestions for case insensitive match for node name in compliance search [7310](https://github.com/chef/automate/pull/7310)
 
 ## Maintenance
 -
@@ -40,18 +41,18 @@ Click [here](/automate/major_upgrade/) to know more.
 ## Chef Packaged Product Versions
 
 This release uses:
-- Chef Habitat version:
-- Chef Habitat Builder version:
-- Chef Infra Server version:
-- Chef InSpec version:
+- Chef Habitat version: 1.6.521/20220603154827
+- Chef Habitat Builder version: 9978/20211221122808
+- Chef Infra Server version: 14.15.10/20220510065931
+- Chef InSpec version: 4.56.22/20220517052126
 
 ## Service Versions
 
 This release uses:
-- Postgres:
-- OpenSearch:
-- Nginx:
-- Haproxy:
+- Postgres: 13.5
+- OpenSearch: 1.2.4
+- Nginx: 1.21.3
+- Haproxy: 2.2.2
 
 ## Supported External Chef Products
 

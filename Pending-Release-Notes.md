@@ -17,7 +17,18 @@ Click [here](/automate/major_upgrade/) to know more.
 -
 
 ## Compliance Profile Updates
--
+- Compliance profiles are updated to version 1.0.0/20220722105137, which includes the new and improved profiles for:
+> CIS Apache HTTP Server 2.4 v2.0.0  
+> CIS Windows Server 2022 v1.0.0  
+> STIG Ubuntu 20.04 v1.2.0   
+> CIS Windows Server 2016 v1.3.0   
+> CIS MSSQL Server 2016 v1.3.0   
+> CIS Oracle 12c v3.0.0   
+> CIS Oracle 18c v1.0.0   
+> CIS Oracle 19c v1.0.0  
+
+- The update also includes fixes for:
+> CIS RHEL 8 v2.0.0 fix for control 6.2.7  
 
 ## Bug Fixes
 - Fix to show suggestions for case insensitive match for node name in compliance search ([#7310](https://github.com/chef/automate/pull/7310))
@@ -53,7 +64,7 @@ This release uses:
 - Postgres: 13.5
 - OpenSearch: 1.2.4
 - Nginx: 1.21.3
-- Haproxy: 2.2.2
+- Haproxy: 2.2.18
 
 ## Supported External Chef Products
 

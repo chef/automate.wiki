@@ -11,8 +11,7 @@ Chef lets you choose your **upgrade journey** based on your current version of C
 Click [here](/automate/major_upgrade/) to know more.
 
 ## New Features
-- Updated the Habitat version to 1.6.521 [4517](https://github.com/chef/automate/pull/4517). 
-- Supporting SUSE 12 SP5 version for Chef Automate HA.
+-
 
 ## Improvements
 -
@@ -24,7 +23,9 @@ Click [here](/automate/major_upgrade/) to know more.
 - Fix to show suggestions for case insensitive match for node name in compliance search [7310](https://github.com/chef/automate/pull/7310)
 
 ## Maintenance
--
+- Updated the Habitat version to 1.6.521 [4517](https://github.com/chef/automate/pull/4517). 
+- Supporting SUSE 12 SP5 version for Chef Automate HA.
+
 
 ## Backward Incompatibilities
 -

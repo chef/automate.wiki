@@ -11,17 +11,17 @@ Chef lets you choose your **upgrade journey** based on your current version of C
 Click [here](/automate/major_upgrade/) to know more.
 
 ## New Features
--
+- Disaster Recovery setup documentation for On-Prem deployment of Automate HA 
+- Documented steps to add/remove/replace nodes in existing Automate HA cluster
 
 ## Improvements
 - Updated contextual CLI messages for a seamless upgrade journey
 - Copying Elasticsearch configuration to equivalent OpenSearch configuration
 - Better disk space detection and improved shard allocation
 - Auto-deletion of old indexes which are no longer required
-- Added habitat package to ensure that knife-ec-backup can be performed on air-gapped bundle and is available in the manifest file
-- Added Automate HA documentation for Data Recovery setup 
-- Documented steps to add/remove/replace nodes in existing Automate HA cluster  
-- Automation of backup configuration during on-prem deployment
+- Auto-correction of old AWS S3 URL pattern for S3 backup
+- Added habitat package to ensure that knife-ec-backup can be performed on air-gapped bundle and is available in the manifest file  
+- Automation of backup configuration during On-Prem deployment
 
 
 
@@ -29,13 +29,10 @@ Click [here](/automate/major_upgrade/) to know more.
 -
 
 ## Bug Fixes
-- Auto-correction of old AWS S3 URL pattern for S3 backup
-- Fixed bug related to mismatch of controls in compliance report
-- Fixed bug related to limitation of data collector to process blank or duplicate values
-- Fixed a bug to handle empty key in compliance report
-- Fixed a bug to reduce failure possibility of data-collector API by ensuring that token is added to member policy
-- Fixed a bug to improve search capability on client run reports
-- We now support node name search with “.” in Infrastructure tab 
+- Better handle mismatch of controls and empty key in compliance report
+- Limitation of data collector to process blank or duplicate values
+- Reduced failure possibility of data-collector API by ensuring that token is added to member policy
+- Improved search capability on client run reports to support node name search with "."
 - Fixed a bug related to using AWS S3 bucket access and secret key while deploying HA on AWS infrastructure 
 
 ## Maintenance
@@ -48,7 +45,7 @@ Click [here](/automate/major_upgrade/) to know more.
 
 ### Security Improvements
 (examples: new security configurations)
--
+- Content security policy headers (CSP headers) are added to Automate APIs
 ### Security Updates
 (examples: dependency updates, CVE fixes)
 -

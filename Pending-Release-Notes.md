@@ -26,6 +26,8 @@ Click [here](/automate/major_upgrade/) to know more.
 
 
 ## Compliance Profile Updates
+
+Compliance profiles are updated to version 1.0.0/20220722105137, which includes the new and improved profiles for:
 - [CIS MS](http://1.ms/) Office 365 v1.4.0.
 - CIS Microsoft Windows 2022 v1.0.0
 - CIS Oracle Linux 8 v2.0.0
@@ -33,7 +35,7 @@ Click [here](/automate/major_upgrade/) to know more.
 - CIS Rocky Linux v1.0.0
 - STIG Ubuntu 20.04 v1R2
 
-Bug Fixes:
+This update also includes fixes for:
 
 - CIS RHEL8 v2.0.0 control 6.2.7
 - CIS Windows Server 2012 v2.5.0 few controls title correction.

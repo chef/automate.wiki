@@ -47,6 +47,7 @@ This update also includes fixes for:
 - Reduced failure possibility of data-collector API by ensuring that token is added to member policy
 - Improved search capability on client run reports to support node name search with "."
 - Fixed a bug related to using AWS S3 bucket access and secret key while deploying HA on AWS infrastructure 
+- Fixed a bug related to Restore of Automate HA for Non-S3 Backup object store.
 
 ## Maintenance
 -

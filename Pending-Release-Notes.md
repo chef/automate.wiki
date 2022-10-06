@@ -15,11 +15,11 @@ Click [here](/automate/major_upgrade/) to know more.
 - Documented steps to add/remove/replace nodes in existing Automate HA cluster ([#7406](https://github.com/chef/automate/pull/7406))
 
 ## Improvements
-- Updated contextual CLI messages for a seamless upgrade journey
-- Copying Elasticsearch configuration to equivalent OpenSearch configuration
-- Better disk space detection and improved shard allocation
-- Auto-deletion of old indexes which are no longer required
-- Auto-correction of old AWS S3 URL pattern for S3 backup
+- Updated contextual CLI messages for a seamless upgrade journey ([#7377](https://github.com/chef/automate/pull/7377))
+- Copying Elasticsearch configuration to equivalent OpenSearch configuration ([#7377](https://github.com/chef/automate/pull/7377))
+- Better disk space detection and improved shard allocation ([#7377](https://github.com/chef/automate/pull/7377))
+- Auto-deletion of old indexes which are no longer required ([#7377](https://github.com/chef/automate/pull/7377))
+- Auto-correction of old AWS S3 URL pattern for S3 backup ([#7377](https://github.com/chef/automate/pull/7377))
 - Added habitat package to ensure that knife-ec-backup can be performed on air-gapped bundle and is available in the manifest file  
 - Automation of backup configuration during On-Prem deployment
 

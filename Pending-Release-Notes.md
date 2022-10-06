@@ -26,7 +26,18 @@ Click [here](/automate/major_upgrade/) to know more.
 
 
 ## Compliance Profile Updates
--
+- [CIS MS](http://1.ms/) Office 365 v1.4.0.
+- CIS Microsoft Windows 2022 v1.0.0
+- CIS Oracle Linux 8 v2.0.0
+- CIS GKE v1.2.0
+- CIS Rocky Linux v1.0.0
+- STIG Ubuntu 20.04 v1R2
+
+Bug Fixes:
+
+- CIS RHEL8 v2.0.0 control 6.2.7
+- CIS Windows Server 2012 v2.5.0 few controls title correction.
+- CIS SQL Server 2019 v1.2.0 removal of non ascii character from title.
 
 ## Bug Fixes
 - Better handle mismatch of controls and empty key in compliance report

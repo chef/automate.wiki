@@ -11,48 +11,40 @@ Chef lets you choose your **upgrade journey** based on your current version of C
 Click [here](/automate/major_upgrade/) to know more.
 
 ## New Features
-- Disaster Recovery setup documentation for On-Prem deployment of Automate HA ([#7425](https://github.com/chef/automate/pull/7425))
-- Documented steps to add/remove/replace nodes in existing Automate HA cluster ([#7406](https://github.com/chef/automate/pull/7406))
+- Disaster Recovery setup documentation for On-Prem deployment of Automate HA. ([#7425](https://github.com/chef/automate/pull/7425))
+- Documented steps to add/remove/replace nodes in the existing Automate HA cluster. ([#7406](https://github.com/chef/automate/pull/7406))
 
 ## Improvements
-- Updated contextual CLI messages for a seamless upgrade journey ([#7377](https://github.com/chef/automate/pull/7377))
-- Copying Elasticsearch configuration to equivalent OpenSearch configuration ([#7377](https://github.com/chef/automate/pull/7377))
-- Better disk space detection and improved shard allocation ([#7377](https://github.com/chef/automate/pull/7377))
-- Auto-deletion of old indexes which are no longer required ([#7377](https://github.com/chef/automate/pull/7377))
-- Auto-correction of old AWS S3 URL pattern for S3 backup ([#7377](https://github.com/chef/automate/pull/7377))
-- Added habitat package to ensure that knife-ec-backup can be performed on air-gapped bundle and is available in the manifest file ([#7424](https://github.com/chef/automate/pull/7424))
-- Automation of backup configuration during On-Prem deployment ([#7410](https://github.com/chef/automate/pull/7410))
-
-
+- Updated contextual CLI messages for a seamless upgrade journey. ([#7377](https://github.com/chef/automate/pull/7377))
+- Copying ElasticSearch configuration to equivalent OpenSearch configuration. ([#7377](https://github.com/chef/automate/pull/7377))
+- Better disk space detection and improved shard allocation. ([#7377](https://github.com/chef/automate/pull/7377))
+- Auto-deletion of old indexes which are no longer required. ([#7377](https://github.com/chef/automate/pull/7377))
+- Auto-correction of old AWS S3 URL pattern for S3 backup. ([#7377](https://github.com/chef/automate/pull/7377))
+- Added habitat package to ensure that **knife-ec-backup** can be performed on an air-gapped bundle and is available in the manifest file. ([#7424](https://github.com/chef/automate/pull/7424))
+- Automation of backup configuration during On-Prem Deployment. ([#7410](https://github.com/chef/automate/pull/7410))
 
 ## Compliance Profile Updates
 
 Compliance profiles are updated to version 1.11.1/20220809102847, which includes the new and improved profiles for:
 - [CIS MS](http://1.ms/) Office 365 v1.4.0.
-- CIS Microsoft Windows 2022 v1.0.0
-- CIS Oracle Linux 8 v2.0.0
-- CIS GKE v1.2.0
-- CIS Rocky Linux v1.0.0
-- STIG Ubuntu 20.04 v1R2
+- CIS Microsoft Windows 2022 v1.0.0.
+- CIS Oracle Linux 8 v2.0.0.
+- CIS GKE v1.2.0.
+- CIS Rocky Linux v1.0.0.
+- STIG Ubuntu 20.04 v1R2.
 
-This update also includes fixes for:
+**This update also includes fixes for:**
 
-- CIS RHEL8 v2.0.0 control 6.2.7
+- CIS RHEL8 v2.0.0 control 6.2.7.
 - CIS Windows Server 2012 v2.5.0 few controls title correction.
-- CIS SQL Server 2019 v1.2.0 removal of non ascii character from title.
+- CIS SQL Server 2019 v1.2.0 removes non ASCII characters from the title.
 
 ## Bug Fixes
-- Better handle mismatch of controls and empty key in compliance report ([#7379](https://github.com/chef/automate/pull/7379))
-- Reduced failure possibility of data-collector API by ensuring that token is added to member policy
-- Improved search capability on client run reports to support node name search with "." ([#7437](https://github.com/chef/automate/pull/7437))
-- Fixed a bug related to using AWS S3 bucket access and secret key while deploying HA on AWS infrastructure ([#7453](https://github.com/chef/automate/pull/7453))
+- Better handle mismatch of controls and empty keys in the compliance report. ([#7379](https://github.com/chef/automate/pull/7379))
+- Reduced failure possibility of data-collector API by ensuring that token is added to member policy.
+- Improved search capability on client run reports to support node name search with ".". ([#7437](https://github.com/chef/automate/pull/7437))
+- Fixed a bug related to using AWS S3 bucket access and secret key while deploying HA on AWS infrastructure. ([#7453](https://github.com/chef/automate/pull/7453))
 - Fixed a bug related to Restore of Automate HA for Non-S3 Backup object store. ([#7446](https://github.com/chef/automate/pull/7446))
-
-## Maintenance
--
-
-## Backward Incompatibilities
--
 
 ## Security
 
@@ -61,7 +53,6 @@ This update also includes fixes for:
 - Content security policy headers (CSP headers) are added to Automate APIs ([#7458](https://github.com/chef/automate/pull/7458))
 ### Security Updates
 (examples: dependency updates, CVE fixes)
--
 
 ## Chef Packaged Product Versions
 
@@ -88,4 +79,3 @@ This release supports the following external chef products:
 - Chef Habitat: 0.81+
 
 View the [package manifest](https://packages.chef.io/manifests/current/automate/latest_semver.json) for the latest release.
-

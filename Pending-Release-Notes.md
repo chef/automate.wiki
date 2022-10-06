@@ -11,8 +11,8 @@ Chef lets you choose your **upgrade journey** based on your current version of C
 Click [here](/automate/major_upgrade/) to know more.
 
 ## New Features
-- Disaster Recovery setup documentation for On-Prem deployment of Automate HA 
-- Documented steps to add/remove/replace nodes in existing Automate HA cluster
+- Disaster Recovery setup documentation for On-Prem deployment of Automate HA ([#7425](https://github.com/chef/automate/pull/7425))
+- Documented steps to add/remove/replace nodes in existing Automate HA cluster ([#7406](https://github.com/chef/automate/pull/7406))
 
 ## Improvements
 - Updated contextual CLI messages for a seamless upgrade journey

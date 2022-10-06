@@ -20,8 +20,8 @@ Click [here](/automate/major_upgrade/) to know more.
 - Better disk space detection and improved shard allocation ([#7377](https://github.com/chef/automate/pull/7377))
 - Auto-deletion of old indexes which are no longer required ([#7377](https://github.com/chef/automate/pull/7377))
 - Auto-correction of old AWS S3 URL pattern for S3 backup ([#7377](https://github.com/chef/automate/pull/7377))
-- Added habitat package to ensure that knife-ec-backup can be performed on air-gapped bundle and is available in the manifest file  
-- Automation of backup configuration during On-Prem deployment
+- Added habitat package to ensure that knife-ec-backup can be performed on air-gapped bundle and is available in the manifest file ([#7424](https://github.com/chef/automate/pull/7424))
+- Automation of backup configuration during On-Prem deployment ([#7410](https://github.com/chef/automate/pull/7410))
 
 
 

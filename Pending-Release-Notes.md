@@ -42,12 +42,11 @@ This update also includes fixes for:
 - CIS SQL Server 2019 v1.2.0 removal of non ascii character from title.
 
 ## Bug Fixes
-- Better handle mismatch of controls and empty key in compliance report
-- Limitation of data collector to process blank or duplicate values
+- Better handle mismatch of controls and empty key in compliance report ([#7379](https://github.com/chef/automate/pull/7379))
 - Reduced failure possibility of data-collector API by ensuring that token is added to member policy
-- Improved search capability on client run reports to support node name search with "."
-- Fixed a bug related to using AWS S3 bucket access and secret key while deploying HA on AWS infrastructure 
-- Fixed a bug related to Restore of Automate HA for Non-S3 Backup object store.
+- Improved search capability on client run reports to support node name search with "." ([#7437](https://github.com/chef/automate/pull/7437))
+- Fixed a bug related to using AWS S3 bucket access and secret key while deploying HA on AWS infrastructure ([#7453](https://github.com/chef/automate/pull/7453))
+- Fixed a bug related to Restore of Automate HA for Non-S3 Backup object store. ([#7446](https://github.com/chef/automate/pull/7446))
 
 ## Maintenance
 -
@@ -59,7 +58,7 @@ This update also includes fixes for:
 
 ### Security Improvements
 (examples: new security configurations)
-- Content security policy headers (CSP headers) are added to Automate APIs
+- Content security policy headers (CSP headers) are added to Automate APIs ([#7458](https://github.com/chef/automate/pull/7458))
 ### Security Updates
 (examples: dependency updates, CVE fixes)
 -

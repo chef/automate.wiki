@@ -30,8 +30,17 @@ Click [here](https://docs.chef.io/automate/major_upgrade_4.x/) to know more.
 - Improved Automate HA troubleshooting document ([#7571](https://github.com/chef/automate/pull/7571))
 
 ## Compliance Profile Updates
-- Compliance profiles are updated to version 1.11.1/20221116081924, which includes the new and improved profiles for:
-
+Compliance profiles are updated to version 1.11.1/20221202074320, which includes the new and improved profiles for:
+* Rocky Linux 8 v1.1.0
+* Oracle Linux 8 v2.0.0
+* Alma Linux 8 v2.2.0
+* Microsoft Sharepoint v1.1.0
+* STIG RHEL 7 v3r8
+* CIS Windows Server 2019 v1.3.0
+* STIG Windows Server 2019 v2r2
+* CIS RHEL 8 v2.2.0 control5.3.16 fix
+* CIS GKE v1.2.0
+* CIS Windows 2016 v1.4.0
 
 ## Bug Fixes
 - Fix Automate HA Back end node upgrade failure ([#7566](https://github.com/chef/automate/pull/7566))

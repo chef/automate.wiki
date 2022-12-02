@@ -30,7 +30,8 @@ Click [here](https://docs.chef.io/automate/major_upgrade_4.x/) to know more.
 - Improved Automate HA troubleshooting document ([#7571](https://github.com/chef/automate/pull/7571))
 
 ## Compliance Profile Updates
-- 
+- Compliance profiles are updated to version 1.11.1/20221116081924, which includes the new and improved profiles for:
+
 
 ## Bug Fixes
 - Fix Automate HA Back end node upgrade failure ([#7566](https://github.com/chef/automate/pull/7566))

@@ -22,7 +22,6 @@ Click [here](https://docs.chef.io/automate/major_upgrade_4.x/) to know more.
 - Ability to view configs of all the nodes from Bastion host of Automate HA ([#7570](https://github.com/chef/automate/pull/7570))
 - Ability to add and delete an Automate node using Automate CLI of Automate HA ([#7563](https://github.com/chef/automate/pull/7563))
 
-
 ## Improvements
 - Refactor the document for Backup and Restore of Automate HA ([#7433](https://github.com/chef/automate/pull/7433))
 - Improved the On-Prem deployment document of Automate HA ([#7493](https://github.com/chef/automate/pull/7493))
@@ -36,6 +35,8 @@ Click [here](https://docs.chef.io/automate/major_upgrade_4.x/) to know more.
 ## Bug Fixes
 - Fix Automate HA Back end node upgrade failure ([#7566](https://github.com/chef/automate/pull/7566))
 - Fix Automate OpenSearch shard count ([#7564](https://github.com/chef/automate/pull/7564))
+- Fix error while fetching *gather-logs* data from faulty/inactive node ([#7525](https://github.com/chef/automate/pull/7525))
+
 ## Maintenance
 -
 

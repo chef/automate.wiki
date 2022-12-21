@@ -28,7 +28,7 @@ Click [here](https://docs.chef.io/automate/major_upgrade_4.x/) to know more.
 - Updated *knife-ec-backup* to version 3.0.1 ([#7505](https://github.com/chef/automate/pull/7505))
 - Backup config toml file of Automate HA on upgrade ([#7573](https://github.com/chef/automate/pull/7573))
 - Improved Automate HA troubleshooting document ([#7571](https://github.com/chef/automate/pull/7571))
-- Updated Chef Automate Incident Creation app and Chef Automate Integration App to support ServiceNow Rome and Tokyo platforms
+- Updated Chef Automate Incident Creation app and Chef Automate Integration App to support ServiceNow San Diego and Tokyo platforms
 
 ## Compliance Profile Updates
 Compliance profiles are updated to version 1.11.1/20221202074320, which includes the new and improved profiles for:

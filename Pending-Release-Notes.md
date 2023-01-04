@@ -29,6 +29,7 @@ Click [here](https://docs.chef.io/automate/major_upgrade_4.x/) to know more.
 - Backup config toml file of Automate HA on upgrade ([#7573](https://github.com/chef/automate/pull/7573))
 - Improved Automate HA troubleshooting document ([#7571](https://github.com/chef/automate/pull/7571))
 - Updated Chef Automate Incident Creation app and Chef Automate Integration App to support ServiceNow San Diego and Tokyo platforms
+- Improved Backup deletion command to validate backup id before operation ([#7641](https://github.com/chef/automate/pull/7641))
 
 ## Compliance Profile Updates
 Compliance profiles are updated to version 1.11.1/20221202074320, which includes the new and improved profiles for:
@@ -49,7 +50,8 @@ Compliance profiles are updated to version 1.11.1/20221202074320, which includes
 - Fix error while fetching *gather-logs* data from faulty/inactive node ([#7525](https://github.com/chef/automate/pull/7525))
 
 ## Maintenance
--
+- Updated OpenSearch version to 1.3.6
+- Updated OpenJDK version to 11.0.17+8
 
 ## Backward Incompatibilities
 -
@@ -75,9 +77,10 @@ This release uses:
 
 This release uses:
 - Postgres: 13.5
-- OpenSearch: 1.2.4
+- OpenSearch: 1.3.6
 - Nginx: 1.21.3
 - Haproxy: 2.2.18
+- Dex: 2.27.0
 
 ## Supported External Chef Products
 
@@ -86,6 +89,13 @@ This release supports the following external chef products:
 - Chef Inspec version: 4.3.2+
 - Chef Infra Client: 17.0.242+
 - Chef Habitat: 0.81+
+
+## Supported Framework Versions
+
+This release is built on the following framework versions:
+- GoLang: 1.15  
+- OpenJDK: 11.0.17+8  
+- Angular: 11.2.6  
 
 View the [package manifest](https://packages.chef.io/manifests/current/automate/latest_semver.json) for the latest release.
 

@@ -12,7 +12,7 @@ Chef lets you choose your **upgrade journey** based on your current version of C
 Click [here](https://docs.chef.io/automate/major_upgrade_4.x/) to know more.
 
 ## New Features
-- Ability to patch Automate config from Bastion host of Automate HA ([#7470](https://github.com/chef/automate/pull/7470)) 
+- Ability to patch configurations from Bastion host of Automate HA ([#7470](https://github.com/chef/automate/pull/7470)) 
 - Enhance Compliance Reporting APIs based on date range instead of a single date. Refer to the document https://docs.chef.io/automate/enhanced_compliance_report ([#7498](https://github.com/chef/automate/pull/7498))
 - Added new Automate CLI command to uninstall Automate HA services from the nodes in On-Prem deployment of Automate HA ([#7481](https://github.com/chef/automate/pull/7481), [#7519](https://github.com/chef/automate/pull/7519))
 - Support for AWS-managed database services for On-Prem deployment of Automate HA ([#7492](https://github.com/chef/automate/pull/7492))

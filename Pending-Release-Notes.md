@@ -56,15 +56,18 @@ Compliance profiles are updated to version 1.11.1/20221202074320, which includes
 ### Security Updates  
 
 Updated OpenSearch version to 1.3.6 which fixes the following vulnerabilities:
-- CVE-2022-22971: Spring Framework DoS with STOMP over WebSocket.  
+- CVE-2022-22971 
+- CVE-2022-35980
 
 Updated OpenJDK version to 11.0.17+8 which fixes the following vulnerabilities:
-- CVE-2022-21619: Improper handling of long NTLM client hostnames.
-- CVE-2022-21626: Excessive memory allocation in X.509 certificate parsing.
-- CVE-2022-21624: Insufficient randomization of JNDI DNS port numbers.
-- CVE-2022-21628: HttpServer no connection count limit.
-- CVE-2022-39399: Missing SNI caching in HTTP/2.
-- CVE-2022-21618: Improper MultiByte conversion can lead to buffer overflow.
+- CVE-2022-21619
+- CVE-2022-21626
+- CVE-2022-21624
+- CVE-2022-21628
+- CVE-2022-39399
+- CVE-2022-21618
+- CVE-2022-34169
+- CVE-2022-21541
 
 ## Chef Packaged Product Versions
 

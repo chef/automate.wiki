@@ -44,6 +44,7 @@ Compliance profiles are updated to version 1.11.1/20221202074320, which includes
 * CIS RHEL 8 v2.2.0 control5.3.16 fix
 * CIS GKE v1.2.0
 * CIS Windows 2016 v1.4.0
+* CIS Azure Fundamental v1.0.0
 
 ## Bug Fixes
 - Fix for Automate HA (v4.3.0) Backend node upgrade failure ([#7566](https://github.com/chef/automate/pull/7566))

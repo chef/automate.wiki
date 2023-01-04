@@ -53,18 +53,6 @@ Compliance profiles are updated to version 1.11.1/20221202074320, which includes
 - Updated OpenSearch version to 1.3.6
 - Updated OpenJDK version to 11.0.17+8
 
-## Backward Incompatibilities
--
-
-## Security
-
-### Security Improvements
-(examples: new security configurations)
--
-### Security Updates
-(examples: dependency updates, CVE fixes)
--
-
 ## Chef Packaged Product Versions
 
 This release uses:

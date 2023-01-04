@@ -30,6 +30,7 @@ Click [here](https://docs.chef.io/automate/major_upgrade_4.x/) to know more.
 - Updated Chef Automate Incident Creation app and Chef Automate Integration App to support ServiceNow San Diego and Tokyo versions
 - Improved Backup deletion command to validate backup id before operation ([#7641](https://github.com/chef/automate/pull/7641))
 - Increased the default value of max shards to 2500([#7564](https://github.com/chef/automate/pull/7564))
+- More configurations for Chef Server are now patchable when deployed with Automate and Automate HA. Refer the document for the complete list https://docs.chef.io/automate/chef_infra_in_chef_automate/ ([#7572](https://github.com/chef/automate/pull/7572))
 
 ## Compliance Profile Updates
 Compliance profiles are updated to version 1.11.1/20221202074320, which includes the new and improved profiles for:
@@ -49,8 +50,21 @@ Compliance profiles are updated to version 1.11.1/20221202074320, which includes
 - Fix for errors while fetching *gather-logs* data from faulty/inactive node ([#7525](https://github.com/chef/automate/pull/7525))
 
 ## Maintenance
-- Updated OpenSearch version to 1.3.6
-- Updated OpenJDK version to 11.0.17+8
+
+## Security
+
+### Security Updates  
+
+Updated OpenSearch version to 1.3.6 which fixes the following vulnerabilities:
+- CVE-2022-22971: Spring Framework DoS with STOMP over WebSocket.  
+
+Updated OpenJDK version to 11.0.17+8 which fixes the following vulnerabilities:
+- CVE-2022-21619: Improper handling of long NTLM client hostnames.
+- CVE-2022-21626: Excessive memory allocation in X.509 certificate parsing.
+- CVE-2022-21624: Insufficient randomization of JNDI DNS port numbers.
+- CVE-2022-21628: HttpServer no connection count limit.
+- CVE-2022-39399: Missing SNI caching in HTTP/2.
+- CVE-2022-21618: Improper MultiByte conversion can lead to buffer overflow.
 
 ## Chef Packaged Product Versions
 

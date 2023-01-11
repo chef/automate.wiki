@@ -19,7 +19,7 @@ See the [Chef Automate 4.x upgrade documentation](https://docs.chef.io/automate/
 - Ability to notify users triggering file system backup from AWS Managed DB. ([#7650](https://github.com/chef/automate/pull/7650))
 - Abaility to avoid configuration of EBS volumes for backend nodes in Automate HA deployment with AWS Managed DB. ([#7652](https://github.com/chef/automate/pull/7652))
 - Improved the console notification while deleting more than allowed nodes from Automate HA deployed environment. ([#7657](https://github.com/chef/automate/pull/7657))
-- Chef Server updated to version 15.4.0. This version of Infra Server supports Infra Client 16.x. ([#7645](https://github.com/chef/automate/pull/7645))
+- Chef Server updated to version 15.4.0. This version of Infra Server supports Infra Client 15.x. ([#7645](https://github.com/chef/automate/pull/7645))
 
 ## Bug Fixes
 - Fix for error encountered while fetching cookbooks for Chef Infra Server configured with policyfiles. ([#7624](https://github.com/chef/automate/pull/7624))

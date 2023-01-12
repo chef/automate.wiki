@@ -15,11 +15,12 @@ See the [Chef Automate 4.x upgrade documentation](https://docs.chef.io/automate/
 - Ability to add new frontend and backend nodes for AWS deployment of Automate HA. ([#7616](https://github.com/chef/automate/pull/7616))
 
 ## Improvements
-- Ability to notify users for config show of AWS-managed DB in Automate HA. ([#7644](https://github.com/chef/automate/pull/7644))
-- Ability to notify users triggering file system backup from AWS Managed DB. ([#7650](https://github.com/chef/automate/pull/7650))
+- Improved CLI message for config show command in AWS-managed DB in Automate HA. ([#7644](https://github.com/chef/automate/pull/7644))
+- Improved CLI message while triggering file system backup from AWS Managed DB. ([#7650](https://github.com/chef/automate/pull/7650))
 - Ability to avoid configuration of EBS volumes for backend nodes in Automate HA deployment with AWS Managed DB. ([#7652](https://github.com/chef/automate/pull/7652))
 - Improved the console notification while deleting more than allowed nodes from Automate HA deployed environment. ([#7657](https://github.com/chef/automate/pull/7657))
 - Chef Server updated to version 15.4.0. This version of Infra Server supports Infra Client 15.x and later versions. ([#7645](https://github.com/chef/automate/pull/7645))
+- Root CA is now optional in config during deployment of Automate HA ([#7654](https://github.com/chef/automate/pull/7654))
 
 ## Bug Fixes
 - Fix for error encountered while fetching cookbooks for Chef Infra Server configured with policy files. ([#7624](https://github.com/chef/automate/pull/7624))

@@ -15,25 +15,25 @@ See the [Chef Automate 4.x upgrade documentation](https://docs.chef.io/automate/
 - Ability to set configuration from Bastion host of Automate HA ([#7670](https://github.com/chef/automate/pull/7670)) 
 - Ability to add nodes in AWS deployed Automate HA cluster ([#7683](https://github.com/chef/automate/pull/7683))  
 - Added document to upgrade AMI for AWS deployment of Automate HA ([#7680](https://github.com/chef/automate/pull/7680))  
-- Added document to upgrade inplace of A2HA to Automate HA ([#7685](https://github.com/chef/automate/pull/7685), [#7701](https://github.com/chef/automate/pull/7701))  
+- Added document to upgrade in-place of A2HA to Automate HA ([#7685](https://github.com/chef/automate/pull/7685), [#7701](https://github.com/chef/automate/pull/7701))  
 
 ## Improvements
-- Rotate certificate command can fetch certificates with read only access for root users ([#7678](https://github.com/chef/automate/pull/7678))  
+- Rotate certificate command can fetch certificates with read-only access for root users ([#7678](https://github.com/chef/automate/pull/7678))  
 - Improved documentation for Automate HA ([#7661](https://github.com/chef/automate/pull/7661))  
-- Improved CLI documentation to seggregate Automate HA and Standalone commands ([#7669](https://github.com/chef/automate/pull/7669))  
+- Improved CLI documentation to segregate Automate HA and Standalone commands ([#7669](https://github.com/chef/automate/pull/7669))  
 - Improved Automate configuration for S3 bucket in Automate HA ([#7681](https://github.com/chef/automate/pull/7681))  
 - Improved API documentation by adding different Status codes returned by the APIs ([#7693](https://github.com/chef/automate/pull/7693))   
 - Improved Service Now Integration and Incident App documentation to add compatible Service Now versions ([#7694](https://github.com/chef/automate/pull/7694))  
 - Improved documentation to create VPC for AWS deployment of Automate HA ([#7699](https://github.com/chef/automate/pull/7699))  
 
 ## Compliance Profile Updates
-- Compliance profiles are updated to version 1.0.0/20230207130355, which includes the new and improved profiles for:
-> CIS Oracle Linux 8 v2.0.0  
+Compliance profiles are updated to version 1.0.0/20230207130355, which includes the new and improved profiles for:
+- CIS Oracle Linux 8 v2.0.0  
 
 ## Bug Fixes
-- Fixes to handle symbolic links while running automate cleanup command in Automate HA ([#7679](https://github.com/chef/automate/pull/7679))
-- Fixes to restore Automate HA cluster even when a front end node is unhealthy ([#7688](https://github.com/chef/automate/pull/7688))
-- Fixed to optimise compliance report ingestion into OpenSearch ([#7704](https://github.com/chef/automate/pull/7704))  
+- Fixes to handling symbolic links while running the `automate cleanup` command in Automate HA ([#7679](https://github.com/chef/automate/pull/7679))
+- Fixes to restore Automate HA cluster even when a front-end node is unhealthy ([#7688](https://github.com/chef/automate/pull/7688))
+- Fixed to optimize compliance report ingestion into OpenSearch ([#7704](https://github.com/chef/automate/pull/7704))  
 
 ## Maintenance
 -

@@ -12,49 +12,43 @@ Chef lets you choose your **upgrade journey** based on your current version of C
 See the [Chef Automate 4.x upgrade documentation](https://docs.chef.io/automate/major_upgrade_4.x/) for more information. 
 
 ## New Features
-- Ability to set configuration from Bastion host of Automate HA ([#7670](https://github.com/chef/automate/pull/7670)) 
-- Ability to add nodes in AWS deployed Automate HA cluster ([#7683](https://github.com/chef/automate/pull/7683))  
-- Added document to upgrade AMI for AWS deployment of Automate HA ([#7680](https://github.com/chef/automate/pull/7680))  
-- Added document to upgrade in-place of A2HA to Automate HA ([#7685](https://github.com/chef/automate/pull/7685), [#7701](https://github.com/chef/automate/pull/7701))  
+
+- You can now set the configuration for a deployment from Automate HA bastion node using the `chef-automate config set` command. ([#7670](https://github.com/chef/automate/pull/7670))
+- You can now add nodes in an AWS-deployed Automate HA cluster ([#7683](https://github.com/chef/automate/pull/7683))  
 
 ## Improvements
-- Rotate certificate command can fetch certificates with read-only access for root users ([#7678](https://github.com/chef/automate/pull/7678))  
-- Improved documentation for Automate HA ([#7661](https://github.com/chef/automate/pull/7661))  
-- Improved CLI documentation to segregate Automate HA and Standalone commands ([#7669](https://github.com/chef/automate/pull/7669))  
-- Improved Automate configuration for S3 bucket in Automate HA ([#7681](https://github.com/chef/automate/pull/7681))  
-- Improved API documentation by adding different Status codes returned by the APIs ([#7693](https://github.com/chef/automate/pull/7693))   
-- Improved Service Now Integration and Incident App documentation to add compatible Service Now versions ([#7694](https://github.com/chef/automate/pull/7694))  
-- Improved documentation to create VPC for AWS deployment of Automate HA ([#7699](https://github.com/chef/automate/pull/7699))  
+
+- You can now fetch and apply certificates from a root or local location with read-only access. ([#7678](https://github.com/chef/automate/pull/7678))  
+- You can now use an existing AWS S3 bucket when configuring AWS deployment of Chef Automate. ([#7681](https://github.com/chef/automate/pull/7681))  
+
 
 ## Compliance Profile Updates
+
 Compliance profiles are updated to version 1.0.0/20230207130355, which includes the new and improved profiles for:
 - CIS Oracle Linux 8 v2.0.0  
 
 ## Bug Fixes
-- Fixes to handling symbolic links while running the `automate cleanup` command in Automate HA ([#7679](https://github.com/chef/automate/pull/7679))
-- Fixes to restore Automate HA cluster even when a front-end node is unhealthy ([#7688](https://github.com/chef/automate/pull/7688))
-- Fixed to optimize compliance report ingestion into OpenSearch ([#7704](https://github.com/chef/automate/pull/7704))  
 
-## Maintenance
--
-
-## Backward Incompatibilities
--
+- Fixed the handling of symbolic links while running the `automate cleanup` command in Automate HA. ([#7679](https://github.com/chef/automate/pull/7679))
+- Fixed the `chef-automate backup restore` command so it will restore a Chef Automate backup even when a front-end node is unhealthy. ([#7688](https://github.com/chef/automate/pull/7688))
+- Fixed a bug where OpenSearch was consuming a lot of memory when ingesting compliance report data. ([#7704](https://github.com/chef/automate/pull/7704))
 
 ## Security
 
 ### Security Improvements
-(examples: new security configurations)
-- Changes are made to fix CWE-409 vulnerability ([#7676](https://github.com/chef/automate/pull/7676))  
+
+- Changes are made to fix CWE-409 vulnerability ([#7676](https://github.com/chef/automate/pull/7676))
 
 ### Security Updates
-(examples: dependency updates, CVE fixes)
-- Updated OpenSearch to version 1.3.7 which fixes the following vulnerabilities:
-> CVE-2022-42889 
+
+Updated OpenSearch to version 1.3.7, which fixes the following vulnerabilities:
+
+- CVE-2022-42889
 
 ## Chef Packaged Product Versions
 
 This release uses:
+
 - Chef Habitat version: 1.6.521/20220603154827
 - Chef Habitat Builder version: 10078/20220929100217
 - Chef Infra Server version: 15.4.0/20230105061154
@@ -63,6 +57,7 @@ This release uses:
 ## Service Versions
 
 This release uses:
+
 - Postgres: 13.5
 - OpenSearch: 1.3.7
 - Nginx: 1.21.3
@@ -71,7 +66,8 @@ This release uses:
 
 ## Supported External Chef Products
 
-This release supports the following external chef products:
+This release supports the following external Chef products:
+
 - Chef Infra Server version: 14.0.58+
 - Chef Inspec version: 4.3.2+
 - Chef Infra Client: 17.0.242+

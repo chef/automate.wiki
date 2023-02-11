@@ -24,8 +24,9 @@ See the [Chef Automate 4.x upgrade documentation](https://docs.chef.io/automate/
 
 ## Compliance Profile Updates
 
-Compliance profiles are updated to version 1.0.0/20230207130355, which includes the new and improved profiles for:
+Compliance profiles are updated to version 1.0.0/20230209124416, which includes the new and improved profiles for:
 - CIS Oracle Linux 8 v2.0.0  
+- CIS RHEL 9 v1.0.0  
 
 ## Bug Fixes
 

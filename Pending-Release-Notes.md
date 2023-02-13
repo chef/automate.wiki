@@ -15,6 +15,8 @@ See the [Chef Automate 4.x upgrade documentation](https://docs.chef.io/automate/
 
 - You can now set the configuration for a deployment from Automate HA bastion node using the `chef-automate config set` command. ([#7670](https://github.com/chef/automate/pull/7670))
 - You can now add nodes in an AWS-deployed Automate HA cluster using `chef-automate node add` command. ([#7683](https://github.com/chef/automate/pull/7683))  
+- Added document to upgrade AMI for AWS deployment of Automate HA ([#7680](https://github.com/chef/automate/pull/7680))  
+- Added document to upgrade in-place of A2HA to Automate HA ([#7685](https://github.com/chef/automate/pull/7685), [#7701](https://github.com/chef/automate/pull/7701)) 
 
 ## Improvements
 
@@ -23,9 +25,7 @@ See the [Chef Automate 4.x upgrade documentation](https://docs.chef.io/automate/
 - Improved CLI documentation to segregate Automate HA and Standalone commands ([#7669](https://github.com/chef/automate/pull/7669))
 - Improved API documentation by adding different Status codes returned by the APIs ([#7693](https://github.com/chef/automate/pull/7693))
 - Improved Service Now Integration and Incident App documentation to add compatible Service Now versions ([#7694](https://github.com/chef/automate/pull/7694))
-- Improved documentation to Upgrade AMI for AWS Deployment ([#7680](https://github.com/chef/automate/pull/7680))
 - Improved documentation to create VPC for AWS deployment of Automate HA ([#7699](https://github.com/chef/automate/pull/7699))
-
 
 ## Compliance Profile Updates
 

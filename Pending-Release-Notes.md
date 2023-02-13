@@ -14,7 +14,7 @@ See the [Chef Automate 4.x upgrade documentation](https://docs.chef.io/automate/
 ## New Features
 
 - You can now set the configuration for a deployment from Automate HA bastion node using the `chef-automate config set` command. ([#7670](https://github.com/chef/automate/pull/7670))
-- You can now add nodes in an AWS-deployed Automate HA cluster ([#7683](https://github.com/chef/automate/pull/7683))  
+- You can now add nodes in an AWS-deployed Automate HA cluster using `chef-automate node add` command. ([#7683](https://github.com/chef/automate/pull/7683))  
 
 ## Improvements
 
@@ -30,7 +30,7 @@ Compliance profiles are updated to version 1.0.0/20230209124416, which includes 
 
 ## Bug Fixes
 
-- Fixed the handling of symbolic links while running the `automate cleanup` command in Automate HA. ([#7679](https://github.com/chef/automate/pull/7679))
+- The `chef-automate cleanup` command now removes the content of the directory `/hab` even if it is a symbolic link in Automate HA. ([#7679](https://github.com/chef/automate/pull/7679))
 - Fixed the `chef-automate backup restore` command so it will restore a Chef Automate backup even when a front-end node is unhealthy. ([#7688](https://github.com/chef/automate/pull/7688))
 - Fixed a bug where OpenSearch was consuming a lot of memory when ingesting compliance report data. ([#7704](https://github.com/chef/automate/pull/7704))
 

@@ -20,6 +20,10 @@ See the [Chef Automate 4.x upgrade documentation](https://docs.chef.io/automate/
 
 - You can now fetch and apply certificates from a root or local location with read-only access. ([#7678](https://github.com/chef/automate/pull/7678))  
 - You can now use an existing AWS S3 bucket when configuring AWS deployment of Chef Automate. ([#7681](https://github.com/chef/automate/pull/7681))  
+- Improved CLI documentation to segregate Automate HA and Standalone commands ([#7669](https://github.com/chef/automate/pull/7669))
+- Improved API documentation by adding different Status codes returned by the APIs ([#7693](https://github.com/chef/automate/pull/7693))
+- Improved Service Now Integration and Incident App documentation to add compatible Service Now versions ([#7694](https://github.com/chef/automate/pull/7694))
+- Improved documentation to create VPC for AWS deployment of Automate HA ([#7699](https://github.com/chef/automate/pull/7699))
 
 
 ## Compliance Profile Updates

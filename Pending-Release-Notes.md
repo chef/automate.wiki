@@ -12,7 +12,7 @@ Chef lets you choose your **upgrade journey** based on your current version of C
 See the [Chef Automate 4.x upgrade documentation](https://docs.chef.io/automate/major_upgrade_4.x/) for more information. 
 
 ## New Features
-- You can now get the status of all the nodes in Automate HA cluster using `chef-automate status summary` command from Automate HA Bastion host. ([#7776](https://github.com/che
+- You can now get the status of all the nodes in Automate HA cluster using `chef-automate status summary` command from Automate HA Bastion host. ([#7776](https://github.com/chef/automate/pull/7776))
 - You can now run `chef-automate start` from the Bastion host of Automate HA. ([#7808](https://github.com/chef/automate/pull/7808))
 - Automate deployed Chef Infra Server now supports S3 as cookbook storage. ([#7796](https://github.com/chef/automate/pull/7796))
 - Adding Nginx API endpoint to expose Nginx metrics for Automate. ([#7846](https://github.com/chef/automate/pull/7846))

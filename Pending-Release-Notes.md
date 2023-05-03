@@ -38,7 +38,10 @@ See the [Chef Automate 4.x upgrade documentation](https://docs.chef.io/automate/
 
 ## Compliance Profile Updates  
 - Compliance profiles are updated to version 1.0.0/20230414090134, which includes the new and improved profiles for:  
-- 
+> CIS Oracle MySQL Community Server 5.7 v2.0.0  
+> CIS Azure Foundation v1.5.0  
+> CIS IBM AIX 7.1 v2.0.0  
+> CIS RHEL 8 v2.0.0  
 
 ## Bug Fixes
 - Fixed the bug to display Node Error log data for failed nodes in the client runs report. ([#7705](https://github.com/chef/automate/pull/7705))

@@ -37,7 +37,8 @@ See the [Chef Automate 4.x upgrade documentation](https://docs.chef.io/automate/
 
 
 ## Compliance Profile Updates  
-- Compliance profiles are updated to version 1.0.0/20230414090134, which includes the new and improved profiles for:  
+  
+Compliance profiles are updated to version 1.0.0/20230414090134, which includes the new and improved profiles for:  
 > CIS Oracle MySQL Community Server 5.7 v2.0.0  
 > CIS Azure Foundation v1.5.0  
 > CIS IBM AIX 7.1 v2.0.0  

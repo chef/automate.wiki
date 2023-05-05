@@ -35,15 +35,6 @@ See the [Chef Automate 4.x upgrade documentation](https://docs.chef.io/automate/
 - Modified the `default_max_size` config for maximum request size to 4MB for Automate shipped Chef Server. ([#7783](https://github.com/chef/automate/pull/7783))
 - Added `ssh_group_name` in the Automate HA deployment configuration to pass the customized ssh user group. ([#7819](https://github.com/chef/automate/pull/7819))
 
-
-## Compliance Profile Updates  
-  
-Compliance profiles are updated to version 1.0.0/20230414090134, which includes the new and improved profiles for:  
-> CIS Oracle MySQL Community Server 5.7 v2.0.0  
-> CIS Azure Foundation v1.5.0  
-> CIS IBM AIX 7.1 v2.0.0  
-> CIS RHEL 8 v2.0.0  
-
 ## Bug Fixes
 - Fixed the bug to display Node Error log data for failed nodes in the client runs the report. ([#7705](https://github.com/chef/automate/pull/7705))
 - Fixed the bug causing Automate to download zero-byte reports on the export of compliance and client-run reports for many nodes. ([#7707](https://github.com/chef/automate/pull/7707), [#7710](https://github.com/chef/automate/pull/7710))
@@ -63,17 +54,22 @@ Compliance profiles are updated to version 1.0.0/20230414090134, which includes 
 - Fixed the bug causing errors while adding nodes in the Automate HA cluster deployed in AWS. ([#7838](https://github.com/chef/automate/pull/7838))
 - Fixed the bug to stop updating the admin password on an update of frontend nodes of Automate HA cluster ([#7851](https://github.com/chef/automate/pull/7851))
 
+## Compliance Profile Updates  
+  
+Compliance profiles are updated to version 1.0.0/20230414090134, which includes the new and improved profiles for:  
+> CIS Oracle MySQL Community Server 5.7 v2.0.0  
+> CIS Azure Foundation v1.5.0  
+> CIS IBM AIX 7.1 v2.0.0  
+> CIS RHEL 8 v2.0.0  
+
 ## Maintenance
 - Updated Elixir version to 1.14.0 for notification service. ([#7784](https://github.com/chef/automate/pull/7784))
-
-## Backward Incompatibilities
--
 
 ## Security
 
 ### Security Improvements
 (examples: new security configurations)
--
+
 ### Security Updates
 (examples: dependency updates, CVE fixes)
 - Updated node package minimist to version 1.2.7 which fixes [CWE-1321](https://cwe.mitre.org/data/definitions/1321.html)

@@ -67,11 +67,7 @@ Compliance profiles are updated to version 1.0.0/20230414090134, which includes 
 
 ## Security
 
-### Security Improvements
-(examples: new security configurations)
-
 ### Security Updates
-(examples: dependency updates, CVE fixes)
 - Updated node package minimist to version 1.2.7 which fixes [CWE-1321](https://cwe.mitre.org/data/definitions/1321.html)
 - Updated node package karma to version 1.2.7 which fixes [CVE-2022-2421](https://nvd.nist.gov/vuln/detail/CVE-2022-2421)
 - Updated node package jsprim to version 2.0.2 which fixes [CVE-2021-3918](https://nvd.nist.gov/vuln/detail/CVE-2021-3918)

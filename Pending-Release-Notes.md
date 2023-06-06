@@ -33,7 +33,8 @@ Please refer the [Golang 1.19 Release Notes](https://go.dev/doc/go1.19)
 
 ### Security Updates
 (examples: dependency updates, CVE fixes)
-- The update of Golang framework to 1.19.3 resolves the following CVE issues:
+
+The update of Golang framework to 1.19.3 resolves the following CVE issues:
 > CVE-2021-41772  
 > CVE-2021-41771  
 > CVE-2021-38297  

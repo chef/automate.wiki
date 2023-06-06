@@ -49,7 +49,31 @@ Please refer the [Golang 1.19 Release Notes](https://go.dev/doc/go1.19)
 -
 ### Security Updates
 (examples: dependency updates, CVE fixes)
--
+- The update of Golang framework to 1.19.3 resolves the following CVE issues:
+> CVE-2021-41772
+> CVE-2021-41771
+> CVE-2021-38297
+> CVE-2021-36221
+> CVE-2021-34558
+> CVE-2021-33198
+> CVE-2021-33197
+> CVE-2021-33196
+> CVE-2021-33195
+> CVE-2021-31525
+> CVE-2021-29923
+> CVE-2021-27919
+> CVE-2021-27918
+> CVE-2021-3114
+> CVE-2020-28851
+> CVE-2012-2666
+> CVE-2022-23806
+> CVE-2022-23772
+> CVE-2022-23773
+> CVE-2020-28367
+> CVE-2020-28366
+> CVE-2020-28362
+> CVE-2017-15041
+> CVE-2016-5386 
 
 ## Chef Packaged Product Versions
 

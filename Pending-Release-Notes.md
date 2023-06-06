@@ -18,6 +18,11 @@ The change in the Golang version will impact the custom certificates used for in
 
 Please refer to the [Update Non-SAN certificates for 4.7.x update documentation](https://docs.chef.io/automate/upgrade_san_certificates/) for more information.
 
+## Improvement
+
+- Updated Automate HA documentation to setup AWS OpenSearch and RDS clusters. ([#7898](https://github.com/chef/automate/pull/7898))
+- Added documentation to benchmark the impact of DataLifeCycle Settings on OpenSearch `max_shards_per_node` value. ([#7906](https://github.com/chef/automate/pull/7906)) 
+
 ## Bug Fixes
 - Fix the issue to allow upgrade of only frontend or backend nodes using `chef-automate upgrade` command in Automate HA. ([#7896](https://github.com/chef/automate/pull/7896), [#7926](https://github.com/chef/automate/pull/7926))
 - The run-list tab for a node with policy files is now loading without any error in Infra Server view. ([#7900](https://github.com/chef/automate/pull/7900))

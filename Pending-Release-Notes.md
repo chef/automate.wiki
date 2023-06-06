@@ -18,15 +18,6 @@ The change in the Golang version will impact the custom certificates used for in
 
 Please refer to the [Update Non-SAN certificates for 4.7.x update](https://docs.chef.io/automate/upgrade_san_certificates/) for more information.
 
-## New Features
--
-
-## Improvements
--
-
-## Compliance Profile Updates
--
-
 ## Bug Fixes
 - Fix the issue to allow upgrade of only frontend or backend nodes using `chef-automate upgrade` command in Automate HA. ([#7896](https://github.com/chef/automate/pull/7896), [#7926](https://github.com/chef/automate/pull/7926))
 - The run-list tab for a node with policy files is now loading without any error in Infra Server view. ([#7900](https://github.com/chef/automate/pull/7900))
@@ -38,15 +29,8 @@ Please refer to the [Update Non-SAN certificates for 4.7.x update](https://docs.
 - Automate is now built using Golang version 1.19.3. This version of Golang has multiple improvements and security updates.  
 Please refer the [Golang 1.19 Release Notes](https://go.dev/doc/go1.19)
 
-
-## Backward Incompatibilities
--
-
 ## Security
 
-### Security Improvements
-(examples: new security configurations)
--
 ### Security Updates
 (examples: dependency updates, CVE fixes)
 - The update of Golang framework to 1.19.3 resolves the following CVE issues:

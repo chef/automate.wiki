@@ -16,7 +16,7 @@ See the [Chef Automate 4.x upgrade documentation](https://docs.chef.io/automate/
 Automate has moved the product builds from Golang version 1.15 to 1.19 to keep the language features up to date.  
 The change in the Golang version will impact the custom certificates used for interaction with external systems. The common name field of X.509 certificates will no longer be considered the hostname when the Subject Alternative Name (SAN) is absent. 
 
-Please refer to the [Update Non-SAN certificates for 4.7.x update](https://docs.chef.io/automate/upgrade_san_certificates/) for more information.
+Please refer to [Update Non-SAN certificates for 4.7.x update](https://docs.chef.io/automate/upgrade_san_certificates/) for more information.
 
 ## Bug Fixes
 - Fix the issue to allow upgrade of only frontend or backend nodes using `chef-automate upgrade` command in Automate HA. ([#7896](https://github.com/chef/automate/pull/7896), [#7926](https://github.com/chef/automate/pull/7926))

@@ -26,7 +26,9 @@ See the [Chef Automate 4.x upgrade documentation](https://docs.chef.io/automate/
 - The versions of all the running services for a given or all nodes in Automate HA cluster can be monitored from Bastion host using `chef-automate version` command. ([#7970](https://github.com/chef/automate/pull/7970))
 - The es-sidecar service now honours the setting at the global backup configuration. ([#7976](https://github.com/chef/automate/pull/7976))
 - Ability to connect to external OpenSearch cluster using proxy ssl server. ([#7984](https://github.com/chef/automate/pull/7984))
-
+- The lag of PG follower nodes with respect to leader node in a PG cluster is now show in `chef-automate status` command. ([#8054](https://github.com/chef/automate/pull/8054))
+- The gather log command now captures logs from different locations in PG cluster. ([#8058](https://github.com/chef/automate/pull/8058))
+- The AWS deployment of Automate HA now allows to choose the private subnet. ([#8062](https://github.com/chef/automate/pull/8062))
 
 ## Compliance Profile Updates
 - Compliance profiles are updated to version 1.0.0/20230414090134, which includes the new and improved profiles for:
@@ -49,6 +51,10 @@ See the [Chef Automate 4.x upgrade documentation](https://docs.chef.io/automate/
 - Fix the issue which stops the configuration to be synced from bootstrap nodes when a new node is added to an Automate HA cluster. ([#7949](https://github.com/chef/automate/pull/7949))
 - Fix to display the correct status on running `chef-automate status summary` from Bastion host when Automate services are stopped in frontend nodes. ([#7968](https://github.com/chef/automate/pull/7968))
 - Chef Automate can be now provisioned using AMI images that uses IMDSv2. ([#7982](https://github.com/chef/automate/pull/7982))
+- Update the dex bundle to fix frequent disconnection with postgres database. ([#8007](https://github.com/chef/automate/pull/8007))
+- Automate HA Bastion host honours the IAM role attached and should not ask for AWS credentials from users. ([#8057](https://github.com/chef/automate/pull/8057))
+- Fix to remove nodes without impacting the other nodes in AWS environment deployed Automate HA cluster. ([#8070](https://github.com/chef/automate/pull/8070))
+
 
 
 ## Maintenance

@@ -20,7 +20,7 @@ See the [Chef Automate 4.x upgrade documentation](https://docs.chef.io/automate/
 - 
 
 ## Improvements
-- The rotated certificates are now preserved for addition/deletion/upgrade of nodes after rotating the certificates for individual nodes in Automate HA cluster. [#7945](https://github.com/chef/automate/pull/7945)
+- The rotated certificates are now preserved for addition/deletion/upgrade of nodes after rotating the certificates for individual nodes in Automate HA cluster. ([#7945](https://github.com/chef/automate/pull/7945))
 - The status of all the services on all the nodes of an Automate HA cluster can be monitored from Bastion using `chef-automate status` command. ([#7950](https://github.com/chef/automate/pull/7950))
 - An individual service running on frontend nodes of Automate HA cluster can be restarted from Bastion using `chef-automate restart-services` command. ([#7958](https://github.com/chef/automate/pull/7958))
 - The services in a given or all frontend nodes can be stopped from Bastion host using `chef-automate stop` command. ([#7966](https://github.com/chef/automate/pull/7966))

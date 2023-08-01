@@ -20,6 +20,13 @@ See the [Chef Automate 4.x upgrade documentation](https://docs.chef.io/automate/
 
 ## Improvements
 - The rotated certificates are now preserved for addition/deletion/upgrade of nodes after rotating the certificates for individual nodes in Automate HA cluster. [#7945](https://github.com/chef/automate/pull/7945)
+- The status of all the services on all the nodes of an Automate HA cluster can be monitored from Bastion using `chef-automate status` command. ([#7950](https://github.com/chef/automate/pull/7950))
+- An individual service running on frontend nodes of Automate HA cluster can be restarted from Bastion using `chef-automate restart-services` command. ([#7958](https://github.com/chef/automate/pull/7958))
+- The services in a given or all frontend nodes can be stopped from Bastion host using `chef-automate stop` command. ([#7966](https://github.com/chef/automate/pull/7966))
+- The versions of all the running services for a given or all nodes in Automate HA cluster can be monitored from Bastion host using `chef-automate version` command. ([#7970](https://github.com/chef/automate/pull/7970))
+- The es-sidecar service now honours the setting at the global backup configuration. ([#7976](https://github.com/chef/automate/pull/7976))
+- Ability to connect to external OpenSearch cluster using proxy ssl server. ([#7984](https://github.com/chef/automate/pull/7984))
+
 
 ## Compliance Profile Updates
 - Compliance profiles are updated to version 1.0.0/20230414090134, which includes the new and improved profiles for:
@@ -39,7 +46,10 @@ See the [Chef Automate 4.x upgrade documentation](https://docs.chef.io/automate/
 > CIS CentOS Linux 7 Benchmark v3.1.2 control 5.1.4 
  
 ## Bug Fixes
--
+- Fix the issue which stops the configuration to be synced from bootstrap nodes when a new node is added to an Automate HA cluster. ([#7949](https://github.com/chef/automate/pull/7949))
+- Fix to display the correct status on running `chef-automate status summary` from Bastion host when Automate services are stopped in frontend nodes. ([#7968](https://github.com/chef/automate/pull/7968))
+- Chef Automate can be now provisioned using AMI images that uses IMDSv2. ([#7982](https://github.com/chef/automate/pull/7982))
+
 
 ## Maintenance
 -

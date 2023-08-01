@@ -79,7 +79,7 @@ See the [Chef Automate 4.x upgrade documentation](https://docs.chef.io/automate/
 
 This release uses:
 - Chef Habitat version: 1.6.521/20220603154827
-- Chef Habitat Builder version: 10078/20220929100217
+- Chef Habitat Builder version: 9497/20221221224518
 - Chef Infra Server version: 15.4.0/20230105061154
 - Chef InSpec version: 4.56.22/20220517052126
 
@@ -89,7 +89,7 @@ This release uses:
 - Postgres: 13.5
 - OpenSearch: 1.3.7
 - Nginx: 1.21.3
-- Haproxy: 2.2.18
+- Haproxy: 2.2.29
 - Dex: 2.27.0
 
 ## Supported External Chef Products

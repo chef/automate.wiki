@@ -12,6 +12,7 @@ Chef lets you choose your **upgrade journey** based on your current version of C
 See the [Chef Automate 4.x upgrade documentation](https://docs.chef.io/automate/major_upgrade_4.x/) for more information. 
 
 ## New Features
+- Automate HA eases the process of setting up the cluster by introducing the `chef-automate verify` command which does a check of the configurations across the nodes in the cluster before deployment. The same command can be used as well as verify the cluster configurations after deployment for easy troubleshooting. This will make the deployment and maintenance of Automate HA cluster much easy and transparent. Refer to the detailed documentation here: https://docs.chef.io/automate/ha_verification_check/
 - The users in the Chef Server running in Automate can be authorised to login to Private Supermarket. Refer 
 [Supermarket Integration](https://docs.chef.io/automate/supermarket_integration_with_automate/) to get more details. ([#7909](https://github.com/chef/automate/pull/7909))
 - Automate HA eases the creation of initial configuration file by introducing a user driven configuration generator. [#7923](https://github.com/chef/automate/pull/7923)
@@ -29,6 +30,8 @@ See the [Chef Automate 4.x upgrade documentation](https://docs.chef.io/automate/
 - The lag of PG follower nodes with respect to leader node in a PG cluster is now show in `chef-automate status` command. ([#8054](https://github.com/chef/automate/pull/8054))
 - The gather log command now captures logs from different locations in PG cluster. ([#8058](https://github.com/chef/automate/pull/8058))
 - The AWS deployment of Automate HA now allows to choose the private subnet. ([#8062](https://github.com/chef/automate/pull/8062))
+- Improved documentation for all the configuration for frontend as well as backend nodes of Automate HA. Refer this section: https://docs.chef.io/automate/ha_config/ ([#8048](https://github.com/chef/automate/pull/8048))
+- The benchmark performance numbers are available for reference in Automate document. Refer https://docs.chef.io/automate/ha_performance_benchmarks/ ([#8051](https://github.com/chef/automate/pull/8051))
 
 ## Compliance Profile Updates
 - Compliance profiles are updated to version 1.0.0/20230414090134, which includes the new and improved profiles for:

@@ -12,14 +12,32 @@ Chef lets you choose your **upgrade journey** based on your current version of C
 See the [Chef Automate 4.x upgrade documentation](https://docs.chef.io/automate/major_upgrade_4.x/) for more information. 
 
 ## New Features
--
+- The users in the Chef Server running in Automate can be authorised to login to Private Supermarket. Refer 
+[Supermarket Integration](https://docs.chef.io/automate/supermarket_integration_with_automate/) to get more details. ([#7909](https://github.com/chef/automate/pull/7909))
+- Automate HA eases the creation of initial configuration file by introducing a user driven configuration generator. [#7923](https://github.com/chef/automate/pull/7923)
+- https://github.com/chef/automate/pull/7944 -- ???
+- 
 
 ## Improvements
--
+- The rotated certificates are now preserved for addition/deletion/upgrade of nodes after rotating the certificates for individual nodes in Automate HA cluster. [#7945](https://github.com/chef/automate/pull/7945)
 
 ## Compliance Profile Updates
--
+- Compliance profiles are updated to version 1.0.0/20230414090134, which includes the new and improved profiles for:
+> CIS Oracle MySQL Community Server 5.7 v2.0.0 (Audit)  
+> CIS IBM AIX 7.1 v2.1.0 (Audits)  
+> CIS RHEL 8 v2.0.0 (Audits)  
+> CIS Ubuntu 22.04 v1.0.0  
+> CIS Suse Linux Enterprise 12v3.1.0  
+> STIG Windows 11 v1r2  
 
+- This version also fixes bug for the following profiles:
+> CIS CentOS Linux 7 Benchmark v3.1.2 : UMASK wrong check issue(Control 5.5.5)  
+> CIS CentOS Linux 8 Benchmark v2.0.0 : handled false positive for sudo access controls  
+> CIS RHEL 8 Benchmark v2.0.0 : handled false positive for sudo access controls  
+> CIS RHEL 7 Benchmark v3.1.1 : handled false positive for sudo access controls  
+> CIS Windows 2019 v1.3.0 Bug fix for controls in 19 series  
+> CIS CentOS Linux 7 Benchmark v3.1.2 control 5.1.4 
+ 
 ## Bug Fixes
 -
 

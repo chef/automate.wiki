@@ -16,8 +16,6 @@ See the [Chef Automate 4.x upgrade documentation](https://docs.chef.io/automate/
 - The users in the Chef Server running in Automate can be authorised to login to Private Supermarket. Refer 
 [Supermarket Integration](https://docs.chef.io/automate/supermarket_integration_with_automate/) to get more details. ([#7909](https://github.com/chef/automate/pull/7909))
 - Automate HA eases the creation of initial configuration file by introducing a user driven configuration generator. [#7923](https://github.com/chef/automate/pull/7923)
-- https://github.com/chef/automate/pull/7944 -- ???
-- 
 
 ## Improvements
 - The rotated certificates are now preserved for addition/deletion/upgrade of nodes after rotating the certificates for individual nodes in Automate HA cluster. ([#7945](https://github.com/chef/automate/pull/7945))
@@ -25,6 +23,7 @@ See the [Chef Automate 4.x upgrade documentation](https://docs.chef.io/automate/
 - An individual service running on frontend nodes of Automate HA cluster can be restarted from Bastion using `chef-automate restart-services` command. ([#7958](https://github.com/chef/automate/pull/7958))
 - The services in a given or all frontend nodes can be stopped from Bastion host using `chef-automate stop` command. ([#7966](https://github.com/chef/automate/pull/7966))
 - The versions of all the running services for a given or all nodes in Automate HA cluster can be monitored from Bastion host using `chef-automate version` command. ([#7970](https://github.com/chef/automate/pull/7970))
+- The data related to chef-client runs and chef-server actions in Automate can be managed from Bastion host using `chef-automate infrastructure` command ([#7944](https://github.com/chef/automate/pull/7944))
 - The es-sidecar service now honours the setting at the global backup configuration. ([#7976](https://github.com/chef/automate/pull/7976))
 - Ability to connect to external OpenSearch cluster using proxy ssl server. ([#7984](https://github.com/chef/automate/pull/7984))
 - The lag of PG follower nodes with respect to leader node in a PG cluster is now show in `chef-automate status` command. ([#8054](https://github.com/chef/automate/pull/8054))

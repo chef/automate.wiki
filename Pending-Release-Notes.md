@@ -45,7 +45,20 @@ See the [Chef Automate 4.x upgrade documentation](https://docs.chef.io/automate/
 
 ### Security Updates
 (examples: dependency updates, CVE fixes)
-- Updated OpenJDK version to v11.0.20+8
+Updated OpenJDK version to v11.0.20+8 which fixes the following CVEs:
+* CVE-2023-22036
+* CVE-2023-22006
+* CVE-2023-22041
+* CVE-2023-22045
+* CVE-2023-22049
+* CVE-2023-21968
+* CVE-2023-21967
+* CVE-2023-21939
+* CVE-2023-21938
+* CVE-2023-21954
+* CVE-2023-21937
+* CVE-2023-21930
+* CVE-2023-25193
 
 ## Chef Packaged Product Versions
 
@@ -80,4 +93,16 @@ This release is built on the following framework versions:
 - Angular: 11.2.6
 
 View the [package manifest](https://packages.chef.io/manifests/current/automate/latest_semver.json) for the latest release.
+
+
+
+
+
+
+
+
+
+
+
+
 

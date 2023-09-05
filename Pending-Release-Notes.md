@@ -1,3 +1,8 @@
+## Announcement  
+We are delighted to announce that our continuous effort to improve installation and deployment experience of Automate HA has enabled the following features:  
+- Ability to generate deployment config in an interactive way
+- Perform verification checks before deployment
+- Control Automate HA cluster from single central bastion system
 
 ## Upgrade Journey
 

@@ -1,8 +1,9 @@
-## Announcement  
-We are delighted to announce that our continuous effort to improve installation and deployment experience of Automate HA has enabled the following features:  
+## Announcement
+
+We are delighted to announce that our continuous effort to improve the installation and deployment experience of Automate HA has enabled the following features:  
 - Ability to generate deployment config in an interactive way
 - Perform verification checks before deployment
-- Control Automate HA cluster from single central bastion system
+- Control Automate HA cluster from a single central bastion system
 
 ## Upgrade Journey
 
@@ -17,15 +18,16 @@ Chef lets you choose your **upgrade journey** based on your current version of C
 See the [Chef Automate 4.x upgrade documentation](https://docs.chef.io/automate/major_upgrade_4.x/) for more information. 
 
 ## Improvements
-- The ability to patch Chef Server FQDN and Root-CA in Automate HA from bastion. ([#8099](https://github.com/chef/automate/pull/8099))
-- The habitat package versions of the services running on front end nodes can be monitored using `chef-automate service-versions` command from bastion host in Automate HA. ([#8113](https://github.com/chef/automate/pull/8113))
-- The habitat services data reporting to Automate can be managed using `chef-automate applications` command from bastion host in Automate HA. ([#8114](https://github.com/chef/automate/pull/8114))
-- The internal root certificates of the Automate nodes can be managed using `chef-automate internal-ca` command from bastion host in Automate HA. ([#8115](https://github.com/chef/automate/pull/8115))
-- Improve `external-os-s3-bucket-access-check` verification check to add index delete permission to the s3 bucket, ([#8119](https://github.com/chef/automate/pull/8119)) 
+
+- The ability to patch Chef Server FQDN and Root-CA in Automate HA from Bastion. ([#8099](https://github.com/chef/automate/pull/8099))
+- The habitat package versions of the services running on front-end nodes can be monitored using the `chef-automate service-versions` command from the bastion host in Automate HA. ([#8113](https://github.com/chef/automate/pull/8113))
+- The habitat services data reporting to Automate can be managed using the `chef-automate applications` command from the bastion host in Automate HA. ([#8114](https://github.com/chef/automate/pull/8114))
+- The internal root certificates of the Automate nodes can be managed using the `chef-automate internal-ca` command from the bastion host in Automate HA. ([#8115](https://github.com/chef/automate/pull/8115))
+- Improve `external-os-s3-bucket-access-check` verification check to add index delete permission to the s3 bucket. ([#8119](https://github.com/chef/automate/pull/8119)) 
 - The config generator is improved to bring in bug fixes and more abilities. ([#8122](https://github.com/chef/automate/pull/8122))
 - The update and deployment process in Automate HA validates the configuration with the option to skip validation in case of failure. ([#8123](https://github.com/chef/automate/pull/8123))
 - The config `verify` command is now improved to enhance the checks. ([#8138](https://github.com/chef/automate/pull/8138), [#8139](https://github.com/chef/automate/pull/8139), [#8140](https://github.com/chef/automate/pull/8140), [#8144](https://github.com/chef/automate/pull/8144), [#8149](https://github.com/chef/automate/pull/8149))
-- More configurations available in standalone Chef Server are also available to be patched from Bastion host in Automate HA. Please refer to the [Chef Infra Configuration In Chef Automate](https://docs.chef.io/automate/chef_infra_in_chef_automate/) document. ([#8152](https://github.com/chef/automate/pull/8152), [#8160](https://github.com/chef/automate/pull/8160))
+- More configurations available in the standalone Chef Server are also available to be patched from the Bastion host in Automate HA. Please refer to the [Chef Infra Configuration In Chef Automate](https://docs.chef.io/automate/chef_infra_in_chef_automate/) document. ([#8152](https://github.com/chef/automate/pull/8152), [#8160](https://github.com/chef/automate/pull/8160))
 
 ## Compliance Profile Updates
 - Compliance profiles are updated to version 1.0.0/20230831114438, which includes the new and improved profiles for:  
@@ -33,8 +35,8 @@ See the [Chef Automate 4.x upgrade documentation](https://docs.chef.io/automate/
 
 ## Bug Fixes
 - Fixing issue to show Compliance Trend graph for more than 24 hours. ([#8106](https://github.com/chef/automate/pull/8106))
-- The patched token will now be used instead of regenerate a new token during update/add/delete nodes from Automate HA cluster. ([#8118](https://github.com/chef/automate/pull/8118))
-- Stop cleaning up of a2 workspace on running `cleanup` command from Bastion in Automate HA cluster. ([#8154](https://github.com/chef/automate/pull/8154))
+- The patched token will now be used instead of regenerating a new token during update/add/delete nodes from the Automate HA cluster. ([#8118](https://github.com/chef/automate/pull/8118))
+- Stop cleaning up of a2 workspace by running the `cleanup` command from Bastion in the Automate HA cluster. ([#8154](https://github.com/chef/automate/pull/8154))
 
 
 ## Security
@@ -93,16 +95,3 @@ This release is built on the following framework versions:
 - Angular: 11.2.6
 
 View the [package manifest](https://packages.chef.io/manifests/current/automate/latest_semver.json) for the latest release.
-
-
-
-
-
-
-
-
-
-
-
-
-

@@ -12,7 +12,7 @@ Chef lets you choose your **upgrade journey** based on your current version of C
 See the [Chef Automate 4.x upgrade documentation](https://docs.chef.io/automate/major_upgrade_4.x/) for more information. 
 
 ## New Features
-- You can configure GCS backup and configuration support from bastion host in Automate HA. We extend the capability to verification and config generator workflow during pre and post deployment of Automate HA. Please refer the documentation [HA backup storage for GCS](https://docs.chef.io/automate/ha_backup_restore_object_storage/#for-_gcs_) ([#8133](https://github.com/chef/automate/pull/8133), [#8211](https://github.com/chef/automate/pull/8211), [#8215](https://github.com/chef/automate/pull/8215))
+- You can configure GCS backup and configuration support from bastion host in Automate HA. We extend the capability to verification and config generator workflow during pre and post deployment of Automate HA. Please refer the documentation for [HA backup storage for GCS](https://docs.chef.io/automate/ha_backup_restore_object_storage/#for-_gcs_) ([#8133](https://github.com/chef/automate/pull/8133), [#8211](https://github.com/chef/automate/pull/8211), [#8215](https://github.com/chef/automate/pull/8215))
 
 ## Improvements
 -

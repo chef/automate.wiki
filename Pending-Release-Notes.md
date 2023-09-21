@@ -18,7 +18,9 @@ See the [Chef Automate 4.x upgrade documentation](https://docs.chef.io/automate/
 -
 
 ## Compliance Profile Updates
--
+- Compliance profiles are updated to version 1.0.0/20230905035531, which includes the new and improved profiles for:
+> CIS Oracle Solaris 11.4 v1.0.0  
+> CIS Windows Server 2019 Audits v2.0.0
 
 ## Bug Fixes
 -

@@ -12,34 +12,15 @@ Chef lets you choose your **upgrade journey** based on your current version of C
 See the [Chef Automate 4.x upgrade documentation](https://docs.chef.io/automate/major_upgrade_4.x/) for more information. 
 
 ## New Features
-- On-premise deployment of Automate HA with Chef Managed database can be done on infrastructure provisioned on Google Cloud Platform.
-- You can configure GCS backup and configuration support from bastion host in Automate HA. We extend the capability to verification and config generator workflow during pre and post deployment of Automate HA. Please refer the documentation for [HA backup storage for GCS](https://docs.chef.io/automate/ha_backup_restore_object_storage/#for-_gcs_) ([#8133](https://github.com/chef/automate/pull/8133), [#8211](https://github.com/chef/automate/pull/8211), [#8215](https://github.com/chef/automate/pull/8215))
 
-## Improvements
--
+- On-premise deployment of Automate HA with Chef Managed database can be done on infrastructure provisioned on the Google Cloud Platform.
+- You can configure GCS backup and configuration support from the bastion host in Automate HA. We extend the capability to verification and config generator workflow during pre and post deployment of Automate HA. Please refer the documentation for [HA backup storage for GCS](https://docs.chef.io/automate/ha_backup_restore_object_storage/#for-_gcs_) ([#8133](https://github.com/chef/automate/pull/8133), [#8211](https://github.com/chef/automate/pull/8211), [#8215](https://github.com/chef/automate/pull/8215))
 
 ## Compliance Profile Updates
+
 - Compliance profiles are updated to version 1.0.0/20230905035531, which includes the new and improved profiles for:
 > CIS Oracle Solaris 11.4 v1.0.0  
 > CIS Windows Server 2019 Audits v2.0.0
-
-## Bug Fixes
--
-
-## Maintenance
--
-
-## Backward Incompatibilities
--
-
-## Security
-
-### Security Improvements
-(examples: new security configurations)
--
-### Security Updates
-(examples: dependency updates, CVE fixes)
--
 
 ## Chef Packaged Product Versions
 

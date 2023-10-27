@@ -20,7 +20,10 @@ See the [Chef Automate 4.x upgrade documentation](https://docs.chef.io/automate/
 - `chef-automate status` and `chef-automate service-version` commands have the flag to accept habitat license. ([#8267](https://github.com/chef/automate/pull/8267))
 
 ## Compliance Profile Updates
--
+- Compliance profiles are updated to version 1.0.0/20231018131051, which includes the new and improved profiles for:
+> STIG Windows Server 2022 v1.2.0  
+> CIS Windows Server 2022 v2.0.0(Audits)  
+> CIS Windows Server 2016 v2.0.0(Audits)  
 
 ## Bug Fixes
 - Fixed bug to allow `verify` check to run on 5 nodes setup of Automate HA. ([#8251](https://github.com/chef/automate/pull/8251))

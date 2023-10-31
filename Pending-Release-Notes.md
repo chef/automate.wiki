@@ -21,7 +21,12 @@
 
 ### Security Updates
 
-- SECURITY UPDATE TEXT ADDED LATER
+- The Inspec commands like archive, json, check and exec are run in sandboxed and secured environment which will fix:  
+
+| ID | Category | Fixed Issue |  
+| ------ | ------ | ------ |  
+| CVE-2023-40050 | security | Run Inspec commands like archive, json, check and exec in Sandboxed and secured environment   |   
+
 - Updated Terraform to version 1.5.7 which fixes [CVE-2023-4782](https://nvd.nist.gov/vuln/detail/CVE-2023-4782)
 
 ## Chef Packaged Product Versions

@@ -39,11 +39,11 @@ See the [Chef Automate 4.x upgrade documentation](https://docs.chef.io/automate/
  
 **Private Chef Supermarket users using this version of Automate must refresh their logins and re-authenticate Supermarket with Chef Identity**
 - Updated Dex library to v2.35 to resolve:
+> CVE-2022-39222  
+- Updated Minio to fix:
 > CVE-2023-28433  
 > CVE-2023-28432  
-> CVE-2023-28434  
-- Updated Minio to fix:
-> CVE-2022-24785  
+> CVE-2023-28434    
 - Updated `moment.js` to v2.29.4 to resolve:
 > CVE-2022-31129  
 > CVE-2022-24785  

@@ -17,7 +17,7 @@ See the [Chef Automate 4.x upgrade documentation](https://docs.chef.io/automate/
 
 ## Improvements
 - Certificate rotation can now be done in all the Automate HA nodes using a single command ([#8261](https://github.com/chef/automate/pull/8261))
-- Automate HA does need to get Database lock while installing new front end nodes in newly added VMs/machines ([#8275](https://github.com/chef/automate/pull/8275))
+- Automate HA with this release will not need downtime to add new node to cluster ([#8275](https://github.com/chef/automate/pull/8275))
 - Automate HA pre-deployment verification check now has the check to verify if all the nodes have the same hab uid ([#8290](https://github.com/chef/automate/pull/8290))
 - Automate can show the Node Attributes in correct precedence in Infra Server View tab ([#8319](https://github.com/chef/automate/pull/8319))
 - To better understand product usage integrated with Pendo using a wrapper library ([#8299](https://github.com/chef/automate/pull/8299))

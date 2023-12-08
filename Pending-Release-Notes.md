@@ -12,18 +12,20 @@ Chef lets you choose your **upgrade journey** based on your current version of C
 See the [Chef Automate 4.x upgrade documentation](https://docs.chef.io/automate/major_upgrade_4.x/) for more information. 
 
 ## New Features
-- You now can rotate the passwords on OpenSearch in Automate. ([#8300](https://github.com/chef/automate/pull/8300))
+- You now can rotate the passwords on OpenSearch in Automate ([#8300](https://github.com/chef/automate/pull/8300))
+- Automate HA is supported on Red Hat Enterprise Linux 9 and Oracle Linux 9 operating systems ([#8310](https://github.com/chef/automate/pull/8310))
 
 ## Improvements
-- Certificate rotation can now be done in all the Automate HA nodes using a single command. ([#8261](https://github.com/chef/automate/pull/8261))
-- Automate HA does need to get Database lock while restarting services in non-bootstrap nodes. ([#8275](https://github.com/chef/automate/pull/8275))
-- Automate HA pre-deployment verification check now has the check to verify if all the nodes have the same hab uid. ([#8290](https://github.com/chef/automate/pull/8290))
-- Automate can show the Node Attributes in correct precedence in Infra Server View tab. ([#8319](https://github.com/chef/automate/pull/8319))
+- Certificate rotation can now be done in all the Automate HA nodes using a single command ([#8261](https://github.com/chef/automate/pull/8261))
+- Automate HA does need to get Database lock while restarting services in front end nodes of newly added VMs/machines ([#8275](https://github.com/chef/automate/pull/8275))
+- Automate HA pre-deployment verification check now has the check to verify if all the nodes have the same hab uid ([#8290](https://github.com/chef/automate/pull/8290))
+- Automate can show the Node Attributes in correct precedence in Infra Server View tab ([#8319](https://github.com/chef/automate/pull/8319))
+- To better understand product usage integrated with Pendo using a wrapper library ([#8299](https://github.com/chef/automate/pull/8299))
 
 ## Bug Fixes
-- Fixed bug which was causing pre-deployment verification checks to fail in Automate HA for Kernel version 3.10. ([#8288](https://github.com/chef/automate/pull/8288))
-- Fixed bug which was causing pre-deployment verification checks to fail in Automate HA for SSH access. ([#8296](https://github.com/chef/automate/pull/8296))
-- Automate can handle scenarios where Automate backup gateway service slowness to read backups causes failure while restoration. ([#8297](https://github.com/chef/automate/pull/8297))
+- Fixed bug which was causing pre-deployment verification checks to fail in Automate HA for Kernel version 3.10 ([#8288](https://github.com/chef/automate/pull/8288))
+- Fixed bug which was causing pre-deployment verification checks to fail in Automate HA for SSH access ([#8296](https://github.com/chef/automate/pull/8296))
+- Automate can handle scenarios where Automate backup gateway service slowness to read backups causes failure while restoration ([#8297](https://github.com/chef/automate/pull/8297))
 
 ## Security
 
@@ -37,9 +39,11 @@ See the [Chef Automate 4.x upgrade documentation](https://docs.chef.io/automate/
  
 **Private Chef Supermarket users using this version of Automate must refresh their logins and re-authenticate Supermarket with Chef Identity**
 - Updated Dex library to v2.35 to resolve:
-> CVE-2022-39222
+> CVE-2023-28433  
+> CVE-2023-28432  
+> CVE-2023-28434  
 - Updated Minio to fix:
->
+> CVE-2022-24785  
 - Updated `moment.js` to v2.29.4 to resolve:
 > CVE-2022-31129  
 > CVE-2022-24785  

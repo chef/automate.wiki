@@ -12,21 +12,21 @@ Chef lets you choose your **upgrade journey** based on your current version of C
 See the [Chef Automate 4.x upgrade documentation](https://docs.chef.io/automate/major_upgrade_4.x/) for more information. 
 
 ## New Features  
-- Automate documentation now guides SaaS user how to configure SSO login using SAML configuration. Please refer the document: https://docs.chef.io/automate/saml/#chef-saas-saml-configuration  
-- Reference documentation to integrate monitoring, alerting and centralised logging platforms like Data Dog, Prometheus, AWS Cloud Watch and ELK is now available with Automate HA 
+- Automate documentation now guides SaaS users on configuring SSO login using SAML configuration. Please refer to the document: https://docs.chef.io/automate/saml/#chef-saas-saml-configuration  
+- Reference documentation to integrate monitoring, alerting, and centralized logging platforms like Data Dog, Prometheus, AWS Cloud Watch, and ELK is now available with Automate HA. 
 
 ## Improvements  
 - Improved integration with Pendo to better capture usage information
 - Improved documentation at multiple sections of Automate HA dev docs
 
 ## Bug Fixes
-- Fixed a bug which was causing in failure of Automate config patch while patching backup path. ([#8341](https://github.com/chef/automate/pull/8341))
+- Fixed a bug that was causing the failure of the Automate config patch while patching the backup path. ([#8341](https://github.com/chef/automate/pull/8341))
 
 ## Security
 
 ### Security Improvements
 (examples: new security configurations)
-- Fixed a security issue which allows Chef tags to accept html text, url, all special characters and weak cipher. ([#8355](https://github.com/chef/automate/pull/8355))  
+- Fixed a security issue that allows Chef tags to accept HTML text, URL, all special characters, and weak cipher. ([#8355](https://github.com/chef/automate/pull/8355))  
 
 ### Security Updates
 (examples: dependency updates, CVE fixes)

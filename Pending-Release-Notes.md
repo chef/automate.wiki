@@ -17,6 +17,7 @@ See the [Chef Automate 4.x upgrade documentation](https://docs.chef.io/automate/
 
 ## Improvements  
 - Improved integration with Pendo to better capture usage information
+- Improved documentation at multiple sections of Automate HA dev docs
 
 ## Bug Fixes
 - Fixed a bug which was causing in failure of Automate config patch while patching backup path. ([#8341](https://github.com/chef/automate/pull/8341))

@@ -13,7 +13,7 @@ See the [Chef Automate 4.x upgrade documentation](https://docs.chef.io/automate/
 
 ## New Features  
 - Automate documentation now guides SaaS user how to configure SSO login using SAML configuration. Please refer the document: https://docs.chef.io/automate/saml/#chef-saas-saml-configuration  
-- Automate HA cluster can now integrate with monitoring, alerting and centralised logging platforms including Data Dog, Prometheus, AWS Cloud Watch and ELK
+- Reference documentation to integrate monitoring, alerting and centralised logging platforms like Data Dog, Prometheus, AWS Cloud Watch and ELK is now available with Automate HA 
 
 ## Improvements  
 - Improved integration with Pendo to better capture usage information

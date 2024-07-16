@@ -17,8 +17,23 @@ See the [Chef Automate 4.x upgrade documentation](https://docs.chef.io/automate/
 ## Improvements
 -
 
-## Compliance Profile Updates
--
+## Compliance Profile Updates 
+- Compliance profiles are updated to version 1.0.0/20231018131051, which includes the new and improved profiles for:  
+> * CIS AIX 7.2 v1.1.0  
+> * CIS Microsoft Windows Server 2012 R2 v3.0.0  
+> * CIS MariaDB 10.6 v1.0.0  
+> * CIS MacOS 13 Ventura v2.0.0  
+> * CIS Microsoft Windows 11 Enterprise v3.0.0  
+> * STIG Oracle Linux 8 v1.8.0  
+> * CIS RHEL 8 v3.0.0  
+> * CIS RHEL 7 v4.0.0  
+
+- This version improves the following profiles:  
+> * CIS RHEL 7 v3.1.1 - code optimisation  
+> * CIS CentOS Linux 7 v3.1.2 Benchmark Level 1 - Server controls was incorrect improved the password regex check  
+
+- This version also fixes the following issues:  
+> * CIS PostgresSQL v1.0.0 - removed default values from configuration.
 
 ## Bug Fixes
 -

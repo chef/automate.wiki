@@ -18,7 +18,7 @@ See the [Chef Automate 4.x upgrade documentation](https://docs.chef.io/automate/
 -
 
 ## Compliance Profile Updates 
-- Compliance profiles are updated to version 1.0.0/20231018131051, which includes the new and improved profiles for:  
+- Compliance profiles are updated to version 1.0.0/20240704055643, which includes the new and improved profiles for:  
 > * CIS AIX 7.2 v1.1.0  
 > * CIS Microsoft Windows Server 2012 R2 v3.0.0  
 > * CIS MariaDB 10.6 v1.0.0  

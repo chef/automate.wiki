@@ -81,7 +81,7 @@ This release supports the following external chef products:
 This release is built on the following framework versions:
 
 - GoLang: 1.19.3
-- OpenJDK: 11.0.20+8
+- OpenJDK: 11.0.22+7
 - Angular: 11.2.6
 
 View the [package manifest](https://packages.chef.io/manifests/current/automate/latest_semver.json) for the latest release.

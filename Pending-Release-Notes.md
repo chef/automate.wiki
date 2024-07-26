@@ -17,10 +17,10 @@ See the [Chef Automate 4.x upgrade documentation](https://docs.chef.io/automate/
 ## Improvements
 - Password in backend nodes of Automate HA can be rotated from Bastion system
 - Removed ambiguity on restriction of special characters in external database passwords ([#8308](https://github.com/chef/automate/pull/8308))
-- Disabled autoComplete on sensitive input field and made changes to prevent caching of sensitive issues (#8446)
-- Remove database locking issue while restarting front end nodes and adding new nodes (#8419, #8444, #8469, #8475, #8462, #8481. ,#8432)
-- Use external /hab volume instead of /tmp to solve cross device linking issue (#8435, #8436, #8416)
-- Modified license to ensure that product functionalities are available according to existing EULA and terms of use (#8477, #8438)
+- Disabled autoComplete on sensitive input field and made changes to prevent caching of sensitive issues ([#8446](https://github.com/chef/automate/pull/8446))
+- Remove database locking issue while restarting front end nodes and adding new nodes ([#8419](https://github.com/chef/automate/pull/8419), [#8444](https://github.com/chef/automate/pull/8444), [#8469](https://github.com/chef/automate/pull/8469), [#8475](https://github.com/chef/automate/pull/8475), [#8462](https://github.com/chef/automate/pull/8462), [#8481](https://github.com/chef/automate/pull/8481), [#8432](https://github.com/chef/automate/pull/8432))
+- Use external /hab volume instead of /tmp to solve cross device linking issue ([#8435](https://github.com/chef/automate/pull/8435), [#8436](https://github.com/chef/automate/pull/8436), [#8416](https://github.com/chef/automate/pull/8416))
+- Modified license to ensure that product functionalities are available according to existing EULA and terms of use ([#8477](https://github.com/chef/automate/pull/8477), [#8438](https://github.com/chef/automate/pull/8438))
 - Updated Chef Automate Incident Creation app and Chef Automate Integration App to support ServiceNow Utah and Vancouver versions
 
 ## Compliance Profile Updates 
@@ -42,11 +42,11 @@ See the [Chef Automate 4.x upgrade documentation](https://docs.chef.io/automate/
 > * CIS PostgresSQL v1.0.0 - removed default values from configuration.
 
 ## Bug Fixes
-- Fixed a bug to solve scrolling issue in compliance reports (#8392)
-- Searching in Infrastructure report UI is now case insensitive (#8395)
-- Fixed a bug to improve ease of filter of nodes while doing wildcard search (#8417)
-- Fixed a bug to show filtered data in event feed report after modifying event feed date (#8442)
-- Fixed a bug to find log file in Automate (#8414)
+- Fixed a bug to solve scrolling issue in compliance reports ([#8392](https://github.com/chef/automate/pull/8392))
+- Searching in Infrastructure report UI is now case insensitive ([#8395](https://github.com/chef/automate/pull/8395))
+- Fixed a bug to improve ease of filter of nodes while doing wildcard search ([#8417](https://github.com/chef/automate/pull/8417))
+- Fixed a bug to show filtered data in event feed report after modifying event feed date ([#8442](https://github.com/chef/automate/pull/8442))
+- Fixed a bug to find log file in Automate ([#8414](https://github.com/chef/automate/pull/8414))
 
 ## Maintenance
 -
@@ -61,16 +61,16 @@ See the [Chef Automate 4.x upgrade documentation](https://docs.chef.io/automate/
 -
 ### Security Updates
 (examples: dependency updates, CVE fixes)
-- Prototype pollution vulnerability has been solved to prevent exploitation during Javascript runtime: CVE-2022-46175, CVE-2022-24999 (#8365, #8337)
-- Updated angular version in ansi-regex package to fix CVE-2021-3807 (#8451, #8365, #8336)
-- HA proxy package in Automate HA has been upgraded to solve CVE-2023-25725 (#8380)
-- Updated NATS server to solve CVE-2022-24450, CVE-2020-26892 (#8423, #8394)
+- Prototype pollution vulnerability has been solved to prevent exploitation during Javascript runtime: CVE-2022-46175, CVE-2022-24999 ([#8365](https://github.com/chef/automate/pull/8365), [#8337](https://github.com/chef/automate/pull/8337))
+- Updated angular version in ansi-regex package to fix CVE-2021-3807 ([#8451](https://github.com/chef/automate/pull/8451), [#8365](https://github.com/chef/automate/pull/8365), [#8336](https://github.com/chef/automate/pull/8336))
+- HA proxy package in Automate HA has been upgraded to solve CVE-2023-25725 ([#8380](https://github.com/chef/automate/pull/8380))
+- Updated NATS server to solve CVE-2022-24450, CVE-2020-26892 ([#8423](https://github.com/chef/automate/pull/8423), [#8394](https://github.com/chef/automate/pull/8394))
 - Solved a vulnerability in SAML connector to process SAML Signature validation: CVE-2020-27847
-- Nullified shell escape sequence injection vulnerability in Rack components by solving CVE-2022-30123 (#8385)
-- Updated Nginx version to solve CVE-2022-41741 (#8426)
-- Updated OpenJDK to solve CVE-2023-22067, CVE-2023-22081 and CVE-2023-22025 (#8384)
-- Updated Postgres database to solve CVE-2023-2454 and CVE-2023-39417 (#8434, #8412)
-- Removed dependency from [polyfill.io](http://polyfill.io/) JS package to solve CVE-2024-38526 (#8470)
+- Nullified shell escape sequence injection vulnerability in Rack components by solving CVE-2022-30123 ([#8385](https://github.com/chef/automate/pull/8385))
+- Updated Nginx version to solve CVE-2022-41741 ([#8426](https://github.com/chef/automate/pull/8426))
+- Updated OpenJDK to solve CVE-2023-22067, CVE-2023-22081 and CVE-2023-22025 ([#8384](https://github.com/chef/automate/pull/8384))
+- Updated Postgres database to solve CVE-2023-2454 and CVE-2023-39417 ([#8434](https://github.com/chef/automate/pull/8434), [#8412](https://github.com/chef/automate/pull/8412))
+- Removed dependency from [polyfill.io](http://polyfill.io/) JS package to solve CVE-2024-38526 ([#8470](https://github.com/chef/automate/pull/8470))
 
 ## Chef Packaged Product Versions
 

@@ -16,7 +16,7 @@ See the [Chef Automate 4.x upgrade documentation](https://docs.chef.io/automate/
 
 ## Improvements
 - Password in backend nodes of Automate HA can be rotated from Bastion system
-- Removed ambiguity on restriction of special characters in external database passwords (#8308)
+- Removed ambiguity on restriction of special characters in external database passwords ([#8308](https://github.com/chef/automate/pull/8308))
 - Disabled autoComplete on sensitive input field and made changes to prevent caching of sensitive issues (#8446)
 - Remove database locking issue while restarting front end nodes and adding new nodes (#8419, #8444, #8469, #8475, #8462, #8481. ,#8432)
 - Use external /hab volume instead of /tmp to solve cross device linking issue (#8435, #8436, #8416)

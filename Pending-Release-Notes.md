@@ -17,7 +17,7 @@ See the [Chef Automate 4.x upgrade documentation](https://docs.chef.io/automate/
 ## Improvements
 - Password in backend nodes of Automate HA can be rotated from Bastion system
 - Removed ambiguity on restriction of special characters in external database passwords ([#8308](https://github.com/chef/automate/pull/8308))
-- Disabled autoComplete on sensitive input field and made changes to prevent caching of sensitive issues ([#8446](https://github.com/chef/automate/pull/8446))
+- Added a note in Security Best Practices section so that users don't inadvertently update cache control headers in the configuration ([#8446](https://github.com/chef/automate/pull/8446))
 - Remove database locking issue while restarting front end nodes and adding new nodes ([#8419](https://github.com/chef/automate/pull/8419), [#8444](https://github.com/chef/automate/pull/8444), [#8469](https://github.com/chef/automate/pull/8469), [#8475](https://github.com/chef/automate/pull/8475), [#8462](https://github.com/chef/automate/pull/8462), [#8481](https://github.com/chef/automate/pull/8481), [#8432](https://github.com/chef/automate/pull/8432))
 - Use external /hab volume instead of /tmp to solve cross device linking issue ([#8435](https://github.com/chef/automate/pull/8435), [#8436](https://github.com/chef/automate/pull/8436), [#8416](https://github.com/chef/automate/pull/8416))
 - Modified license to ensure that product functionalities are available according to existing EULA and terms of use ([#8477](https://github.com/chef/automate/pull/8477), [#8438](https://github.com/chef/automate/pull/8438))
@@ -62,7 +62,7 @@ See the [Chef Automate 4.x upgrade documentation](https://docs.chef.io/automate/
 ### Security Updates
 (examples: dependency updates, CVE fixes)
 - Prototype pollution vulnerability has been solved to prevent exploitation during Javascript runtime: CVE-2022-46175, CVE-2022-24999 ([#8365](https://github.com/chef/automate/pull/8365), [#8337](https://github.com/chef/automate/pull/8337))
-- Updated angular version in ansi-regex package to fix CVE-2021-3807 ([#8451](https://github.com/chef/automate/pull/8451), [#8365](https://github.com/chef/automate/pull/8365), [#8336](https://github.com/chef/automate/pull/8336))
+- Updated ansi-regex package version to fix CVE-2021-3807 ([#8365](https://github.com/chef/automate/pull/8365), [#8336](https://github.com/chef/automate/pull/8336))
 - HA proxy package in Automate HA has been upgraded to solve CVE-2023-25725 ([#8380](https://github.com/chef/automate/pull/8380))
 - Updated NATS server to solve CVE-2022-24450, CVE-2020-26892 ([#8423](https://github.com/chef/automate/pull/8423), [#8394](https://github.com/chef/automate/pull/8394))
 - Solved a vulnerability in SAML connector to process SAML Signature validation: CVE-2020-27847

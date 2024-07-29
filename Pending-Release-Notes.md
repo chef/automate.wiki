@@ -82,9 +82,9 @@ This release uses:
 ## Service Versions
 
 This release uses:
-- Postgres: 13.5  
+- Postgres: 13.14  
 - OpenSearch: 1.3.14  
-- Nginx: 1.21.3  
+- Nginx: 1.25.4  
 - Haproxy: 2.2.29  
 - Dex: 2.27.0  
 

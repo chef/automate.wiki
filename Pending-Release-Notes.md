@@ -11,19 +11,18 @@ Chef lets you choose your **upgrade journey** based on your current version of C
 
 See the [Chef Automate 4.x upgrade documentation](https://docs.chef.io/automate/major_upgrade_4.x/) for more information. 
 
-## New Features
--
-
 ## Improvements
-- Password in backend nodes of Automate HA can be rotated from Bastion system
-- Removed ambiguity on restriction of special characters in external database passwords ([#8308](https://github.com/chef/automate/pull/8308))
-- Added a note in Security Best Practices section so that users don't inadvertently update cache control headers in the configuration ([#8446](https://github.com/chef/automate/pull/8446))
-- Remove database locking issue while restarting front end nodes and adding new nodes ([#8419](https://github.com/chef/automate/pull/8419), [#8444](https://github.com/chef/automate/pull/8444), [#8469](https://github.com/chef/automate/pull/8469), [#8475](https://github.com/chef/automate/pull/8475), [#8462](https://github.com/chef/automate/pull/8462), [#8481](https://github.com/chef/automate/pull/8481), [#8432](https://github.com/chef/automate/pull/8432))
-- Use external /hab volume instead of /tmp to solve cross device linking issue ([#8435](https://github.com/chef/automate/pull/8435), [#8436](https://github.com/chef/automate/pull/8436), [#8416](https://github.com/chef/automate/pull/8416))
-- Modified license to ensure that product functionalities are available according to existing EULA and terms of use ([#8477](https://github.com/chef/automate/pull/8477), [#8438](https://github.com/chef/automate/pull/8438))
-- Updated Chef Automate Incident Creation app and Chef Automate Integration App to support ServiceNow Utah and Vancouver versions
 
-## Compliance Profile Updates 
+- Password in backend nodes of Automate HA can be rotated from the Bastion system.
+- Removed ambiguity on the restriction of special characters in external database passwords ([#8308](https://github.com/chef/automate/pull/8308)).
+- Added a note in the Security Best Practices section so that users don't inadvertently update cache control headers in the configuration ([#8446](https://github.com/chef/automate/pull/8446)).
+- Remove database locking issue while restarting front end nodes and adding new nodes ([#8419](https://github.com/chef/automate/pull/8419), [#8444](https://github.com/chef/automate/pull/8444), [#8469](https://github.com/chef/automate/pull/8469), [#8475](https://github.com/chef/automate/pull/8475), [#8462](https://github.com/chef/automate/pull/8462), [#8481](https://github.com/chef/automate/pull/8481), [#8432](https://github.com/chef/automate/pull/8432)).
+- Use an external /hab volume instead of /tmp to solve cross device linking issues ([#8435](https://github.com/chef/automate/pull/8435), [#8436](https://github.com/chef/automate/pull/8436), [#8416](https://github.com/chef/automate/pull/8416)).
+- Modified license to ensure that product functionalities are available according to existing EULA and terms of use ([#8477](https://github.com/chef/automate/pull/8477), [#8438](https://github.com/chef/automate/pull/8438)).
+- Updated Chef Automate Incident Creation app and Chef Automate Integration App to support ServiceNow Utah and Vancouver versions.
+
+## Compliance Profile Updates
+
 - Compliance profiles are updated to version 1.0.0/20240704055643, which includes the new and improved profiles for:  
 > * CIS AIX 7.2 v1.1.0  
 > * CIS Microsoft Windows Server 2012 R2 v3.0.0  
@@ -36,23 +35,18 @@ See the [Chef Automate 4.x upgrade documentation](https://docs.chef.io/automate/
 
 - This version improves the following profiles:  
 > * CIS RHEL 7 v3.1.1 - code optimisation  
-> * CIS CentOS Linux 7 v3.1.2 Benchmark Level 1 - Server controls was incorrect improved the password regex check  
+> * CIS CentOS Linux 7 v3.1.2 Benchmark Level 1 - Server controls were incorrect improved the password regex check  
 
 - This version also fixes the following issues:  
 > * CIS PostgresSQL v1.0.0 - removed default values from configuration.
 
 ## Bug Fixes
-- Fixed a bug to solve scrolling issue in compliance reports ([#8392](https://github.com/chef/automate/pull/8392))
+
+- Fixed a bug to solve the scrolling issue in compliance reports ([#8392](https://github.com/chef/automate/pull/8392))
 - Searching in Infrastructure report UI is now case insensitive ([#8395](https://github.com/chef/automate/pull/8395))
-- Fixed a bug to improve ease of filter of nodes while doing wildcard search ([#8417](https://github.com/chef/automate/pull/8417))
-- Fixed a bug to show filtered data in event feed report after modifying event feed date ([#8442](https://github.com/chef/automate/pull/8442))
-- Fixed a bug to find log file in Automate ([#8414](https://github.com/chef/automate/pull/8414))
-
-## Maintenance
--
-
-## Backward Incompatibilities
--
+- Fixed a bug to improve the ease of filtering of nodes while doing wildcard search ([#8417](https://github.com/chef/automate/pull/8417))
+- Fixed a bug to show filtered data in the event feed report after modifying the event feed date ([#8442](https://github.com/chef/automate/pull/8442))
+- Fixed a bug to find the log file in Automate ([#8414](https://github.com/chef/automate/pull/8414))
 
 ## Security
 
@@ -60,6 +54,7 @@ See the [Chef Automate 4.x upgrade documentation](https://docs.chef.io/automate/
 (examples: new security configurations)
 -
 ### Security Updates
+
 (examples: dependency updates, CVE fixes)
 - Prototype pollution vulnerability has been solved to prevent exploitation during Javascript runtime: CVE-2022-46175, CVE-2022-24999 ([#8365](https://github.com/chef/automate/pull/8365), [#8337](https://github.com/chef/automate/pull/8337))
 - Updated ansi-regex package version to fix CVE-2021-3807 ([#8365](https://github.com/chef/automate/pull/8365), [#8336](https://github.com/chef/automate/pull/8336))
@@ -79,6 +74,7 @@ This release uses:
 - Chef Habitat Builder version: 9497/20221221224518  
 - Chef Infra Server version: 15.4.0/20230105061154  
 - Chef InSpec version: 4.56.22/20220517052126  
+
 ## Service Versions
 
 This release uses:
@@ -97,6 +93,7 @@ This release supports the following external chef products:
 - Chef Habitat: 0.81+
 
 ## Supported framework versions
+
 This release is built on the following framework versions:
 
 - GoLang: 1.19.3

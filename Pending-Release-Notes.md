@@ -40,42 +40,42 @@ See the [Chef Automate 4.x upgrade documentation](https://docs.chef.io/automate/
 ### Security Updates
 (examples: dependency updates, CVE fixes)
 - Updated Minio to fix following CVEs ([#4625](https://github.com/habitat-sh/core-plans/pull/4625))
-* CVE-2021-43858
-* CVE-2022-24842
-* CVE-2022-31028
-* CVE-2022-35919
-* CVE-2023-25812
-* CVE-2023-28433
-* CVE-2023-28433
-* CVE-2023-28434
-* CVE-2023-28432
-* CVE-2023-27589
-* CVE-2024-36107
-* CVE-2024-24747
-* CVE-2021-41137
-* CVE-2020-11012
-* CVE-2021-21287
-* CVE-2021-21362
-* CVE-2021-21390
-* CVE-2018-1000538
+  * CVE-2021-43858
+  * CVE-2022-24842
+  * CVE-2022-31028
+  * CVE-2022-35919
+  * CVE-2023-25812
+  * CVE-2023-28433
+  * CVE-2023-28433
+  * CVE-2023-28434
+  * CVE-2023-28432
+  * CVE-2023-27589
+  * CVE-2024-36107
+  * CVE-2024-24747
+  * CVE-2021-41137
+  * CVE-2020-11012
+  * CVE-2021-21287
+  * CVE-2021-21362
+  * CVE-2021-21390
+  * CVE-2018-1000538
 - Removed end of life Workflow components from Automate ([#8472](https://github.com/chef/automate/pull/8472)) to solve following CVE
-* CVE-2023-26111
-* CVE-2022-24999
-* CVE-2022-46175
-* CVE-2022-38900
-* CVE-2022-31129
-* CVE-2021-43138
-* CVE-2022-0355
-* CVE-2022-24785
-* CVE-2021-32804
-* CVE-2021-32803
-* CVE-2022-0144
-* CVE-2022-21680
-* CVE-2022-21681
-* CVE-2022-0155
-* CVE-2021-37713
-* CVE-2021-37712
-* CVE-2021-37701
+  * CVE-2023-26111
+  * CVE-2022-24999
+  * CVE-2022-46175
+  * CVE-2022-38900
+  * CVE-2022-31129
+  * CVE-2021-43138
+  * CVE-2022-0355
+  * CVE-2022-24785
+  * CVE-2021-32804
+  * CVE-2021-32803
+  * CVE-2022-0144
+  * CVE-2022-21680
+  * CVE-2022-21681
+  * CVE-2022-0155
+  * CVE-2021-37713
+  * CVE-2021-37712
+  * CVE-2021-37701
 - Updated Angular version in Automate to 17.3.5 with all development dependencies including Typescript, nodeJS, etc. ([#8365](https://github.com/chef/automate/pull/8365), [#8451](https://github.com/chef/automate/pull/8451), [#8336](https://github.com/chef/automate/pull/8336),  [#8337](https://github.com/chef/automate/pull/8337)) to solve following CVE
 * CVE-2022-24999
 * CVE-2022-46175

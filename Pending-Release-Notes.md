@@ -12,11 +12,11 @@ Chef lets you choose your **upgrade journey** based on your current version of C
 See the [Chef Automate 4.x upgrade documentation](https://docs.chef.io/automate/major_upgrade_4.x/) for more information. 
 
 ## New Features
--
+- Deploy Automate HA on Azure provisioned infrastructure ([#8592](https://github.com/chef/automate/pull/8592))
 
 ## Improvements
-- Updated embedded Infra Server to 15.10.12 (#8422)
-- Improved welcome UI screen for Automate (#8539)
+- Updated embedded Infra Server to 15.10.12 ([#8422](https://github.com/chef/automate/pull/8422))
+- Improved welcome UI screen for Automate ([#8539](https://github.com/chef/automate/pull/8539))
 - Improved Automate HA solution to ensure that services do not flap when nodes are re-booted
 
 ## Compliance Profile Updates

@@ -18,7 +18,7 @@ See the [Chef Automate 4.x upgrade documentation](https://docs.chef.io/automate/
 ## Improvements
 
 - Improved welcome UI screen for Automate ([#8539](https://github.com/chef/automate/pull/8539)).
-- Improved Automate HA solution ensures services do not flap when re-booted nodes.
+- Improved Automate HA solution ensures services do not flap when re-booted nodes - ability to modify `fail_timeout`, `health_check_interval` parameters ([#8548](https://github.com/chef/automate/pull/8548))
 
 ## Compliance Profile Updates
 

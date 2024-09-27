@@ -11,33 +11,10 @@ Chef lets you choose your **upgrade journey** based on your current version of C
 
 See the [Chef Automate 4.x upgrade documentation](https://docs.chef.io/automate/major_upgrade_4.x/) for more information. 
 
-## New Features
--
-
-## Improvements
--
-
-## Compliance Profile Updates
--
-
 ## Bug Fixes
-- Fixed a bug to ensure that while downloading compliance reports all controls are listed in JSON and CSV format of download ([#8601](https://github.com/chef/automate/pull/8601))
-- Fixed a bug to ensure that Automate and Automate HA deployments with external database works properly ([#8613](https://github.com/chef/automate/pull/8613))
 
-## Maintenance
--
-
-## Backward Incompatibilities
--
-
-## Security
-
-### Security Improvements
-(examples: new security configurations)
--
-### Security Updates
-(examples: dependency updates, CVE fixes)
--
+- We've fixed a bug to ensure all controls are listed in JSON and CSV format when downloading compliance reports. This fix enhances the reliability of the download process ([#8601](https://github.com/chef/automate/pull/8601)).
+- We've fixed a bug to ensure that Automate and Automate HA deployments with external database work properly ([#8613](https://github.com/chef/automate/pull/8613)).
 
 ## Chef Packaged Product Versions
 

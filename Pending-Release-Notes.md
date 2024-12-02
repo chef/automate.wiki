@@ -18,10 +18,21 @@ See the [Chef Automate 4.x upgrade documentation](https://docs.chef.io/automate/
 -
 
 ## Compliance Profile Updates
--
+- Compliance profiles are updated to version 1.0.0/20241128081652, which includes the new and improved profiles for:
+> * CIS Oracle Linux 9 v2.0.0(Audits)
+> * CIS Debian Linux 12 v1.0.1(Audits)
+> * CIS Debian Linux 11 v2.0.0(Audits)
+> * CIS Windows Server 2022 v3.0.0(Audits)
+> * CIS MSSQL Server 2022 v1.1.0(Audits)
+> * CIS RHEL 9 v2.0.0 (Audits)
 
 ## Bug Fixes
--
+- Fix for typo in certificate template script of Automate HA. ([#8616](https://github.com/chef/automate/pull/8616))
+- Fix to reflect node name in url while filtering by node name in the Compliance page ([#8621](https://github.com/chef/automate/pull/8621))
+- Fix to prevent Opensearch restart by preventing config changes during upgrade, add/remove node. ([#8632](https://github.com/chef/automate/pull/8632))
+- Fix to avoid log line misses in case of centralised logging. Refer https://docs.chef.io/automate/centralize_logs for more configurations. ([#8635](https://github.com/chef/automate/pull/8635))
+- Fix to apply Postgres root-ca certificate in the postgres backend node through certificate rotate template. ([#8637](https://github.com/chef/automate/pull/8637))
+
 
 ## Maintenance
 -
@@ -36,7 +47,12 @@ See the [Chef Automate 4.x upgrade documentation](https://docs.chef.io/automate/
 -
 ### Security Updates
 (examples: dependency updates, CVE fixes)
--
+- Updated Golang version to 1.22.5 which fixes CVE issues. Few to note:
+> * CVE-2024-38513 
+> * CVE-2024-25124 
+> * CVE-2023-45128 
+> * CVE-2023-45141 
+> * CVE-2023-41338 
 
 ## Chef Packaged Product Versions
 This release uses:  

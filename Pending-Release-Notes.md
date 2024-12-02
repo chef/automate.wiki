@@ -35,7 +35,7 @@ See the [Chef Automate 4.x upgrade documentation](https://docs.chef.io/automate/
 
 
 ## Maintenance
--
+- Updated embedded Chef Infra Server to 15.10.21. This Infra Server installed from this version of Automate would require Automate License to be applied before use. Please refer to https://docs.chef.io/automate/chef_automate_license/#chef-server-under-automate-license.
 
 ## Backward Incompatibilities
 -
@@ -54,19 +54,23 @@ See the [Chef Automate 4.x upgrade documentation](https://docs.chef.io/automate/
 > * CVE-2023-45141 
 > * CVE-2023-41338 
 
+- Updated OpenSearch to 1.3.19 which fixes the following CVEs:
+> * CVE-2024-29736
+> * CVE-2024-32007
+
 ## Chef Packaged Product Versions
 This release uses:  
 
 * Chef Habitat version:1.6.521/20220603154827
 * Chef Habitat Builder version: 9497/20221221224518
-* Chef Infra Server version: 15.10.12/20240910074923
+* Chef Infra Server version: 15.10.21/20241126093701
 * Chef InSpec version: 4.56.61/20240809111842
 
 ## Service Versions  
 This release uses:  
 
 * Postgres: 13.14
-* OpenSearch: 1.3.14
+* OpenSearch: 1.3.19
 * Nginx: 1.25.4
 * Haproxy: 2.2.29
 * Dex: 2.27.0
@@ -82,7 +86,7 @@ This release supports the following external chef products:
 ## Supported framework versions  
 This release is built on the following framework versions:  
 
-* GoLang: 1.19.3
+* GoLang: 1.22.5
 * OpenJDK: 11.0.22+7
 * Angular: 11.2.6
 

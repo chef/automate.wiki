@@ -20,6 +20,7 @@ See the [Chef Automate 4.x upgrade documentation](https://docs.chef.io/automate/
 > * CIS Windows Server 2022 v3.0.0(Audits)
 > * CIS MSSQL Server 2022 v1.1.0(Audits)
 > * CIS RHEL 9 v2.0.0 (Audits)
+> * CIS Ubuntu 24.04 v1.0.0 (Audits)
 
 ## Bug Fixes
 

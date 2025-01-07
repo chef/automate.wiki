@@ -23,7 +23,7 @@ See the [Chef Automate 4.x upgrade documentation](https://docs.chef.io/automate/
 ## Bug Fixes
 - Chef Automate UI not responding when clicking on "+" symbol to show test results in the Compliance Page. ([#8673](https://github.com/chef/automate/pull/8673))
 - knife search and tidy can now return more than 10000 records. Please refer to the documentation for configuration changes. ([#8699](https://github.com/chef/automate/pull/8699))
-
+- Fix the issue which was setting blank server name for all the OpenSearch nodes. ([#8711](https://github.com/chef/automate/pull/8711))
 
 ## Maintenance
 -

@@ -12,16 +12,18 @@ Chef lets you choose your **upgrade journey** based on your current version of C
 See the [Chef Automate 4.x upgrade documentation](https://docs.chef.io/automate/major_upgrade_4.x/) for more information. 
 
 ## New Features
--
+- 
 
 ## Improvements
--
+- 
 
 ## Compliance Profile Updates
 -
 
 ## Bug Fixes
--
+- Chef Automate UI not responding when clicking on "+" symbol to show test results in the Compliance Page. ([#8673](https://github.com/chef/automate/pull/8673))
+- knife search and tidy can now return more than 10000 records. Please refer to the documentation for configuration changes. ([#8699](https://github.com/chef/automate/pull/8699))
+
 
 ## Maintenance
 -
@@ -36,7 +38,10 @@ See the [Chef Automate 4.x upgrade documentation](https://docs.chef.io/automate/
 -
 ### Security Updates
 (examples: dependency updates, CVE fixes)
--
+- Dex updated to v2.27.0
+- Ruby updated to v3.1.6
+- Postgres updated to v13.18
+- OpenSearch updated to 1.3.20
 
 ## Chef Packaged Product Versions
 

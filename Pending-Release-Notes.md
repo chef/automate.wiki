@@ -11,25 +11,10 @@ Chef lets you choose your **upgrade journey** based on your current version of C
 
 See the [Chef Automate 4.x upgrade documentation](https://docs.chef.io/automate/major_upgrade_4.x/) for more information. 
 
-## New Features
-- 
-
-## Improvements
-- 
-
-## Compliance Profile Updates
--
-
 ## Bug Fixes
-- Chef Automate UI not responding when clicking on "+" symbol to show test results in the Compliance Page. ([#8673](https://github.com/chef/automate/pull/8673))
-- knife search and tidy can now return more than 10000 records. Please refer to the documentation for configuration changes. ([#8699](https://github.com/chef/automate/pull/8699))
-- Fix the issue which was setting blank server name for all the OpenSearch nodes. ([#8711](https://github.com/chef/automate/pull/8711))
-
-## Maintenance
--
-
-## Backward Incompatibilities
--
+- Chef Automate UI is not responding when clicking on the "+" symbol to show test results on the Compliance Page. ([#8673](https://github.com/chef/automate/pull/8673))
+- Knife Search and Tidy can now return more than 10000 records. Please take a look at the documentation for configuration changes. ([#8699](https://github.com/chef/automate/pull/8699))
+- Fix the issue by setting blank server names for all the OpenSearch nodes. ([#8711](https://github.com/chef/automate/pull/8711))
 
 ## Security
 
@@ -61,7 +46,7 @@ This release uses:
 - Dex: 2.35.0
 
 ## Supported External Chef Products
-- Chef Automate Incident Creation App and Chef Automate Integration App are now supported on Washington ServiceNow platform
+- Chef Automate Incident Creation App and Chef Automate Integration App are now supported on the Washington ServiceNow platform
 
 This release supports the following external chef products:
 - Chef Infra Server version: 14.0.58+
@@ -77,4 +62,3 @@ This release is built on the following framework versions:
 - Angular: 17.3.0
 
 View the [package manifest](https://packages.chef.io/manifests/current/automate/latest_semver.json) for the latest release.
-

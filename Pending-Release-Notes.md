@@ -61,6 +61,7 @@ This release uses:
 - Dex: 2.35.0
 
 ## Supported External Chef Products
+- Chef Automate Incident Creation App and Chef Automate Integration App are now supported on Washington ServiceNow platform
 
 This release supports the following external chef products:
 - Chef Infra Server version: 14.0.58+

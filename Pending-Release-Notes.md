@@ -18,9 +18,6 @@ See the [Chef Automate 4.x upgrade documentation](https://docs.chef.io/automate/
 
 ## Security
 
-### Security Improvements
-(examples: new security configurations)
--
 ### Security Updates
 (examples: dependency updates, CVE fixes)
 - Dex updated to v2.27.0

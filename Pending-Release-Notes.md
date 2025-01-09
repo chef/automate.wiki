@@ -11,39 +11,50 @@ Chef lets you choose your **upgrade journey** based on your current version of C
 
 See the [Chef Automate 4.x upgrade documentation](https://docs.chef.io/automate/major_upgrade_4.x/) for more information. 
 
+## New Features
+-
+
+## Improvements
+-
+
+## Compliance Profile Updates
+-
+
 ## Bug Fixes
-- Chef Automate UI is not responding when clicking on the "+" symbol to show test results on the Compliance Page. ([#8673](https://github.com/chef/automate/pull/8673))
-- Knife Search and Tidy can now return more than 10000 records. Please take a look at the [documentation](https://docs.chef.io/automate/troubleshooting/#issue-knife-search-limits-at-10000-records) for configuration changes. ([#8699](https://github.com/chef/automate/pull/8699))
-- Fix the issue by setting blank server names for all the OpenSearch nodes. ([#8711](https://github.com/chef/automate/pull/8711))
+-
+
+## Maintenance
+-
+
+## Backward Incompatibilities
+-
 
 ## Security
 
+### Security Improvements
+(examples: new security configurations)
+-
 ### Security Updates
 (examples: dependency updates, CVE fixes)
-- Dex updated to v2.27.0
-- Ruby updated to v3.1.6
-- Postgres updated to v13.18
-- OpenSearch updated to 1.3.20
+-
 
 ## Chef Packaged Product Versions
 
 This release uses:
-- Chef Habitat version:1.6.1205/20241107140309
-- Chef Habitat Builder version: 9497/20221221224518
-- Chef Infra Server version: 15.10.27/20250102025130
-- Chef InSpec version: 4.56.61/20240809111842
+- Chef Habitat version:
+- Chef Habitat Builder version:
+- Chef Infra Server version:
+- Chef InSpec version:
 
 ## Service Versions
 
 This release uses:
-- Postgres: 13.18
-- OpenSearch: 1.3.20
-- Nginx: 1.25.4
-- Haproxy: 1.25.4
-- Dex: 2.35.0
+- Postgres:
+- OpenSearch:
+- Nginx:
+- Haproxy:
 
 ## Supported External Chef Products
-- Chef Automate Incident Creation App and Chef Automate Integration App are now supported on the Washington ServiceNow platform
 
 This release supports the following external chef products:
 - Chef Infra Server version: 14.0.58+
@@ -51,11 +62,5 @@ This release supports the following external chef products:
 - Chef Infra Client: 17.0.242+
 - Chef Habitat: 0.81+
 
-## Supported framework versions
-This release is built on the following framework versions:
-
-- GoLang: 1.22.5
-- OpenJDK: 11.0.22+7
-- Angular: 17.3.0
-
 View the [package manifest](https://packages.chef.io/manifests/current/automate/latest_semver.json) for the latest release.
+

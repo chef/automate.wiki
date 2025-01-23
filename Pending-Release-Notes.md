@@ -23,12 +23,12 @@ See the [Chef Automate 4.x upgrade documentation](https://docs.chef.io/automate/
 - Dex updated to v2.27.0 which fixes following issues:  
 > CVE-2020-26290  
 > CVE-2020-27847
-- Ruby updated to v3.1.6
+- Ruby updated to v3.1.6 which fixes following issues:  
 > CVE-2021-33621  
 > CVE-2024-27280
-- Postgres updated to v13.18
+- Postgres updated to v13.18 which fixes following issues:  
 > CVE-2024-7348
-- OpenSearch updated to 1.3.20
+- OpenSearch updated to 1.3.20 which fixes following issues:  
 > CVE-2024-22243  
 > CVE-2024-38808  
 > CVE-2024-38809  

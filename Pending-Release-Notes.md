@@ -34,7 +34,7 @@ See the [Chef Automate 4.x upgrade documentation](https://docs.chef.io/automate/
 ### Security Improvements
 (examples: new security configurations)
 - The X-XSS-Protection and CSP-header values are now configurable. ([#8767](https://github.com/chef/automate/pull/8767))
-
+- Removing the plain text password for Automate / Automate HA from the config's.
 ### Security Updates
 (examples: dependency updates, CVE fixes)
 - Updated `open-policy-agent/opa` to v0.42.0 which solves

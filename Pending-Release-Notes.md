@@ -11,7 +11,7 @@ Chef lets you choose your **upgrade journey** based on your current version of C
 See the [Chef Automate 4.x upgrade documentation](https://docs.chef.io/automate/major_upgrade_4.x/) for more information. 
 
 ## New Features
--
+- 
 
 ## Improvements
 -
@@ -32,10 +32,15 @@ See the [Chef Automate 4.x upgrade documentation](https://docs.chef.io/automate/
 
 ### Security Improvements
 (examples: new security configurations)
--
+- The X-XSS-Protection and CSP-header values are now configurable. ([#8767](https://github.com/chef/automate/pull/8767))
+
 ### Security Updates
 (examples: dependency updates, CVE fixes)
--
+- Updated `open-policy-agent/opa` to v0.42.0 which solves
+> CVE-2022-33082
+- Updated `lodash` to v4.17.19 which solves 
+> CVE-2020-8203
+
 
 ## Chef Packaged Product Versions
 

@@ -22,6 +22,7 @@ See the [Chef Automate 4.x upgrade documentation](https://docs.chef.io/automate/
 ## Bug Fixes
 - Fixes the issue which was stopping Automate to load more than 100 controls for a node in the compliance reports page. ([#8673](https://github.com/chef/automate/pull/8673))
 - Fixes the issue which was stopping Automate for expanding the control test results for a node in case the number of tests exceeds 50. ([#8673](https://github.com/chef/automate/pull/8673))
+- Added Preflight check for Port 6432,5432 in Automate HA Verification 
 
 ## Maintenance
 -

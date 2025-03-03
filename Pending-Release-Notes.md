@@ -47,7 +47,7 @@ See the [Chef Automate 4.x upgrade documentation](https://docs.chef.io/automate/
 This release uses:
 - Chef Habitat version:1.6.1205/20241107140309
 - Chef Habitat Builder version: 9497/20221221224518
-- Chef Infra Server version: 15.10.27/20250102025130
+- Chef Infra Server version: 15.10.33/20250220084434
 - Chef InSpec version: 4.56.61/20240809111842
 
 ## Service Versions

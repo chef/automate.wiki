@@ -10,32 +10,21 @@ Chef lets you choose your **upgrade journey** based on your current version of C
 
 See the [Chef Automate 4.x upgrade documentation](https://docs.chef.io/automate/major_upgrade_4.x/) for more information. 
 
-## New Features
-- 
-
 ## Improvements
-- Infra Server in Automate now allows organisations to be accessed having dex or assets as substring. ([#8744](https://github.com/chef/automate/pull/8744))
-
-## Compliance Profile Updates
--
+- The Infra Server in Automate now allows organisations to be accessed by having dex or assets as a substring. ([#8744](https://github.com/chef/automate/pull/8744))
 
 ## Bug Fixes
-- Fixes the issue which was stopping Automate to load more than 100 controls for a node in the compliance reports page. ([#8673](https://github.com/chef/automate/pull/8673))
-- Fixes the issue which was stopping Automate for expanding the control test results for a node in case the number of tests exceeds 50. ([#8673](https://github.com/chef/automate/pull/8673))
-- Added Preflight check for Port 6432,5432 in Automate HA Verification 
-
-## Maintenance
--
-
-## Backward Incompatibilities
--
+- Fixes the issue of stopping Automate from loading more than 100 controls in the compliance reports page for a node. ([#8673](https://github.com/chef/automate/pull/8673))
+- Fixes the issue that stopped Automate from expanding the control test results for a node in case the number of tests exceeds 50. ([#8673](https://github.com/chef/automate/pull/8673))
+- Added Preflight check for Port 6432,5432 in Automate HA Verification
 
 ## Security
 
 ### Security Improvements
 (examples: new security configurations)
 - The X-XSS-Protection and CSP-header values are now configurable. ([#8767](https://github.com/chef/automate/pull/8767))
-- Removing the plain text password and encrypting it while storing for Automate / Automate HA from the config's.
+- Remove the plain text password and encrypt it while storing it for Automate / Automate HA from the configs.
+
 ### Security Updates
 (examples: dependency updates, CVE fixes)
 - Updated `open-policy-agent/opa` to v0.42.0 

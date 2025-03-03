@@ -38,12 +38,9 @@ See the [Chef Automate 4.x upgrade documentation](https://docs.chef.io/automate/
 - Removing the plain text password and encrypting it while storing for Automate / Automate HA from the config's.
 ### Security Updates
 (examples: dependency updates, CVE fixes)
-- Updated `open-policy-agent/opa` to v0.42.0 which solves
-> CVE-2022-33082
-- Updated `lodash` to v4.17.19 which solves 
-> CVE-2020-8203
-- Update `crypto` to v0.31.0 which solves
-> CVE-2024-45337
+- Updated `open-policy-agent/opa` to v0.42.0 
+- Updated `lodash` to v4.17.19 
+- Update `crypto` to v0.31.0 
 
 ## Chef Packaged Product Versions
 

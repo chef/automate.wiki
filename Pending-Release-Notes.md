@@ -27,12 +27,16 @@ See the [Chef Automate 4.x upgrade documentation](https://docs.chef.io/automate/
 - HA: Doc update to reflect the max_connection. ([#8852](https://github.com/chef/automate/pull/8852))
 - HA: handling the migration in restore command, block due to skip_migration file. ([#8823](https://github.com/chef/automate/pull/8823))
 - HA: Doc update to use $HOME for config verification service. ([#8874](https://github.com/chef/automate/pull/8874))
+- HA: Read home directory from $HOME environment variable set on node for automate verify. ([#8864](https://github.com/chef/automate/pull/8864))
+- HA: fix old node dn coming post cert rotate. ([#8871](https://github.com/chef/automate/pull/8871))
+- HA: New replication config support in pg. ([#8878](https://github.com/chef/automate/pull/8878))
 - HA: Add support for comma in subject name. ([#8864](https://github.com/chef/automate/pull/8864))
 - HA: Remove old certificate rotate command. ([#8871](https://github.com/chef/automate/pull/8871))
 - HA: Fix the connection leak for automate-backend-sidecar. ([#8859](https://github.com/chef/automate/pull/8859))
 - Service Now version Xanadu . ([#8857](https://github.com/chef/automate/pull/8857))
 - HA: Display the maintenance mode in status summary. ([#8864](https://github.com/chef/automate/pull/8864))
 - HA: Add the airgap bundle version in chef-automate version command. ([#8864](https://github.com/chef/automate/pull/8864))
+- HA: Doc Update, architecture diagram ([#8881](https://github.com/chef/automate/pull/8881))
 - HA: Doc Update, architecture diagram ([#8881](https://github.com/chef/automate/pull/8881))
 
 

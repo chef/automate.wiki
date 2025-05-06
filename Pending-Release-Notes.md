@@ -15,7 +15,7 @@ See the [Chef Automate 4.x upgrade documentation](https://docs.chef.io/automate/
 - Resolved an issue where Automate would not exit maintenance mode after being turned off. ([#8849](https://github.com/chef/automate/pull/8849))
 - Added ServiceNow version Xanadu. ([#8857](https://github.com/chef/automate/pull/8857))
 
-### High Availability
+### Enhancements/Bug Fixes made to High Availability
 
 - Fixed a bug where backend node IPs were not properly registered on frontend nodes. ([#8868](https://github.com/chef/automate/pull/8868))
 - Resolved an issue where configuration values were reset to defaults following an upgrade. ([#8875](https://github.com/chef/automate/pull/8875))

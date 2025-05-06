@@ -11,9 +11,12 @@ Chef lets you choose your **upgrade journey** based on your current version of C
 
 See the [Chef Automate 4.x upgrade documentation](https://docs.chef.io/automate/major_upgrade_4.x/) for more information. 
 
+## New features
+
+- Added ServiceNow version Xanadu. ([#8857](https://github.com/chef/automate/pull/8857))
+
 ## Bug Fixes
 - Resolved an issue where Automate would not exit maintenance mode after being turned off. ([#8849](https://github.com/chef/automate/pull/8849))
-- Added ServiceNow version Xanadu. ([#8857](https://github.com/chef/automate/pull/8857))
 
 ### Enhancements/Bug Fixes made to High Availability
 

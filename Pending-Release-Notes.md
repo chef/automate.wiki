@@ -22,6 +22,19 @@ See the [Chef Automate 4.x upgrade documentation](https://docs.chef.io/automate/
 
 ## Bug Fixes
 - Fixing the bug which was stopping Automate to turn off the maintenance mode once turned on. ([#8849](https://github.com/chef/automate/pull/8849))
+- HA: Fixing the bug for Add backend node ip missing in frontend node. ([#8868](https://github.com/chef/automate/pull/8868))
+- HA: Config value reset to default, post upgrade. ([#8875](https://github.com/chef/automate/pull/8875))
+- HA: Doc update to reflect the max_connection. ([#8852](https://github.com/chef/automate/pull/8852))
+- HA: handling the migration in restore command, block due to skip_migration file. ([#8823](https://github.com/chef/automate/pull/8823))
+- HA: Doc update to use $HOME for config verification service. ([#8874](https://github.com/chef/automate/pull/8874))
+- HA: Add support for comma in subject name. ([#8864](https://github.com/chef/automate/pull/8864))
+- HA: Remove old certificate rotate command. ([#8871](https://github.com/chef/automate/pull/8871))
+- HA: Fix the connection leak for automate-backend-sidecar. ([#8859](https://github.com/chef/automate/pull/8859))
+- Service Now version Xanadu . ([#8857](https://github.com/chef/automate/pull/8857))
+- HA: Display the maintenance mode in status summary. ([#8864](https://github.com/chef/automate/pull/8864))
+- HA: Add the airgap bundle version in chef-automate version command. ([#8864](https://github.com/chef/automate/pull/8864))
+- HA: Doc Update, architecture diagram ([#8881](https://github.com/chef/automate/pull/8881))
+
 
 ## Maintenance
 - 

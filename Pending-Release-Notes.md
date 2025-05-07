@@ -36,7 +36,7 @@ See the [Chef Automate 4.x upgrade documentation](https://docs.chef.io/automate/
 - Revised HA architecture diagrams for improved clarity and accuracy. ([#8881](https://github.com/chef/automate/pull/8881))
 
 ## Known issue 
-- While Adding the frontend node in Automate HA cluster will restart the service on existing Front end node. 
+- Adding a new frontend node to the Automate HA cluster will trigger a service restart on the existing frontend nodes.
 
 ## Security
 

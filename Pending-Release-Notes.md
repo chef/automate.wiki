@@ -35,9 +35,6 @@ See the [Chef Automate 4.x upgrade documentation](https://docs.chef.io/automate/
 - The chef-automate version command now includes the airgap bundle version. ([#8864](https://github.com/chef/automate/pull/8864))
 - Revised HA architecture diagrams for improved clarity and accuracy. ([#8881](https://github.com/chef/automate/pull/8881))
 
-## Known issue 
-
-
 ## Security
 
 ### Security Updates

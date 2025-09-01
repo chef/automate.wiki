@@ -12,7 +12,7 @@ Chef lets you choose your **upgrade journey** based on your current version of C
 See the [Chef Automate 4.x upgrade documentation](https://docs.chef.io/automate/major_upgrade_4.x/) for more information. 
 
 ## New Features
--
+- Add the `--verify-restore-config` flag to automate cli, for Automate HA Restore command for snapshot/base-path verification. 
 
 ## Improvements
 -
@@ -27,7 +27,8 @@ See the [Chef Automate 4.x upgrade documentation](https://docs.chef.io/automate/
 > CIS IBM AIX 7 v1.1.0 (Audits Profile)  
 
 ## Bug Fixes
--
+- update the self sign certificate for the Postgres and Open search packages for the Automate HA packages.
+-  
 
 ## Maintenance
 - Updated the following packages to ensure we are moving towards our commitment to keep the packages as latest as possible

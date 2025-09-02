@@ -16,12 +16,12 @@ Added the `--verify-restore-config` flag to the Automate Command Line Interface 
 
 ## Compliance Profile Updates
 The compliance profiles were updated to version 1.0.0/20250813155029, which includes the new and improved profiles for:  
-> CIS Oracle Database 23 ai v1.0.0  
-> CIS Ubuntu 22.04 v2.0.0 audits profile   
-> CIS RHEL 8 v3.0.0 improvement in control 5.2.3.13 (removed unwanted code)
-> CIS PostgreSQL 16 v1.0.0 (Audits) control 7.2 (log replication default to on)
-> CIS PostgreSQL 16 v1.0.0 (Audits) control 3.1.8 (used correct anecdote for hours)
-> CIS IBM AIX 7 v1.1.0 (audits profile)  
+- CIS Oracle Database 23 ai v1.0.0  
+- CIS Ubuntu 22.04 v2.0.0 audits profile   
+- CIS RHEL 8 v3.0.0 improvement in control 5.2.3.13 (removed unwanted code)
+- CIS PostgreSQL 16 v1.0.0 (Audits) control 7.2 (log replication default to on)
+- CIS PostgreSQL 16 v1.0.0 (Audits) control 3.1.8 (used correct anecdote for hours)
+- CIS IBM AIX 7 v1.1.0 (audits profile)  
 
 ## Bug Fixes
 Updated the self-signed certificate for the Postgres and Open search packages for the Automate HA packages.

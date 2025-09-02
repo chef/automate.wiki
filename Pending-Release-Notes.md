@@ -12,7 +12,7 @@ Chef lets you choose your upgrade journey based on your current version of Chef 
 See the [Chef Automate 4.x upgrade documentation](https://docs.chef.io/automate/major_upgrade_4.x/) for more information. 
 
 ## New Features
-Added the `--verify-restore-config` flag to the Automate Command Line Interface (CLI), for the Automate High Availability (HA) Restore command for snapshot/base-path verification. 
+Added the `--verify-restore-config` flag to the Automate Command Line Interface (CLI) High Availability (HA) Restore command for snapshot/base-path verification. 
 
 ## Compliance Profile Updates
 The compliance profiles were updated to version 1.0.0/20250813155029, which includes the new and improved profiles for:  

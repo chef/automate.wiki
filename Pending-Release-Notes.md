@@ -47,7 +47,6 @@ Updated the self-signed certificate for the Postgres and Open search packages fo
 
 ## Security
 
-### Security Updates
 Many of the underlying packages were upgraded to improve security posture. Refer to the list of packages upgraded in the **Maintenance** section.
 
 ## Chef Packaged Product Versions

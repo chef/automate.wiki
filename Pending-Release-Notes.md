@@ -34,10 +34,10 @@ Updated the self-signed certificate for the Postgres and Open search packages fo
   - NodeJS  
   - Angular  
   - Chef components: 
-     >    knife-ec-backup  
-     >    InSpec  
-     >    Habitat  
-     >    Chef Server
+    - knife-ec-backup  
+    - InSpec  
+    - Habitat  
+    - Chef Server
 * PostgreSQL and libraries to support the same   
 * MinIO
 * Dex  

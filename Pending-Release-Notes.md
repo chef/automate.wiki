@@ -1,42 +1,6 @@
-
-## Upgrade Journey
-
-Chef lets you choose your **upgrade journey** based on your current version of Chef Automate. You can do all the version upgrades manually.
-
-| Your Current Version | Upgrade To |
-| -------------------- | ---------- |
-| Any version before 20220329091442| 20220329091442|
-| 20220329091442| 3.0.x|
-| 3.0.49| 4.x|
-
-See the [Chef Automate 4.x upgrade documentation](https://docs.chef.io/automate/major_upgrade_4.x/) for more information. 
-
-## New Features
--
-
-## Improvements
--
-
-## Compliance Profile Updates
--
-
 ## Bug Fixes
-- Fixes to validate and allow certificates with extension when Chef Server services connect to external Databases.
 
-## Maintenance
--
-
-## Backward Incompatibilities
--
-
-## Security
-
-### Security Improvements
-(examples: new security configurations)
--
-### Security Updates
-(examples: dependency updates, CVE fixes)
--
+- Chef Automate now properly allows and validates extended validation certificates when Chef Infra Server services connect to external databases.
 
 ## Chef Packaged Product Versions
 

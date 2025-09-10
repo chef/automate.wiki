@@ -21,7 +21,7 @@ See the [Chef Automate 4.x upgrade documentation](https://docs.chef.io/automate/
 -
 
 ## Bug Fixes
--
+- Fixes to validate and allow certificates with extension when Chef Server services connect to external Databases.
 
 ## Maintenance
 -
@@ -41,18 +41,18 @@ See the [Chef Automate 4.x upgrade documentation](https://docs.chef.io/automate/
 ## Chef Packaged Product Versions
 
 This release uses:
-- Chef Habitat version:
-- Chef Habitat Builder version:
-- Chef Infra Server version:
-- Chef InSpec version:
+- Chef Habitat version: 1.6.1243/20241227194506  
+- Chef Habitat Builder version: 10717/20250805204117  
+- Chef Infra Server version: 15.10.63  
+- Chef InSpec version: 5.22.95/20250805133317  
 
 ## Service Versions
 
 This release uses:
-- Postgres:
-- OpenSearch:
-- Nginx:
-- Haproxy:
+- Postgres: 13.21.0  
+- OpenSearch: 1.3.20-tuxcare  
+- Nginx: 1.25.4  
+- HAProxy: 2.8.15  
 
 ## Supported External Chef Products
 

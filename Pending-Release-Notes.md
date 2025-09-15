@@ -1,3 +1,4 @@
+
 ## Upgrade Journey
 
 Chef lets you choose your **upgrade journey** based on your current version of Chef Automate. You can do all the version upgrades manually.
@@ -10,32 +11,48 @@ Chef lets you choose your **upgrade journey** based on your current version of C
 
 See the [Chef Automate 4.x upgrade documentation](https://docs.chef.io/automate/major_upgrade_4.x/) for more information. 
 
-## Bug Fixes
+## New Features
+-
 
-- Chef Automate now properly allows and validates extended validation certificates when Chef Infra Server services connect to external databases.
-- Ensure that upgrading the hab version (Habitat supervisor / service binaries) in a Chef Automate HA cluster with shared backends happens with minimal disruption and cluster health.
+## Improvements
+-
+
 ## Compliance Profile Updates
+-
 
-- We updated the Chef compliance profiles to version 1.0.0/20250901083043. This includes the new and improved profiles for:
+## Bug Fixes
+-
 
-  - CIS Apache Tomcat 10.1 v1.1.0 (Audits)  
-  - CIS IBM AIX 7 v1.1.0 (Audits) 
+## Maintenance
+-
+
+## Backward Incompatibilities
+-
+
+## Security
+
+### Security Improvements
+(examples: new security configurations)
+-
+### Security Updates
+(examples: dependency updates, CVE fixes)
+-
 
 ## Chef Packaged Product Versions
 
 This release uses:
-- Chef Habitat version: 1.6.1243/20241227194506  
-- Chef Habitat Builder version: 10717/20250805204117  
-- Chef Infra Server version: 15.10.63  
-- Chef InSpec version: 5.22.95/20250805133317  
+- Chef Habitat version:
+- Chef Habitat Builder version:
+- Chef Infra Server version:
+- Chef InSpec version:
 
 ## Service Versions
 
 This release uses:
-- Postgres: 13.21.0  
-- OpenSearch: 1.3.20-tuxcare  
-- Nginx: 1.25.4  
-- HAProxy: 2.8.15  
+- Postgres:
+- OpenSearch:
+- Nginx:
+- Haproxy:
 
 ## Supported External Chef Products
 

@@ -15,9 +15,11 @@ See the [Chef Automate 4.x upgrade documentation](https://docs.chef.io/automate/
 - Chef Automate now properly allows and validates extended validation certificates when Chef Infra Server services connect to external databases.
 
 ## Compliance Profile Updates
-The compliance profiles were updated to version 1.0.0/20250901083043, which includes the new and improved profiles for:
-> CIS Apache Tomcat 10.1 v1.1.0 (Audits)  
-> CIS IBM AIX 7 v1.1.0 (Audits) 
+
+- We updated the Chef compliance profiles to version 1.0.0/20250901083043. This includes the new and improved profiles for:
+
+  - CIS Apache Tomcat 10.1 v1.1.0 (Audits)  
+  - CIS IBM AIX 7 v1.1.0 (Audits) 
 
 ## Chef Packaged Product Versions
 

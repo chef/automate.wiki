@@ -13,7 +13,7 @@ See the [Chef Automate 4.x upgrade documentation](https://docs.chef.io/automate/
 ## Bug Fixes
 
 - Chef Automate now properly allows and validates extended validation certificates when Chef Infra Server services connect to external databases.
-
+- Ensure that upgrading the hab version (Habitat supervisor / service binaries) in a Chef Automate HA cluster with shared backends happens with minimal disruption and cluster health.
 ## Compliance Profile Updates
 
 - We updated the Chef compliance profiles to version 1.0.0/20250901083043. This includes the new and improved profiles for:

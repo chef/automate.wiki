@@ -22,7 +22,7 @@ See the [Chef Automate 4.x upgrade documentation](https://docs.chef.io/automate/
 -
 
 ## Bug Fixes
--
+- The issue where Projects selection drop-down would disappear in specific scenarios, has been resolved.
 
 ## Maintenance 
 
@@ -109,7 +109,7 @@ This release supports the following external chef products:
 This release is built on the following framework versions:
 - GoLang: 1.24.4
 - OpenJDK: 17.0.16+8
-- Angular: 19.2.14
+- Angular: 19.2.15
 
 View the [package manifest](https://packages.chef.io/manifests/current/automate/latest_semver.json) for the latest release.
 

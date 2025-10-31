@@ -80,6 +80,8 @@ See the [Chef Automate 4.x upgrade documentation](https://docs.chef.io/automate/
 > CVE-2025-30754  
 > CVE-2025-50059  
 > CVE-2025-50106  
+- Update Angular 19.2.15 addresses the following CVE:
+> CVE-2025-59052
 
 ## Chef Packaged Product Versions
 

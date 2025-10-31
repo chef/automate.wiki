@@ -67,7 +67,7 @@ See the [Chef Automate 4.x upgrade documentation](https://docs.chef.io/automate/
 > CVE-2025-48924  
 > CVE-2024-38820  
 > CVE-2025-48913  
-> CVE-2024-38819
+> CVE-2024-38819  
 > CVE-2024-38828  
 > CVE-2024-38820  
 > CVE-2025-22233  

@@ -19,7 +19,10 @@ See the [Chef Automate 4.x upgrade documentation](https://docs.chef.io/automate/
 - Update the wal_sender_timeout and wal_receiver_timeout in HA postgres from 60 to 60000 seconds
 
 ## Compliance Profile Updates
--
+- We updated the Chef compliance profiles to version 1.0.0/20251027061057. This includes the new and improved profiles for:  
+> CIS SUSE Linux 15 v2.0.0 Audits  
+> CIS Red Hat Enterprise Linux 10 v1.0.0  
+> CIS Windows Server 2022 v4.0.0
 
 ## Bug Fixes
 - The issue where Projects selection drop-down would disappear in specific scenarios, has been resolved.

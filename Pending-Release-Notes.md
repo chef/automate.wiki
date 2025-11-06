@@ -87,7 +87,7 @@ This release uses:
 ## Service Versions
 
 This release uses:
-- Postgres: 13.22  
+- Postgres: 13.22.tuxcare.1.0.1  
 - OpenSearch: 1.3.20.tuxcare.1.0.2  
 - Nginx: 1.28.0  
 - Haproxy: 2.8.15  

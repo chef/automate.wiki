@@ -11,9 +11,6 @@ Chef lets you choose your **upgrade journey** based on your current version of C
 
 See the [Chef Automate 4.x upgrade documentation](https://docs.chef.io/automate/major_upgrade_4.x/) for more information. 
 
-## New Features
--
-
 ## Improvements
 - Support for deprecated ciphers on configuration. Check document https://docs.chef.io/automate/configuration/
 - Update the wal_sender_timeout and wal_receiver_timeout in HA postgres from 60 to 60000 seconds
@@ -27,16 +24,7 @@ See the [Chef Automate 4.x upgrade documentation](https://docs.chef.io/automate/
 ## Bug Fixes
 - The issue where Projects selection drop-down would disappear in specific scenarios, has been resolved.
 
-## Maintenance 
-
-## Backward Incompatibilities
--
-
 ## Security
-
-### Security Improvements
-(examples: new security configurations)
--
 
 ### Security Updates
 (examples: dependency updates, CVE fixes)

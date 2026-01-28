@@ -38,10 +38,10 @@ See the [Chef Automate 4.x upgrade documentation](https://docs.chef.io/automate/
 ### Security Updates
 (examples: dependency updates, CVE fixes)
 - Update NodeJs to v22.17.1 to fix the following CVEs:
-> CVE-2025-27209
-> CVE-2025-27210
+> CVE-2025-27209  
+> CVE-2025-27210  
 - Update Golang to v1.25.4 to fix the following CVE:
-> CVE-2025-47907
+> CVE-2025-47907 
 
 ## Chef Packaged Product Versions
 

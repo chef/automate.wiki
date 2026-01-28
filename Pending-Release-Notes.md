@@ -46,18 +46,18 @@ See the [Chef Automate 4.x upgrade documentation](https://docs.chef.io/automate/
 ## Chef Packaged Product Versions
 
 This release uses:
-- Chef Habitat version:
-- Chef Habitat Builder version:
-- Chef Infra Server version:
-- Chef InSpec version:
+- Chef Habitat version: 1.6.1243/20241227194506
+- Chef Habitat Builder version: 10717/20250805204117
+- Chef Infra Server version: 15.10.83
+- Chef InSpec version: 5.22.95/20250805133317
 
 ## Service Versions
 
 This release uses:
-- Postgres:
-- OpenSearch:
-- Nginx:
-- Haproxy:
+- Postgres: 13.22.tuxcare.1.0.1
+- OpenSearch: 1.3.20.tuxcare.1.0.2
+- Nginx: 1.28.0
+- Haproxy: 2.8.15
 
 ## Supported External Chef Products
 
@@ -66,6 +66,13 @@ This release supports the following external chef products:
 - Chef Inspec version: 4.3.2+
 - Chef Infra Client: 17.0.242+
 - Chef Habitat: 0.81+
+
+## Supported framework versions
+This release is built on the following framework versions:
+
+GoLang: 1.24.4
+OpenJDK: 17.0.16+8
+Angular: 19.2.15
 
 View the [package manifest](https://packages.chef.io/manifests/current/automate/latest_semver.json) for the latest release.
 

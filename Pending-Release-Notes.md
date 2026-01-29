@@ -23,6 +23,7 @@ See the [Chef Automate 4.x upgrade documentation](https://docs.chef.io/automate/
 
 ## Bug Fixes
 - Fixed the issue which was clearing the project list on selecting an Unassigned Project. [#150](https://github.com/chef/automate-private/pull/150)
+- Addressed a false config verify failure with external Postgres and OpenSearch in Automate HA. [#179](https://github.com/chef/automate-private/pull/179)
 
 ## Maintenance
 -

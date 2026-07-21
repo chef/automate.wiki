@@ -47,8 +47,8 @@ Released on July 23th, 2026
 This release uses:
 - Chef Habitat version: 1.6.1243/20241227194506
 - Chef Habitat Builder version: 10717/20250805204117
-- Chef Infra Server version: 15.10.91
-- Chef InSpec version: 5.22.95/20250930075641
+- Chef Infra Server version: 15.10.97
+- Chef InSpec version: 5.24.7/20260324170007
 
 ## Service Versions
 

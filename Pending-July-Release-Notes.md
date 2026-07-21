@@ -56,9 +56,15 @@ This release uses:
 - Postgres: 13.23.tuxcare.1.0.1
 - OpenSearch: OpenSearch: 1.3.20.tuxcare.1.0.3
 - Nginx: 1.29.5
-- Haproxy:
+- Haproxy: 2.8.15
 
 ## Supported External Chef Products
+
+This release is built on the following framework versions:
+
+- GoLang: 1.26.3
+- OpenJDK: 17.0.16+8
+- Angular: 19.2.15
 
 This release supports the following external chef products:
 - Chef Infra Server version: 15.0.9+

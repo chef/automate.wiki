@@ -53,7 +53,7 @@ We updated the Chef compliance profiles to version 1.0.0/20260625112700, which i
 
 #### Security updates
 
-- Upgraded nginx to v1.29.5 address the following CVEs:
+- Upgraded nginx to v1.31.1 address the following CVEs:
   - CVE-2026-42945
   - CVE-2026-1642
   - CVE-2025-23419
@@ -100,6 +100,9 @@ We updated the Chef compliance profiles to version 1.0.0/20260625112700, which i
   - CVE-2026-40898
   - CVE-2026-42554
   - CVE-2026-32952
+  - CVE-2026-44240
+  - CVE-2026-41324
+  - CVE-2026-27699
 
 - Upgraded Erlang to v26.2.5.20 to fix the following CVEs:
   - CVE-2025-4748

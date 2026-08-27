@@ -27,8 +27,7 @@ See the [Chef Automate 4.x upgrade documentation](https://docs.chef.io/automate/
 
 
 ### Security
-- Security Fix Summary: Certificate Header Authentication Bypass
-- SQL injection on node search endpoint
+- Security fixes including a SQL injection on an endpoint
 
 #### Security updates
 

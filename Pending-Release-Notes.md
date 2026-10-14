@@ -1,3 +1,5 @@
+## Chef Automate 4.13.535 Release Notes (Draft)
+- Release date: October 22, 2026
 
 ## Upgrade Journey
 

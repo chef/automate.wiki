@@ -14,9 +14,6 @@ Chef lets you choose your **upgrade journey** based on your current version of C
 See the [Chef Automate 4.x upgrade documentation](https://docs.chef.io/automate/major_upgrade_4.x/) for more information. 
 
 
-### New features
-- None in this release.
-
 ### Improvements
 - Upgraded Node.js to 24.21.0 and 22.23.0 to resolve multiple CVEs (CHEF-36808).
 - Upgraded libcurl to 8.22.0 (CHEF-35190).
